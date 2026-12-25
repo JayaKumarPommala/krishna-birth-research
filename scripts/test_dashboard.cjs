@@ -1,0 +1,39 @@
+// Offline JavaScript smoke test with a minimal DOM stub, no external packages.
+// This validates data binding and generated markup, not browser visual layout.
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.join(__dirname,'..'),html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const data=html.match(/<script id="research-data" type="application\/json">([\s\S]*?)<\/script>/)[1];
+const code=html.match(/<script>\s*([\s\S]*?)<\/script>\s*<\/body>/)[1];
+class Element {
+ constructor(id){this.id=id;this._html="";this.value="";this.textContent="";this.hidden=false;this.children=[];this.firstChild={textContent:""};this.classList={contains:x=>x==="panel"};this.dataset={tab:id};}
+ set innerHTML(value){this._html=value;const m=value.match(/^<option value="([^"]*)"/);if(m)this.value=m[1];}
+ get innerHTML(){return this._html}
+ addEventListener(){}
+ setAttribute(k,v){this[k]=v;}
+}
+const ids=new Map();function get(id){if(!ids.has(id))ids.set(id,new Element(id));return ids.get(id)}
+get("research-data").textContent=data;
+for(const [id,value] of Object.entries({dataset:"reference",tier:"all",metric:"solar_relative_resid","stage-body":"Moon","file-filter":""}))get(id).value=value;
+const tabs=["overview","charts","trajectory","dates","residuals","texts","method","files"].map(get);
+get("register-doc").children=[{textContent:"Rohiṇī",hidden:false},{textContent:"Other",hidden:false}];
+const loc={hash:""},context={document:{getElementById:get,querySelectorAll:s=>s===".panel"||s==="#nav button"?tabs:[]},location:loc,history:{replaceState:(_,__,h)=>loc.hash=h},window:{addEventListener(){},scrollTo(){}},console};
+vm.createContext(context);vm.runInContext(code,context);
+const D=JSON.parse(data),count=(id,p)=>[...get(id).innerHTML.matchAll(p)].length;
+assert.equal(count("metrics",/class="stat"/g),4);
+assert.equal(count("south",/class="sign /g),12);
+assert.equal(count("graha-table",/<tr>/g),11);
+assert.match(get("south").innerHTML,/Kṛṣṇa/);
+get("dataset").value="nominal";get("dataset").onchange();assert.equal(count("seed",/<option/g),17);
+get("dataset").value="dated";get("dataset").onchange();assert.equal(count("seed",/<option/g),2);
+get("seed").value="4533";get("seed").onchange();assert.match(get("south").innerHTML,/4533 BCE/);
+assert.equal(count("groups-table",/<tr>/g),241);
+get("tier").value="nominal_years";get("tier").onchange();assert.ok(count("groups-table",/<tr>/g)>1&&count("groups-table",/<tr>/g)<241);
+get("stage-body").value="Venus";get("stage-body").onchange();assert.match(get("stage-table").innerHTML,/36\.491869/);
+get("scenario").value=String(D.audit.scenarios.findIndex(x=>x.source==="Fagan"));get("scenario").onchange();
+assert.match(get("scenario-info").textContent,/Sign-only/);assert.equal(count("resid-table",/<tr>/g),9);
+get("text-search").value="Rohiṇī";get("text-search").oninput();assert.match(get("text-matches").textContent,/1 matching/);get("clear-text").onclick();
+assert.equal(count("file-table",/<tr>/g),D.files.length+1);
+get("file-search").value="native_model.py";get("file-search").oninput();assert.equal(count("file-table",/<tr>/g),2);
+for(const tab of tabs){vm.runInContext('openTab('+JSON.stringify(tab.id)+')',context);assert.equal(tab.hidden,false);}
+for(const f of D.files){assert.ok(fs.existsSync(path.join(root,f.path)),f.path)}
+console.log("PASS: data/rendering smoke test; all tabs, 17 seeds, 2 dated charts, 240 groups, Raman/Fagan selectors, text/file filters, inventory.");
