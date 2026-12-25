@@ -43,10 +43,10 @@ assert.equal(count("author-summary-table",/class="comparison-table"/g),26);
 assert.equal(Object.keys(D.researcher_charts.witnesses).length,21);
 assert.match(get("author-summary-table").innerHTML,/Consolidated planetary deviation matrix/);
 const matrix=get("author-summary-table").innerHTML.match(/class="comparison-table-wrap comparison-matrix"[\s\S]*?<\/table>/)[0];
-const matrixRows=[...matrix.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map(m=>m[1]);
-assert.equal(matrixRows.length,13); // heading + ten grahas/lagna + two Sun–Moon angles
-assert.equal([...matrixRows[0].matchAll(/<th scope="col">/g)].length,11);
-const cells=row=>[...row.matchAll(/<td>([\s\S]*?)<\/td>/g)].map(m=>m[1]);
+const matrixRows=[...matrix.matchAll(/<tr(?: [^>]*)?>([\s\S]*?)<\/tr>/g)].map(m=>m[1]);
+assert.equal(matrixRows.length,30); // heading + ten grahas/lagna + nineteen textual constraints
+assert.equal([...matrixRows[0].matchAll(/<th scope="col" role="columnheader" data-matrix-column="\d+">/g)].length,11);
+const cells=row=>[...row.matchAll(/<td(?: [^>]*)?>([\s\S]*?)<\/td>/g)].map(m=>m[1]);
 const checkVal=(cell,v)=>assert.ok(cell.includes(v.toFixed(3)+"°"),v+" not found in cell");
 for(const [i,b] of Object.keys(D.researcher_charts.common_native).entries()){
  const row=matrixRows[i+1],c=cells(row);
@@ -65,14 +65,67 @@ for(const [i,b] of Object.keys(D.researcher_charts.common_native).entries()){
  for(const [j,y] of ["3227","4533"].entries())checkVal(c[7+j],D.researcher_charts.dated_references[y][b]);
  assert.match(c[9],/Bhāgavata|Viṣṇu|Garga/);
 }
-for(const [i,k] of ["ashtami","yoga"].entries()){
- const row=matrixRows[11+i],c=cells(row);assert.equal(c.length,10);
- for(const [j,a] of D.researcher_charts.authors.entries()){
-  const v=a.source_chart_gate_values[k];if(v!==null)checkVal(c[j+1],v);
-  for(const br of a.branches)checkVal(c[j+1],br.text_gates.angular[2+i].native_deg);
- }
- assert.match(c[9],/Garga/);
+const w=D.researcher_charts.witnesses;
+const textKeys=[...D.researcher_charts.gate_definitions.map(g=>g[0]),"weekday","rise","karana","joint","month","abhijit","grahas","balarama","offsets","ages","duration","kali","saptarshi","linked_events"];
+assert.equal(textKeys.length,19);
+const evidenceCells=Object.fromEntries(textKeys.map((k,i)=>[k,cells(matrixRows[11+i])]));
+const statusClass=b=>b===true?'yes':b===false?'no':'unknown';
+function statusFor(cell,label){
+ const block=cell.split('<span class="matrix-source-label">'+label+'</span>')[1];
+ assert.ok(block,'missing status label '+label);
+ const m=block.match(/<span class="gate-result (yes|no|unknown|partial)">/);
+ assert.ok(m,'missing status for '+label);return m[1];
 }
+for(const [i,k] of textKeys.entries()){
+ const c=evidenceCells[k];assert.equal(c.length,10);
+ assert.match(c[9],/witness-ref/);
+ assert.ok(c[9].includes(w[k][1].replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")));
+ for(let j=0;j<9;j++){
+  assert.match(c[j],/class="gate-result (yes|no|unknown|partial)"/);
+  assert.match(c[j],/matrix-mobile-label/);
+ }
+ for(const [j,a] of D.researcher_charts.authors.entries()){
+  const cell=c[j+1];
+  assert.ok(cell.includes(a.name));assert.ok(statusFor(cell,'Published / reported'));
+  if(i<5){
+   const g=D.researcher_charts.gate_definitions[i],v=a.source_chart_gate_values[k];
+   if(v!==null){checkVal(cell,v);assert.equal(statusFor(cell,'Published / reported'),statusClass(v>=g[4]&&v<g[5]));}
+  }
+  if(a.branches.length){
+   for(const b of a.branches){
+    const label=b.calendar==="Julian"?"Native J":"Native G";
+    if(i<5){const g=b.text_gates.angular[i];checkVal(cell,g.native_deg);assert.equal(statusFor(cell,label),statusClass(g.native_pass));}
+    if(k==="weekday")assert.equal(statusFor(cell,label),statusClass(b.text_gates.wednesday));
+    if(k==="rise")assert.equal(statusFor(cell,label),statusClass(b.text_gates.limb_within_muhurta));
+    if(k==="karana")assert.equal(statusFor(cell,label),statusClass(b.text_gates.karana==="Bava"));
+    if(k==="joint")assert.equal(statusFor(cell,label),statusClass(b.text_gates.joint_hits>0));
+   }
+   if(i>=9)assert.equal(statusFor(cell,'Native J / G'),'unknown');
+  }else assert.equal(statusFor(cell,'Native'),'unknown');
+ }
+}
+assert.equal(statusFor(evidenceCells.solar[2],'Published / reported'),'yes'); // Rao: entire Siṃha sign
+assert.equal(statusFor(evidenceCells['rohiṇī'][2],'Published / reported'),'unknown'); // Taurus alone ≠ Rohiṇī
+assert.equal(statusFor(evidenceCells.offsets[0],'Undated reference'),'no');
+assert.equal(statusFor(evidenceCells.rise[0],'Undated reference'),'partial');
+assert.equal(statusFor(evidenceCells.balarama[7],'Native at moonrise'),'partial');
+assert.equal(statusFor(evidenceCells.balarama[8],'Native at moonrise'),'partial');
+assert.equal(statusFor(evidenceCells.joint[8],'Native at moonrise'),'yes');
+assert.equal([...matrix.matchAll(/data-matrix-kind="evidence"/g)].length,19);
+assert.equal([...matrix.matchAll(/data-matrix-kind="planet"/g)].length,10);
+assert.equal([...matrix.matchAll(/class="matrix-mobile-label"/g)].length,290);
+assert.match(get("author-summary-table").innerHTML,/id="matrix-scope"/);
+assert.match(get("author-summary-table").innerHTML,/id="matrix-case"/);
+assert.equal([...matrix.matchAll(/data-matrix-column="\d+"/g)].length,301);
+// Non-browser CSS/markup regression: mobile table uses intrinsic-width-free grid rows,
+// visible researcher labels and no scroll container. Visual layout not asserted.
+const mobileCSS=html.match(/@media\(max-width:1100px\)\{[\s\S]*?\n\}/)[0];
+assert.match(mobileCSS,/comparison-matrix \{overflow:visible/);
+assert.match(mobileCSS,/comparison-table \{display:block;width:100%;min-width:0;max-width:100%/);
+assert.match(mobileCSS,/grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/);
+assert.match(mobileCSS,/td:last-child \{grid-column:1\/-1;grid-row:2/);
+assert.match(mobileCSS,/matrix-mobile-label \{display:block/);
+assert.match(html,/@media\(max-width:600px\)\{\s*#author-summary-table \.comparison-matrix \.comparison-table tr \{grid-template-columns:minmax\(0,1fr\)\}/);
 assert.match(matrix,/tabindex="0"/);
 assert.match(get("author-summary-table").innerHTML,/Green · \|Δ\|/);
 assert.match(get("author-summary-table").innerHTML,/not historical validity/);
