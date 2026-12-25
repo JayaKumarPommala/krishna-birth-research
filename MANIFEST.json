@@ -292,13 +292,13 @@
     },
     {
       "path": "scripts/build_dashboard.py",
-      "bytes": 6024,
-      "sha256": "e60aa8358347f9cf2ee8b11e6c46f71cf33e8d44fbac137390478c1f3529cd7d"
+      "bytes": 6260,
+      "sha256": "b544f10adc516b1fbe296b1f9d964f0adf40d5feb4970e64c7279889ea0648a3"
     },
     {
       "path": "scripts/dashboard_template.html",
-      "bytes": 28764,
-      "sha256": "331f40b4c31c67aba8a26cb5451a48bd1a8777f6360fadbe7ac94b2fd1c0a322"
+      "bytes": 29606,
+      "sha256": "a396672903157dedb7b43b0398b86359d60664243f0a394e14f126f678816de9"
     },
     {
       "path": "scripts/restore_archives.py",

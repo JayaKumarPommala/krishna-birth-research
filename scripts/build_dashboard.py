@@ -49,9 +49,10 @@ def render_md(source):
             i+=1;out.append("<pre><code>"+html.escape("\n".join(block))+"</code></pre>");continue
         if a.startswith("|") and i+1<len(lines) and re.fullmatch(r"[| :\-]+",lines[i+1]):
             def cells(line):return [inline(x.strip()) for x in line.strip().strip("|").split("|")]
+            labels=[x.strip().replace("**","").replace("`","") for x in a.strip().strip("|").split("|")]
             heads=cells(a);i+=2;body=[]
             while i<len(lines) and lines[i].startswith("|"):
-                body.append("<tr>"+"".join("<td>"+x+"</td>" for x in cells(lines[i]))+"</tr>");i+=1
+                body.append("<tr>"+"".join('<td data-label="'+html.escape(labels[j] if j<len(labels) else "Value",quote=True)+'">'+x+"</td>" for j,x in enumerate(cells(lines[i])))+"</tr>");i+=1
             out.append('<div class="table-wrap"><table><thead><tr>'+"".join("<th>"+x+"</th>" for x in heads)+"</tr></thead><tbody>"+"".join(body)+"</tbody></table></div>");continue
         h=re.match(r"^(#{1,6}) (.*)",a)
         if h:
@@ -65,11 +66,11 @@ def render_md(source):
         out.append("<p>"+inline(a.lstrip("> ").strip())+"</p>");i+=1
     return "\n".join(out)
 
-exclude={"index.html","MANIFEST.json","engine/constraint_rerun_witnesses.jsonl.gz","engine/libdbm.so","engine/inverse.log","engine/pin.log"}
+exclude={".nojekyll","index.html","MANIFEST.json","engine/constraint_rerun_witnesses.jsonl.gz","engine/libdbm.so","engine/inverse.log","engine/pin.log"}
 files=[]
 for f in sorted(ROOT.rglob("*")):
     rel=f.relative_to(ROOT).as_posix()
-    if not f.is_file() or rel in exclude or any(x in (".git",".venv","__pycache__","audit_output") for x in f.relative_to(ROOT).parts) or f.suffix in (".so",".pyc",".dylib",".dll"):
+    if not f.is_file() or rel in exclude or rel.startswith("qa/") or any(x in (".git",".venv","__pycache__","audit_output") for x in f.relative_to(ROOT).parts) or f.suffix in (".so",".pyc",".dylib",".dll"):
         continue
     files.append({"path":rel,"bytes":f.stat().st_size,"sha256":hashlib.sha256(f.read_bytes()).hexdigest()})
 (ROOT/"MANIFEST.json").write_text(json.dumps({"files":files},indent=2)+"\n")
