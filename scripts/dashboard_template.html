@@ -121,7 +121,8 @@ function bars(items,suffix="°"){let max=Math.max(1,...items.map(x=>Math.abs(x[1
 function timeline(values){const max=Math.max(1,...values.filter(x=>x[1]!=null).map(x=>+x[1]));return '<div class="risechart">'+values.map(([name,d])=>'<div class="rise-row"><strong>'+esc(name)+'</strong><div class="rise-track">'+(d==null?'':'<span class="rise-dot" style="left:'+100*d/max+'%"></span>')+'</div><span class="num">'+(d==null?'Deferred':num(d,2)+' d')+'</span></div>').join("")+'</div>'}
 function openTab(id){if(!$(id)||!$(id).classList.contains("panel"))id="overview";document.querySelectorAll(".panel").forEach(s=>s.hidden=s.id!==id);document.querySelectorAll("#nav button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===id)));if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);window.scrollTo({top:0,behavior:"instant"})}
 $("nav").addEventListener("click",e=>{const b=e.target.closest("button[data-tab]");if(b)openTab(b.dataset.tab)});
-function routeHash(){let id=location.hash.slice(1)||"overview";if(id.startsWith("comp-")&&$(id)){openTab("researchers");history.replaceState(null,"","#"+id);$(id).scrollIntoView({block:"start"});}else openTab(id)}
+function scrollComparison(id){const target=$(id);if(!target)return;if($("researchers").hidden)openTab("researchers");history.replaceState(null,"","#"+id);target.scrollIntoView({block:"start",behavior:"instant"});}
+function routeHash(){let id=location.hash.slice(1)||"overview";if(id.startsWith("comp-")&&$(id)){scrollComparison(id);}else openTab(id)}
 window.addEventListener("hashchange",routeHash);
 $("metrics").innerHTML=stat(fmt(D.run.independent_seeds),"Deterministic phase samples")+stat(fmt(D.run.witness_count),"Archived witness representatives")+stat("17","Distinct nominal-year phase seeds")+stat(fmt(D.verification.verified_group_count),"Groups verified · zero failed");
 $("overview-timeline").innerHTML=timeline(order.map(k=>[names[k],D.births.find(x=>x.person===k)?.relative_day??null]));
@@ -336,6 +337,7 @@ function renderResearchCharts(){
  }
  $("author-summary-table").innerHTML=consolidatedComparison(d);
 }
+$("author-summary-table").addEventListener("click",e=>{const link=e.target.closest("a.comparison-author");if(link){e.preventDefault();scrollComparison(link.getAttribute("href").slice(1));}});
 $("research-chart-format").onchange=renderResearchCharts;$("research-calendar").onchange=renderResearchCharts;renderResearchCharts();
 jumpNav("verse-nav","verse-doc",s=>/^\d+\./.test(s));jumpNav("researcher-nav","researcher-doc",s=>/^[1-9]\./.test(s));
 jumpNav("complete-nav","complete-verse-doc",s=>/^\d+\./.test(s));

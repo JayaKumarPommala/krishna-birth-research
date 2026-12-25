@@ -392,8 +392,8 @@
     },
     {
       "path": "scripts/dashboard_template.html",
-      "bytes": 76648,
-      "sha256": "7e3e9b97c2d3a3c71042db1428269d4c9d585a36fd4a32cafa56805cc423cde8"
+      "bytes": 76977,
+      "sha256": "bbf1cb754d30810692b554b2ceb2a75a90440c686187d69727dc9ea9c4525355"
     },
     {
       "path": "scripts/expand_sanskrit_corpus.py",
