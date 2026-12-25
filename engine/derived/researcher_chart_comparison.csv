@@ -1,0 +1,101 @@
+author,mode,body,source_lon,source_sign,source_status,native_lon,native_sign,signed_residual,sign_match,common_lon,common_sign,common_residual,common_sign_match
+Raman,Julian,Sun,139.8,4,degree,149.29214691560975,4,9.492146915609737,True,128.98356898146096,4,-10.816431018539049,True
+Raman,Julian,Moon,47.7,1,degree,51.094473918081775,1,3.394473918081758,True,44.63066996284918,1,-3.06933003715082,True
+Raman,Julian,Mercury,152.8,5,degree,169.0391345853856,5,16.239134585385585,True,117.08027926107277,3,-35.719720738927236,False
+Raman,Julian,Venus,102.9,3,degree,186.1282844331664,6,83.22828443316644,False,93.54320162689024,3,-9.356798373109768,True
+Raman,Julian,Mars,91.1,3,degree,113.19220545819313,3,22.09220545819312,True,113.75900330439465,3,22.659003304394673,True
+Raman,Julian,Jupiter,148.9,4,degree,150.51057715794397,5,1.6105771579439647,False,131.43303927768022,4,-17.466960722319783,True
+Raman,Julian,Saturn,224.7,7,degree,256.7896207825512,8,32.08962078255121,False,201.80977396340177,6,-22.89022603659822,False
+Raman,Julian,Rahu,106.4,3,degree,90.36060512966748,3,-16.03939487033253,True,16.231795091971776,0,-90.16820490802823,False
+Raman,Julian,Ketu,286.4,9,degree,270.3606051296675,9,-16.0393948703325,True,196.23179509197178,6,-90.1682049080282,False
+Raman,Julian,Lagna,50,1,degree,75.77027259802502,2,25.77027259802503,False,43.0983152945717,1,-6.901684705428295,True
+Raman,Gregorian,Sun,139.8,4,degree,174.86705936623474,5,35.06705936623473,False,128.98356898146096,4,-10.816431018539049,True
+Raman,Gregorian,Moon,47.7,1,degree,35.264023335354416,1,-12.43597666464558,True,44.63066996284918,1,-3.06933003715082,True
+Raman,Gregorian,Mercury,152.8,5,degree,198.56266271210112,6,45.762662712101104,False,117.08027926107277,3,-35.719720738927236,False
+Raman,Gregorian,Venus,102.9,3,degree,181.92612659607005,6,79.02612659607007,False,93.54320162689024,3,-9.356798373109768,True
+Raman,Gregorian,Mars,91.1,3,degree,129.18076813934937,4,38.080768139349374,False,113.75900330439465,3,22.659003304394673,True
+Raman,Gregorian,Jupiter,148.9,4,degree,156.17832006373703,5,7.278320063737027,False,131.43303927768022,4,-17.466960722319783,True
+Raman,Gregorian,Saturn,224.7,7,degree,257.42858120409716,8,32.72858120409717,False,201.80977396340177,6,-22.89022603659822,False
+Raman,Gregorian,Rahu,106.4,3,degree,88.98325695220962,2,-17.41674304779039,False,16.231795091971776,0,-90.16820490802823,False
+Raman,Gregorian,Ketu,286.4,9,degree,268.9832569522096,8,-17.416743047790362,False,196.23179509197178,6,-90.1682049080282,False
+Raman,Gregorian,Lagna,50,1,degree,98.16153754470957,3,48.161537544709574,False,43.0983152945717,1,-6.901684705428295,True
+Rao,Undated reference; not same-date,Sun,,4,sign,128.98356898146096,4,,True,128.98356898146096,4,,True
+Rao,Undated reference; not same-date,Moon,,1,sign,44.63066996284918,1,,True,44.63066996284918,1,,True
+Rao,Undated reference; not same-date,Mercury,,5,sign,117.08027926107277,3,,False,117.08027926107277,3,,False
+Rao,Undated reference; not same-date,Venus,,4,sign,93.54320162689024,3,,False,93.54320162689024,3,,False
+Rao,Undated reference; not same-date,Mars,,7,sign,113.75900330439465,3,,False,113.75900330439465,3,,False
+Rao,Undated reference; not same-date,Jupiter,,5,sign,131.43303927768022,4,,False,131.43303927768022,4,,False
+Rao,Undated reference; not same-date,Saturn,,10,sign,201.80977396340177,6,,False,201.80977396340177,6,,False
+Rao,Undated reference; not same-date,Rahu,,6,sign,16.231795091971776,0,,False,16.231795091971776,0,,False
+Rao,Undated reference; not same-date,Ketu,,0,inferred antipode,196.23179509197178,6,,False,196.23179509197178,6,,False
+Rao,Undated reference; not same-date,Lagna,,1,sign,43.0983152945717,1,,True,43.0983152945717,1,,True
+Fagan,Julian,Sun,,4,sign,133.71136027740985,4,,True,128.98356898146096,4,,True
+Fagan,Julian,Moon,,1,sign,32.08162084283444,1,,True,44.63066996284918,1,,True
+Fagan,Julian,Mercury,,4,sign,137.4459019450999,4,,True,117.08027926107277,3,,False
+Fagan,Julian,Venus,,4,sign,139.03914711804882,4,,True,93.54320162689024,3,,False
+Fagan,Julian,Mars,,0,sign,44.06438063562467,1,,False,113.75900330439465,3,,False
+Fagan,Julian,Jupiter,,5,sign,164.03404988339625,5,,True,131.43303927768022,4,,False
+Fagan,Julian,Saturn,,10,sign,339.9413744088201,11,,False,201.80977396340177,6,,False
+Fagan,Julian,Rahu,,6,sign,176.33369525590933,5,,False,16.231795091971776,0,,False
+Fagan,Julian,Ketu,,0,inferred antipode,356.33369525590933,11,,False,196.23179509197178,6,,False
+Fagan,Julian,Lagna,,1,reported Rao configuration,59.60162412401557,1,,True,43.0983152945717,1,,True
+Fagan,Gregorian,Sun,,4,sign,159.03365595506895,5,,False,128.98356898146096,4,,True
+Fagan,Gregorian,Moon,,1,sign,13.16677336689365,0,,False,44.63066996284918,1,,True
+Fagan,Gregorian,Mercury,,4,sign,144.69430052774567,4,,True,117.08027926107277,3,,False
+Fagan,Gregorian,Venus,,4,sign,171.1971039444105,5,,False,93.54320162689024,3,,False
+Fagan,Gregorian,Mars,,0,sign,56.93284040464936,1,,False,113.75900330439465,3,,False
+Fagan,Gregorian,Jupiter,,5,sign,169.60684898546597,5,,True,131.43303927768022,4,,False
+Fagan,Gregorian,Saturn,,10,sign,337.84149457386957,11,,False,201.80977396340177,6,,False
+Fagan,Gregorian,Rahu,,6,sign,174.95624663973274,5,,False,16.231795091971776,0,,False
+Fagan,Gregorian,Ketu,,0,inferred antipode,354.95624663973274,11,,False,196.23179509197178,6,,False
+Fagan,Gregorian,Lagna,,1,reported Rao configuration,84.78334445804818,2,,False,43.0983152945717,1,,True
+Bansal,Julian,Sun,,,not published,150.2676180526183,5,,,128.98356898146096,4,,
+Bansal,Julian,Moon,,1,Rohiṇī implies Taurus; not an observed degree,63.38563056955603,2,,False,44.63066996284918,1,,True
+Bansal,Julian,Mercury,,,not published,170.66592202160913,5,,,117.08027926107277,3,,
+Bansal,Julian,Venus,,,not published,186.4260316369082,6,,,93.54320162689024,3,,
+Bansal,Julian,Mars,,,not published,113.81906376398655,3,,,113.75900330439465,3,,
+Bansal,Julian,Jupiter,,,not published,150.73026088124712,5,,,131.43303927768022,4,,
+Bansal,Julian,Saturn,,,not published,256.79413919555134,8,,,201.80977396340177,6,,
+Bansal,Julian,Rahu,,,not published,90.3076277580306,3,,,16.231795091971776,0,,
+Bansal,Julian,Ketu,,,not published,270.3076277580306,9,,,196.23179509197178,6,,
+Bansal,Julian,Lagna,,,not published,76.70157875366935,2,,,43.0983152945717,1,,
+Bansal,Gregorian,Sun,,,not published,175.85715428001652,5,,,128.98356898146096,4,,
+Bansal,Gregorian,Moon,,1,Rohiṇī implies Taurus; not an observed degree,47.35089799554173,1,,True,44.63066996284918,1,,True
+Bansal,Gregorian,Mercury,,,not published,198.78875802685147,6,,,117.08027926107277,3,,
+Bansal,Gregorian,Venus,,,not published,181.30069456209307,6,,,93.54320162689024,3,,
+Bansal,Gregorian,Mars,,,not published,129.78391250647735,4,,,113.75900330439465,3,,
+Bansal,Gregorian,Jupiter,,,not published,156.39364986936218,5,,,131.43303927768022,4,,
+Bansal,Gregorian,Saturn,,,not published,257.47776305980824,8,,,201.80977396340177,6,,
+Bansal,Gregorian,Rahu,,,not published,88.93028373549993,2,,,16.231795091971776,0,,
+Bansal,Gregorian,Ketu,,,not published,268.9302837354999,8,,,196.23179509197178,6,,
+Bansal,Gregorian,Lagna,,,not published,98.96775848780489,3,,,43.0983152945717,1,,
+Gyananand,Julian,Sun,,,not published,150.01478432834747,5,,,128.98356898146096,4,,
+Gyananand,Julian,Moon,,,not published,192.78879831823983,6,,,44.63066996284918,1,,
+Gyananand,Julian,Mercury,,,not published,177.3796863329572,5,,,117.08027926107277,3,,
+Gyananand,Julian,Venus,,,not published,161.75694618991054,5,,,93.54320162689024,3,,
+Gyananand,Julian,Mars,,,not published,227.05269676049534,7,,,113.75900330439465,3,,
+Gyananand,Julian,Jupiter,,,not published,174.13822096112844,5,,,131.43303927768022,4,,
+Gyananand,Julian,Saturn,,,not published,268.10153347020974,8,,,201.80977396340177,6,,
+Gyananand,Julian,Rahu,,,not published,70.96816944735036,2,,,16.231795091971776,0,,
+Gyananand,Julian,Ketu,,,not published,250.96816944735036,8,,,196.23179509197178,6,,
+Gyananand,Julian,Lagna,,,not published,76.46024592243042,2,,,43.0983152945717,1,,
+Gyananand,Gregorian,Sun,,,not published,175.60095726677716,5,,,128.98356898146096,4,,
+Gyananand,Gregorian,Moon,,,not published,174.30267549416013,5,,,44.63066996284918,1,,
+Gyananand,Gregorian,Mercury,,,not published,173.79467778373706,5,,,117.08027926107277,3,,
+Gyananand,Gregorian,Venus,,,not published,193.99263631514935,6,,,93.54320162689024,3,,
+Gyananand,Gregorian,Mars,,,not published,244.73559452059132,8,,,113.75900330439465,3,,
+Gyananand,Gregorian,Jupiter,,,not published,179.78206456692357,5,,,131.43303927768022,4,,
+Gyananand,Gregorian,Saturn,,,not published,268.2730580935651,8,,,201.80977396340177,6,,
+Gyananand,Gregorian,Rahu,,,not published,69.59082441032439,2,,,16.231795091971776,0,,
+Gyananand,Gregorian,Ketu,,,not published,249.5908244103244,8,,,196.23179509197178,6,,
+Gyananand,Gregorian,Lagna,,,not published,98.75661494223867,3,,,43.0983152945717,1,,
+Rajaram,Undated reference; not same-date,Sun,,,not published,128.98356898146096,4,,,128.98356898146096,4,,
+Rajaram,Undated reference; not same-date,Moon,,,not published,44.63066996284918,1,,,44.63066996284918,1,,
+Rajaram,Undated reference; not same-date,Mercury,,,not published,117.08027926107277,3,,,117.08027926107277,3,,
+Rajaram,Undated reference; not same-date,Venus,,,not published,93.54320162689024,3,,,93.54320162689024,3,,
+Rajaram,Undated reference; not same-date,Mars,,,not published,113.75900330439465,3,,,113.75900330439465,3,,
+Rajaram,Undated reference; not same-date,Jupiter,,,not published,131.43303927768022,4,,,131.43303927768022,4,,
+Rajaram,Undated reference; not same-date,Saturn,,,not published,201.80977396340177,6,,,201.80977396340177,6,,
+Rajaram,Undated reference; not same-date,Rahu,,,not published,16.231795091971776,0,,,16.231795091971776,0,,
+Rajaram,Undated reference; not same-date,Ketu,,,not published,196.23179509197178,6,,,196.23179509197178,6,,
+Rajaram,Undated reference; not same-date,Lagna,,,not published,43.0983152945717,1,,,43.0983152945717,1,,

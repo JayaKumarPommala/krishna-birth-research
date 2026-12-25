@@ -42,6 +42,11 @@ def render_md(source):
     while i<len(lines):
         a=lines[i]
         if not a.strip():i+=1;continue
+        marker=re.fullmatch(r"<!-- AUTHOR_CHART ([A-Za-z]+) -->",a)
+        if marker:
+            out.append('<section class="research-chart-block" id="author-chart-'+marker[1]+'"></section>');i+=1;continue
+        if a=="<!-- AUTHOR_SUMMARY -->":
+            out.append('<div id="author-summary-table"></div>');i+=1;continue
         if a.startswith("```"):
             i+=1;block=[]
             while i<len(lines) and not lines[i].startswith("```"):
@@ -85,6 +90,7 @@ for f in sorted(ROOT.rglob("*")):
 data={
     "twins":rows("engine/derived/illustrative_twin_alignments.csv"),
     "twin_births":rows("engine/derived/illustrative_twin_summaries.csv"),
+    "researcher_charts":read_json("engine/derived/researcher_chart_comparison.json"),
     "researcher_dates":rows("engine/derived/researcher_date_diagnostics.csv"),
     "births":rows("engine/derived/reference_birth_timing_and_lunar_details.csv"),
     "reference":rows("engine/derived/reference_birth_chart_alignments.csv"),
@@ -113,6 +119,7 @@ for key,path in [
  ("REGISTER","research/Birth_Text_Constraint_Register.md"),
  ("VERSES","research/Selected_Sanskrit_Verses.md"),
  ("CORPUS","research/Sanskrit_Verse_Corpus.md"),
+ ("COMPLETE_CORPUS","research/Complete_Sanskrit_Research_Corpus.md"),
  ("RESEARCHERS","research/Comparative_Chronology.md"),
  ("TWINS","research/Twin_Chart_Sensitivity.md"),
  ("AUDIT","research/Planetary_Residual_Audit.md"),

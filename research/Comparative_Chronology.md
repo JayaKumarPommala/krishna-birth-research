@@ -24,6 +24,8 @@ For sensitivity, 97 equally spaced one-minute evaluations from −48 to +48 min 
 
 ## 1. B.V. Raman — 19/20 July 3228 BCE
 
+<!-- AUTHOR_CHART Raman -->
+
 Source: *Notable Horoscopes*, introduction and chapter I, printed pp. 1–5; [scan of the book](https://archive.org/download/NotableHoroscopesBVR/Notable%20Horoscopes.pdf). Raman regards the chart as speculative. He reads Bhāgavata 10.3 as Prajāpati's mansion (Rohiṇī), cites Viṣṇu Purāṇa and Harivaṃśa for the rainy-season dark eighth and rising Moon, uses the 125-year duration and traditional Kali epoch, and counts backwards to the 126th year. The birth is labelled Śrīmukha; his zodiac adjustment is 50°40′, conventionally subtracted from his nirayaṇa values to obtain his sāyana frame. The root texts and recensional alternatives are reviewed in the [Sanskrit register](#texts); these layers are not all equivalently authoritative.
 
 | Graha | Raman's chart (nirayaṇa) | Native July 20 Julian diagnostic ° | Signed native minus Raman ° |
@@ -45,6 +47,8 @@ Seven-classical-body raw RMS = 35.481753°. The native Moon lies in Rohiṇī, b
 
 The numerical disagreement is not a single ayanāṃśa mismatch: a common zodiac rotation shifts all longitudes together, but the Moon–Sun elongation and Venus–Sun separation are invariant. Raman's Venus–Sun separation is −36.9°; the native value is +36.836°, a change of side of the Sun. Their approximately 73.736° solar-relative difference cannot be eliminated by a uniform sign offset. The native Venus at 186.128° also conflicts with Raman's Cancer placement. Saturn differs by +32.090° raw; Jupiter's +1.611° is much smaller. The selected initial phase, epoch mapping, source horoscope algorithm or chart transcription would need an independently documented explanation; none is identified by simply moving the birth time. The reference chart's very-large imposed ayana and back-count from the Kali date are not direct text observations. The text's autumns are not a day-precise lifespan, and 3228 versus 3227 is a year-label disagreement sensitive to inclusive counting. Two civil calendar readings and the midnight margin are checked below; neither reproduces the chosen conjunction of gates.
 
+Additional source check: Raman cites Matsya Purāṇa 271.51–52 as a same-day Kali-onset witness. The retrieved Yugala and Dharmasthan chapter 271 witnesses contain 30 verses; the cited numbering could not be authenticated. It is therefore excluded from computation pending the actual edition. Bhāgavata 12.2.33 and Viṣṇu 4.24.32 independently support the same-day relation, not its civil-year label.
+
 **Disposition:** Retain Raman as an exceptionally useful published numerical benchmark, not a successful round trip of the native kernel. A future verification requires the original calculations or an independently justified historical model; don't tune constants to his chart.
 
 | Constraint | Julian midnight ° / miss ° | Gregorian midnight ° / miss ° | Best miss within ±48 min J / G ° |
@@ -64,6 +68,8 @@ The numerical disagreement is not a single ayanāṃśa mismatch: a common zodia
 | Simultaneous angular passes / 97 samples | 0 | 0 |
 
 ## 2. B. Suryanarain Rao — Śrīmukha
+
+<!-- AUTHOR_CHART Rao -->
 
 Raman, pp. 4–5, attributes to Rao's *Royal Horoscopes* the elapsed Dvāpara interval 863,874 years, 4 months and 22 days, and the natal descriptors Śrīmukha, dark Aṣṭamī of Śrāvaṇa, Rohiṇī and midnight. This is a traditional reckoning; a 60-year cyclic name repeats and is not by itself an absolute year.
 
@@ -89,6 +95,8 @@ Rao's reported sign constraints allow a Moon–Sun dark-quarter geometry, but a 
 **Disposition:** Sign-level conditional hypothesis, not a date residual calculation. No birth-date/clock, individual degrees, or original Royal Horoscopes computation were recovered here, so no precision or RMS is assigned. Assessing Fagan's reported date as if it were Rao's would be circular.
 
 ## 3. Cyril Fagan — 4 July 3251 BCE
+
+<!-- AUTHOR_CHART Fagan -->
 
 Raman's footnote reports a two-millennium search from 4000 to 2000 BCE for Sun in Leo, Jupiter in Virgo, Saturn in Aquarius, and Rāhu in Libra. The resulting birth date is stated as 4 July 3251 BCE; departure is placed in February 3125 BCE, 23 year-labels before the conventional Kali epoch. This is not the same endpoint as Raman's. Since Bhāgavata 12.2.33 and 1.15.36 relate departure and Kali onset on the same day, adopting Fagan's departure requires reconsidering the conventional civil epoch or treating the textual chronology differently.
 
@@ -118,6 +126,8 @@ Fagan's search is a fixed-date-window exercise (4000–2000 BCE reported) seekin
 
 ## 4. Arun K. Bansal — 21 July 3228 BCE
 
+<!-- AUTHOR_CHART Bansal -->
+
 [Outlook India, September 2004, interview](https://www.outlookindia.com/society/krishna-b-july-21-3228-bc-news-225095). The report describes the Leo Gold and Palm programs, the Bhādrapada/Rohiṇī/dark Aṣṭamī/midnight descriptors, and a calculation starting from 18 February 3102 BCE at 14:00. The article also mentions 3327 BCE as an alternative during the back-count. The difference 3327 − 3102 = 225 year-labels, not 125; 3328 − 3102 = 226. Do not accept either 3327/3328 as a verified birth or departure date on that arithmetic. The headline is 3228, not 3328. The program's original constants, exact printed numerical chart, calendar and time convention remain missing.
 
 Our July 21 Julian simulation at apparent midnight does return dark Aṣṭamī, but the Moon is 63.3856° (Mṛgaśiras), lagna 76.7016° (Mithuna), and Sun 150.2676° (Kanyā). The reported Rohiṇī and Taurus combination is not reproduced. The nominal midnight is a comparison assumption, not Bansal's recovered observation. A one-day difference from Raman advances the Moon substantially and does not repair Venus's discrepancy.
@@ -145,6 +155,8 @@ The report supplies a backward chronology and proprietary software names, not a 
 | Simultaneous angular passes / 97 samples | 0 | 0 |
 
 ## 5. Swami Gyananand Saraswati — 21 July 3227 BCE
+
+<!-- AUTHOR_CHART Gyananand -->
 
 [Times of India, 8 September 2004](https://timesofindia.indiatimes.com/articleshow/844211.cms) reports the conference result: 21 July 3227 BCE, departure 18 February 3102 BCE at 14:27:30. The study drew on scripture and software, reportedly using age at war, a 36-year following interval and the contemporary Kali-year count. These claims are not a fully available peer-reviewed numerical reconstruction and the report's precise scriptural attributions require independent verification. The elapsed-life figure stated in the article depends on the calendar/counting convention and should not be used as an exact independent equation.
 
@@ -174,6 +186,8 @@ This date is one civil year after Bansal's stated date, not a minor timing varia
 
 ## 6. N.S. Rajaram — broad historical period
 
+<!-- AUTHOR_CHART Rajaram -->
+
 [A Search for the Historical Krishna, author essay reprint](https://hinduperspective.com/2013/12/01/a-search-for-the-historical-krishna-n-s-rajaram/). Rajaram argues for roughly 3200–3000 BCE as a period of life, not a birth date or a horoscope. His argument uses literature referring to Kṛṣṇa, seasonal/precessional reasoning (about 70 days × 72 years per day ≈ 5,040 years), and an interpretation of Greek accounts of generations (138 × 20 + 330 ≈ 3090 BCE). These are approximate calculations dependent on the identification of people and texts, rainfall/month convention, generation length and textual interpretation. For example, 18 vs 22 years per generation changes the illustrative generational estimate to 2814–3366 BCE. None restricts a single natal tithi, clock time or planetary longitude. The essay's archaeological and historical identifications are hypotheses, not independently established here. There is no exact chart to score against the native engine.
 
 ### Technical adjudication
@@ -202,3 +216,9 @@ The labels differ by 1,306 years and 477,037 native civil days (moonrise-to-moon
 ## 8. Reproducibility and epistemic boundaries
 
 The original forward date table is generated by `python scripts/extend_birth_gallery.py` using the existing `Native` evaluator, its conventional date conversion and Mathurā horizon. All four exact published date labels are evaluated on an explicitly assumed proleptic Julian calendar at apparent local midnight; the author's actual calendar is unknown where not specified. Native midpoint and date diagnostic values are not copied from modern ephemerides. See [date diagnostic CSV](engine/derived/researcher_date_diagnostics.csv) and [original residual JSON](audit/residual_audit.json). Rao and Rajaram have no supplied exact civil birth date. Blank exact targets must remain unknown; no researcher is awarded a numeric agreement score without published numeric comparison values. This section is a research comparison, not a confirmation of any proposed historical year.
+
+## 9. Consolidated researcher comparison — all evidence
+
+<!-- AUTHOR_SUMMARY -->
+
+The common trajectory is the same archived reference across every author, without a calendar anchor. The 3227 BCE and 4533 BCE dated rows are separate native forward diagnostics; a low residual is not evidence that a unique historical date has been found. For scholars with no dated horoscope, the comparison is categorical only. No source degrees are interpolated from sign centres.

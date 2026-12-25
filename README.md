@@ -63,3 +63,12 @@ The Birth charts gallery shows all seven individuals: five preserved archived ch
 - [Individual researcher comparison](research/Comparative_Chronology.md): six researchers, separate evidence quality and forward diagnostics.
 - [Eight-branch date audit](engine/derived/researcher_gate_diagnostics.csv): Julian and Gregorian label sensitivity, angular miss distances, and Moonrise offsets. Reproduce: `python scripts/audit_researcher_claims.py`. It uses the frozen kernel, not an altered model.
 - The gallery supports North Indian fixed-house diamond and South Indian fixed-sign D1 layouts with all classical grahas, Lagna, nakṣatra and pāda. Twins remain illustrative.
+
+
+## Expanded Sanskrit corpus and author-by-author charts
+
+- [Complete research-range Sanskrit corpus](research/Complete_Sanskrit_Research_Corpus.md) — 4,179 numbered records in 83 ranges; full relevant chapters, complete Appendix I No. 67, Bhāgavata 10.1–33, both Lagadha recensions and all native Sūrya Siddhānta chapters. The selected-verse commentary-free constraint audit remains separate.
+- [Flat Sanskrit record ledger](research/Complete_Sanskrit_Verse_Ledger.csv) and [coverage ledger](research/Sanskrit_Coverage_Ledger.csv).
+- [Bhāgavata lexical candidates](research/Bhagavata_10_1_33_lexical_candidates.csv) — candidate words only, not automatically hard astronomical gates.
+- [Researcher comparison](research/Comparative_Chronology.md), [source/native/common chart data](engine/derived/researcher_chart_comparison.json), [per-body residuals](engine/derived/researcher_chart_comparison.csv) and [all-author consolidated data](engine/derived/researcher_comparison_summary.csv). Source charts distinguish exact degrees, sign-level statements, antipodal inferences and missing values. Neither a modern ephemeris nor a new calibration was used.
+- Rebuild comparisons with `python scripts/compare_researcher_charts.py`, then `python scripts/build_dashboard.py` and `node scripts/test_dashboard.cjs`.
