@@ -39,7 +39,7 @@ assert.match(get("author-chart-Fagan").innerHTML,/5\/8/);
 assert.match(get("author-chart-Rao").innerHTML,/not a same-date error/);
 assert.match(get("author-chart-Rajaram").innerHTML,/No source natal positions published/);
 assert.equal(count("author-summary-table",/class="compare-person"/g),9);
-assert.equal(count("author-summary-table",/class="comparison-table"/g),26);
+assert.equal(count("author-summary-table",/class="comparison-table"/g),27);
 assert.equal(Object.keys(D.researcher_charts.witnesses).length,21);
 assert.match(get("author-summary-table").innerHTML,/Consolidated planetary deviation matrix/);
 const matrix=get("author-summary-table").innerHTML.match(/class="comparison-table-wrap comparison-matrix"[\s\S]*?<\/table>/)[0];
@@ -111,6 +111,60 @@ assert.equal(statusFor(evidenceCells.rise[0],'Undated reference'),'partial');
 assert.equal(statusFor(evidenceCells.balarama[7],'Native at moonrise'),'partial');
 assert.equal(statusFor(evidenceCells.balarama[8],'Native at moonrise'),'partial');
 assert.equal(statusFor(evidenceCells.joint[8],'Native at moonrise'),'yes');
+
+// Aggregate every displayed textual status independently from the detailed matrix.
+// Alternative J/G views are kept separate; the joint row counts only once.
+const expectedViews=[];
+for(const [j,a] of D.researcher_charts.authors.entries()){
+ expectedViews.push({id:a.key+'-source',group:'source',states:textKeys.map(k=>statusFor(evidenceCells[k][j+1],'Published / reported'))});
+ for(const b of a.branches){
+  const id=b.calendar==='Julian'?'J':'G';
+  expectedViews.push({id:a.key+'-'+id,group:'native',states:textKeys.map((k,i)=>statusFor(evidenceCells[k][j+1],i>=9?'Native J / G':'Native '+id))});
+ }
+}
+for(const [id,j,label] of [['Ref',0,'Undated reference'],['3227',7,'Native at moonrise'],['4533',8,'Native at moonrise']]){
+ expectedViews.push({id:id+'-model',group:'model',states:textKeys.map(k=>statusFor(evidenceCells[k][j],label))});
+}
+const summaryTable=get("author-summary-table").innerHTML.match(/class="comparison-table-wrap status-summary"[\s\S]*?<\/table>/)[0];
+const summaryRows=[...summaryTable.matchAll(/<tr role="row" data-status-view="([^"]+)"[^>]*>([\s\S]*?)<\/tr>/g)];
+assert.equal(summaryRows.length,17);
+assert.equal(expectedViews.length,17);
+const classes=['yes','no','partial','unknown'],statuses=['Pass','Fail','Partial','Not evaluable','Total'];
+const summaryCounts={};
+for(const [id,v] of expectedViews.map(v=>[v.id,v])){
+ const row=summaryRows.find(r=>r[1]===id);
+ assert.ok(row,'missing count row '+id);
+ const actual=[...row[2].matchAll(/data-status-count="([^"]+)">[\s\S]*?<span class="(?:gate-result (?:yes|no|partial|unknown)|count-total)">(\d+)<\/span>/g)];
+ assert.deepEqual(actual.map(r=>r[1]),statuses);
+ const nums=actual.map(r=>Number(r[2])),expected=classes.map(c=>v.states.filter(s=>s===c).length);
+ assert.deepEqual(nums,[...expected,19],id);
+ assert.equal(nums.slice(0,4).reduce((a,b)=>a+b,0),19);
+ summaryCounts[id]=nums.slice(0,4);
+}
+assert.deepEqual(summaryCounts['Raman-source'],[4,3,0,12]);
+assert.deepEqual(summaryCounts['Ref-model'],[7,2,2,8]);
+assert.deepEqual(summaryCounts['3227-model'],[5,4,2,8]);
+assert.deepEqual(summaryCounts['4533-model'],[8,1,2,8]);
+const allPass=textKeys.filter((k,i)=>expectedViews.every(v=>v.states[i]==='yes'));
+assert.equal(allPass.length,0);
+assert.match(get("author-summary-table").innerHTML,/data-universal-pass="0"/);
+const sharedModel=textKeys.filter((k,i)=>expectedViews.filter(v=>v.group==='model').every(v=>v.states[i]==='yes'));
+assert.deepEqual(sharedModel,['solar','rohiṇī','ashtami','lagna']);
+const commonSource=textKeys.filter((k,i)=>{
+ const x=expectedViews.filter(v=>v.group==='source').map(v=>v.states[i]);
+ return x.filter(z=>z==='yes').length>=2&&x.every(z=>z==='yes'||z==='unknown');
+});
+assert.deepEqual(commonSource,['solar','lagna']);
+const nativeFail=textKeys.filter((k,i)=>expectedViews.filter(v=>v.group==='native').every(v=>v.states[i]==='no'));
+assert.deepEqual(nativeFail,['yoga','joint']);
+assert.equal([...matrix.matchAll(/All 3 model configurations pass/g)].length,4);
+assert.equal([...matrix.matchAll(/All scored published sources pass · 3\/6 covered/g)].length,2);
+assert.equal([...matrix.matchAll(/All 8 native date branches fail/g)].length,2);
+assert.equal([...matrix.matchAll(/All 3 model configurations partial/g)].length,1);
+assert.equal([...matrix.matchAll(/All 3 model configurations fail/g)].length,1);
+assert.match(html,/@media\(max-width:700px\)[\s\S]*?\.status-summary \{overflow:visible;border:0\}/);
+console.log("PASS: 17 evidence-view totals × 19 statuses; 323 matrix-to-summary reconciliations and commonality scope checks.");
+
 assert.equal([...matrix.matchAll(/data-matrix-kind="evidence"/g)].length,19);
 assert.equal([...matrix.matchAll(/data-matrix-kind="planet"/g)].length,10);
 assert.equal([...matrix.matchAll(/class="matrix-mobile-label"/g)].length,290);
