@@ -57,7 +57,7 @@ def render_md(source):
         if a.startswith("> "):
             block=[]
             while i<len(lines) and lines[i].startswith("> "):
-                block.append(inline(lines[i][2:]))
+                block.append(html.escape(lines[i][2:]))
                 i+=1
             lang="sa" if any(re.search(r"[\u0900-\u097f]", x) for x in block) else "sa-Latn"
             out.append('<blockquote class="sanskrit-lines" lang="'+lang+'">'+"\n".join(block)+"</blockquote>")
@@ -112,6 +112,7 @@ template=text("scripts/dashboard_template.html")
 for key,path in [
  ("REGISTER","research/Birth_Text_Constraint_Register.md"),
  ("VERSES","research/Selected_Sanskrit_Verses.md"),
+ ("CORPUS","research/Sanskrit_Verse_Corpus.md"),
  ("RESEARCHERS","research/Comparative_Chronology.md"),
  ("TWINS","research/Twin_Chart_Sensitivity.md"),
  ("AUDIT","research/Planetary_Residual_Audit.md"),

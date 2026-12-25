@@ -55,3 +55,11 @@ Last consolidated: 25 December 2026.
 ## Expanded research dashboard
 
 The Birth charts gallery shows all seven individuals: five preserved archived charts and two explicitly illustrative twin age-slice forward evaluations. These twin examples are not solved natal charts. The same illustrative extension is available for all 17 nominal seeds. Reproduce with `python scripts/extend_birth_gallery.py` after restoring the native witness archive. The Other researchers section compares Raman, Rao, Fagan, Bansal, Gyananand and Rajaram, with four separate native date diagnostics on assumed proleptic Julian labels. See `research/Comparative_Chronology.md`, `research/Twin_Chart_Sensitivity.md` and `research/Selected_Sanskrit_Verses.md`. The mobile file reader previews CSV, JSON, Markdown and other text files with paginated content; binary archives remain downloadable. The five-person witness, archived charts, engine constants and prior numerical residuals are untouched.
+
+
+### Expanded primary-source and comparative audit
+
+- [Original Sanskrit verse corpus](research/Sanskrit_Verse_Corpus.md): root passages from all nine source sections, including apparatus and distinct ritual witnesses.
+- [Individual researcher comparison](research/Comparative_Chronology.md): six researchers, separate evidence quality and forward diagnostics.
+- [Eight-branch date audit](engine/derived/researcher_gate_diagnostics.csv): Julian and Gregorian label sensitivity, angular miss distances, and Moonrise offsets. Reproduce: `python scripts/audit_researcher_claims.py`. It uses the frozen kernel, not an altered model.
+- The gallery supports North Indian fixed-house diamond and South Indian fixed-sign D1 layouts with all classical grahas, Lagna, nakṣatra and pāda. Twins remain illustrative.

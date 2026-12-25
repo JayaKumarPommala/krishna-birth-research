@@ -13,13 +13,16 @@ class Element {
 }
 const ids=new Map();function get(id){if(!ids.has(id))ids.set(id,new Element(id));return ids.get(id)}
 get("research-data").textContent=data;
-for(const [id,value] of Object.entries({dataset:"reference",tier:"all",metric:"solar_relative_resid","stage-body":"Moon","file-filter":""}))get(id).value=value;
+for(const [id,value] of Object.entries({dataset:"reference","chart-format":"north",tier:"all",metric:"solar_relative_resid","stage-body":"Moon","file-filter":""}))get(id).value=value;
 const tabs=["overview","charts","trajectory","dates","researchers","residuals","texts","method","files"].map(get);
 get("register-doc").children=[{textContent:"Rohiṇī",hidden:false},{textContent:"Other",hidden:false}];
 const loc={hash:""},context={document:{getElementById:get,querySelectorAll:s=>s===".panel"||s==="#nav button"?tabs:[]},location:loc,history:{replaceState:(_,__,h)=>loc.hash=h},window:{addEventListener(){},scrollTo(){}},console};
 vm.createContext(context);vm.runInContext(code,context);
 const D=JSON.parse(data),count=(id,p)=>[...get(id).innerHTML.matchAll(p)].length;
 assert.equal(count("metrics",/class="stat"/g),4);
+assert.equal(count("south",/class="number"/g),12);
+assert.equal(count("birth-gallery",/class="number"/g),84);
+get("chart-format").value="south";get("chart-format").onchange();
 assert.equal(count("south",/class="sign /g),12);
 assert.equal(count("graha-table",/<tr>/g),11);
 assert.match(get("south").innerHTML,/Kṛṣṇa/);
