@@ -72,3 +72,5 @@ The Birth charts gallery shows all seven individuals: five preserved archived ch
 - [Bhāgavata lexical candidates](research/Bhagavata_10_1_33_lexical_candidates.csv) — candidate words only, not automatically hard astronomical gates.
 - [Researcher comparison](research/Comparative_Chronology.md), [source/native/common chart data](engine/derived/researcher_chart_comparison.json), [per-body residuals](engine/derived/researcher_chart_comparison.csv) and [all-author consolidated data](engine/derived/researcher_comparison_summary.csv). Source charts distinguish exact degrees, sign-level statements, antipodal inferences and missing values. Neither a modern ephemeris nor a new calibration was used.
 - Rebuild comparisons with `python scripts/compare_researcher_charts.py`, then `python scripts/build_dashboard.py` and `node scripts/test_dashboard.cjs`.
+
+- [Complete consolidated researcher comparison](engine/derived/researcher_consolidated_full.csv): 10 author/calendar rows, all nine grahas and lagna, exact residuals or sign-boundary distances, signed native-minus-common differences, textual gates, and claim status. No missing published source chart positions are filled.

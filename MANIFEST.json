@@ -7,8 +7,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7714,
-      "sha256": "5f0d5154cfc9a7a2ff8cbf2a78c01c5b995cc8a393271817ca5a0b2ffefeddfc"
+      "bytes": 8038,
+      "sha256": "a0a45c5a70687bf9440e377131a6cfc853e2302b15cefccd3ee4ded624b5919f"
     },
     {
       "path": "archive/optimization/ENGINE_OPTIMIZATION_REPORT.md",
@@ -237,18 +237,23 @@
     },
     {
       "path": "engine/derived/researcher_chart_comparison.csv",
-      "bytes": 10090,
-      "sha256": "e754f7d86430b0af071da61850786140c05ea0542cb98539e9940851e5c1c217"
+      "bytes": 13433,
+      "sha256": "090c28e9a1b6ba6b38fa8d30d8d16f524177f996f72cc8742440e56ce6e5bc3d"
     },
     {
       "path": "engine/derived/researcher_chart_comparison.json",
-      "bytes": 93962,
-      "sha256": "e75f95f6766dd5927e4254f04166ee16c87f7ab17b0dac7d5d4526c0d250ea97"
+      "bytes": 165702,
+      "sha256": "8148888e8de2bd65fcd750c8d0d27a238bcd369b1ce0e0c2bf15e8d862ad2004"
     },
     {
       "path": "engine/derived/researcher_comparison_summary.csv",
       "bytes": 1409,
       "sha256": "189ca8d02b7e5552adecc1df76d96825d4ffe6f23418c5d319342d4cd25d59a2"
+    },
+    {
+      "path": "engine/derived/researcher_consolidated_full.csv",
+      "bytes": 25647,
+      "sha256": "86eb423d02752c648f15f45f2f9fb2f79293070a40eb4c351ad0905a4b6fa827"
     },
     {
       "path": "engine/derived/researcher_date_diagnostics.csv",
@@ -327,8 +332,8 @@
     },
     {
       "path": "research/Comparative_Chronology.md",
-      "bytes": 26240,
-      "sha256": "d7749c194862f42368fdddb09d0fca85c17d85f3b4ce083a031c83b854e68404"
+      "bytes": 27084,
+      "sha256": "fc442ad2f1f3c603276e3a83c75a49c581ad6e414942e5d2e9b429cd0a65e4ff"
     },
     {
       "path": "research/Complete_Sanskrit_Research_Corpus.md",
@@ -382,13 +387,13 @@
     },
     {
       "path": "scripts/compare_researcher_charts.py",
-      "bytes": 6467,
-      "sha256": "b90cc8837a8690e44555ef156da6cbccd1e4737f3c419cff21d2ebd7b7f1c66d"
+      "bytes": 15660,
+      "sha256": "c1ea90af4b8d2443861a4885745501117e357b5c094090dbcb5b7264cc8d6b60"
     },
     {
       "path": "scripts/dashboard_template.html",
-      "bytes": 58420,
-      "sha256": "9ad8a2684056c587e450e64e1cc508dc315920f152eac3c55ee0d78d87ac3399"
+      "bytes": 69636,
+      "sha256": "8308d2eb96581889851153f5ecfa2d984788deabc69106019db70b6226c686bc"
     },
     {
       "path": "scripts/expand_sanskrit_corpus.py",
@@ -407,8 +412,8 @@
     },
     {
       "path": "scripts/test_dashboard.cjs",
-      "bytes": 5347,
-      "sha256": "762c189cc199d6d65b56c717c432dce2dbf198103b17607fbd40236a9cd7d533"
+      "bytes": 6756,
+      "sha256": "316f856e584bc63846217d5a1461a4434416f180e38e0f8b6dd40f0b25eb1fff"
     }
   ]
 }

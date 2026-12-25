@@ -39,11 +39,34 @@ assert.match(get("author-chart-Fagan").innerHTML,/5\/8/);
 assert.match(get("author-chart-Rao").innerHTML,/not a same-date error/);
 assert.match(get("author-chart-Rajaram").innerHTML,/No source natal positions published/);
 assert.equal(count("author-summary-table",/<tr>/g),10);
+assert.equal(count("author-summary-table",/class="compact-graha"/g),90);
+assert.match(get("author-summary-table").innerHTML,/Δ common/);
+assert.match(get("author-summary-table").innerHTML,/Moonrise|moonrise/);
+assert.match(get("author-summary-table").innerHTML,/Karaṇa/);
+assert.match(get("author-summary-table").innerHTML,/Named lunar month/);
+assert.match(get("author-summary-table").innerHTML,/solar-relative Δ/);
+assert.match(get("author-summary-table").innerHTML,/boundary miss/);
+assert.equal(D.researcher_charts.authors[0].branches[0].text_gates.angular.length,5);
+assert.ok(Math.abs(D.researcher_charts.authors[0].branches[0].rows[0].signed_residual-9.492146915609737)<1e-9);
+assert.ok(D.researcher_charts.authors[4].branches[0].rows.every(x=>x.signed_residual===null&&x.native_minus_common_deg!==null));
+for(const key of ["Bansal","Gyananand","Rajaram"]){
+ get("research-chart-format").value="north";get("research-chart-format").onchange();
+ assert.equal(count("author-chart-"+key,/class="blank-house"/g),12);
+ const card=get("author-chart-"+key).innerHTML.split("</article>")[0];
+ assert.ok(!card.includes('class="planet"')&&!card.includes('lagna-fill'));
+}
+
 get("research-calendar").value="Gregorian";get("research-calendar").onchange();
 assert.match(get("author-chart-Raman").innerHTML,/41\.915/);
 get("research-chart-format").value="south";get("research-chart-format").onchange();
 assert.equal(count("author-chart-Raman",/class="sign /g),36);
 assert.equal(count("author-chart-Rao",/class="sign /g),24);
+for(const key of ["Bansal","Gyananand","Rajaram"]){
+  const card=get("author-chart-"+key).innerHTML.split("</article>")[0];
+  assert.equal([...card.matchAll(/class="sign /g)].length,12);
+  assert.ok(!card.includes('class="graha"'));
+}
+
 assert.match(html,/id="complete-verse-doc"/);
 assert.match(html,/01,115.028d@067_0062/);
 assert.match(html,/GS 1.10.45/);
