@@ -39,7 +39,7 @@ assert.match(get("author-chart-Fagan").innerHTML,/5\/8/);
 assert.match(get("author-chart-Rao").innerHTML,/not a same-date error/);
 assert.match(get("author-chart-Rajaram").innerHTML,/No source natal positions published/);
 assert.equal(count("author-summary-table",/class="compare-person"/g),9);
-assert.equal(count("author-summary-table",/class="comparison-table"/g),27);
+assert.equal(count("author-summary-table",/class="comparison-table"/g),28);
 assert.equal(Object.keys(D.researcher_charts.witnesses).length,21);
 assert.match(get("author-summary-table").innerHTML,/Consolidated planetary deviation matrix/);
 const matrix=get("author-summary-table").innerHTML.match(/class="comparison-table-wrap comparison-matrix"[\s\S]*?<\/table>/)[0];
@@ -162,6 +162,89 @@ assert.equal([...matrix.matchAll(/All scored published sources pass · 3\/6 cove
 assert.equal([...matrix.matchAll(/All 8 native date branches fail/g)].length,2);
 assert.equal([...matrix.matchAll(/All 3 model configurations partial/g)].length,1);
 assert.equal([...matrix.matchAll(/All 3 model configurations fail/g)].length,1);
+
+// Independently verify matched denominators, status restrictions and exact
+// angular/time residuals against archived source/native data and matrix states.
+const matchKeys=['solar','rohiṇī','ashtami','yoga','lagna','weekday','rise','karana'];
+const domainKeys=matchKeys.slice(0,5);
+const srcViews=expectedViews.filter(v=>v.group!=='model');
+function expectedAngle(modelKey,k){
+ const m=modelKey==='Ref'?D.researcher_charts.common_native:D.researcher_charts.dated_references[modelKey];
+ const row=modelKey==='Ref'?D.births.find(x=>x.person==='Krishna'):D.dated_constraints.find(x=>String(x.year_BCE)===modelKey);
+ return k==='solar'?m.Sun:k==='rohiṇī'?m.Moon:k==='lagna'?m.Lagna:Number(row[k==='ashtami'?'elongation_deg':'yoga_deg']);
+}
+const angleDelta=(a,b)=>((a-b+180)%360+360)%360-180;
+const angleMiss=(v,lo,hi)=>v>=lo&&v<hi?0:Math.min(Math.abs(angleDelta(v,lo)),Math.abs(angleDelta(v,hi)));
+for(const key of ['Ref','3227','4533']){
+ const groups=JSON.parse(vm.runInContext('JSON.stringify(matchedGroups(D.researcher_charts,researchModels(D.researcher_charts).find(m=>m.key==='+JSON.stringify(key)+')))',context));
+ assert.equal(groups.length,14);
+ const model=expectedViews.find(v=>v.id===key+'-model');
+ let n=0,deltas=0;
+ for(const g of groups){
+  const comparison=srcViews.find(v=>v.id===g.key);
+  assert.ok(comparison);
+  const [authorKey,basis]=g.key.split('-'),a=D.researcher_charts.authors.find(a=>a.key===authorKey);
+  const br=a.branches.find(b=>(b.calendar==='Julian'?'J':'G')===basis);
+  const expected=matchKeys.filter(k=>{
+   const i=textKeys.indexOf(k);
+   return ['yes','no'].includes(model.states[i])&&['yes','no'].includes(comparison.states[i])&&(k!=='rise'||(key!=='Ref'&&!!br));
+  });
+  assert.deepEqual(g.rows.map(r=>r.k),expected,g.key);
+  n+=g.rows.length;
+  for(const r of g.rows){
+   const i=textKeys.indexOf(r.k);
+   assert.equal(r.mc.status,model.states[i]==='yes'?'Pass':'Fail');
+   assert.equal(r.rc.status,comparison.states[i]==='yes'?'Pass':'Fail');
+   const expectedOutcome=r.mc.status==='Pass'?(r.rc.status==='Pass'?'both-pass':'case-fail'):(r.rc.status==='Pass'?'model-fail':'both-fail');
+   assert.equal(r.outcome,expectedOutcome);
+   if(domainKeys.includes(r.k)){
+    const mc=expectedAngle(key,r.k),rc=br?br.text_gates.angular.find(x=>x.key===r.k).native_deg:a.source_chart_gate_values[r.k];
+    if(rc!==null){
+     assert.equal(r.deviation.unit,'deg');
+     assert.ok(Math.abs(r.deviation.delta-angleDelta(rc,mc))<1e-9);
+     const domain=D.researcher_charts.gate_definitions.find(x=>x[0]===r.k);
+     assert.ok(Math.abs(r.deviation.modelMiss-angleMiss(mc,domain[4],domain[5]))<1e-9);
+     assert.ok(Math.abs(r.deviation.caseMiss-angleMiss(rc,domain[4],domain[5]))<1e-9);
+     deltas++;
+    }else{
+     assert.equal(r.deviation.unit,'sign');assert.equal(r.deviation.delta,null);
+     const body={solar:'Sun','rohiṇī':'Moon',lagna:'Lagna'}[r.k],si=a.common.find(x=>x.body===body).source_sign;
+     assert.ok(Math.abs(r.deviation.minimum-angleMiss(mc,si*30,si*30+30))<1e-9);
+    }
+   }
+   if(r.k==='rise'){
+    const row=D.dated_constraints.find(x=>String(x.year_BCE)===key);
+    assert.equal(r.deviation.unit,'min');
+    assert.ok(Math.abs(r.deviation.delta-(br.text_gates.moonrise_limb_min-Number(row.moonrise_minus_midnight_min)))<1e-9);
+    assert.ok(Math.abs(r.deviation.modelMiss-Math.max(0,Math.abs(Number(row.moonrise_minus_midnight_min))-48))<1e-9);
+    assert.ok(Math.abs(r.deviation.caseMiss-Math.max(0,Math.abs(br.text_gates.moonrise_limb_min)-48))<1e-9);
+   }
+   if(r.k==='karana'){assert.equal(r.deviation.unit,'category');assert.equal(r.deviation.delta,null);}
+   if(r.k==='weekday'){const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];const row=D.dated_constraints.find(x=>String(x.year_BCE)===key);assert.equal(r.deviation.delta,(days.indexOf(br.text_gates.weekday)-days.indexOf(key==='Ref'?'Wednesday':row.weekday_before_sunrise)+10)%7-3);}
+  }
+ }
+ assert.equal(n,key==='Ref'?66:74);
+ assert.equal(deltas,45);
+ for(const [a,qty] of [['Raman',6],['Rao',2],['Fagan',2],['Bansal',0],['Gyananand',0],['Rajaram',0]])assert.equal(groups.find(g=>g.key===a+'-source').rows.length,qty);
+ console.log('PASS: '+key+' matched comparison ('+n+' common pairs, '+deltas+' exact angular residuals).');
+ const markup=vm.runInContext('matchedTable(D.researcher_charts,researchModels(D.researcher_charts).find(m=>m.key==='+JSON.stringify(key)+'))',context);
+ assert.equal([...markup.matchAll(/data-match-key="/g)].length,n);
+ assert.equal([...markup.matchAll(/data-match-key="joint"/g)].length,0);
+ assert.equal([...markup.matchAll(/data-match-key="rise"/g)].length,key==='Ref'?0:8);
+ assert.equal([...markup.matchAll(/data-common-count="0"/g)].length,3);
+ assert.equal([...markup.matchAll(/data-match-unit="sign"/g)].length,4);
+ assert.match(markup,/Exact Δ unavailable/);
+ assert.ok(!markup.includes('Δ Ref ')); // every signed residual is to the selected model
+}
+const matched=get("author-summary-table").innerHTML.match(/class="comparison-table-wrap matched-comparison"[\s\S]*?<\/table>/)[0];
+assert.equal([...matched.matchAll(/data-match-key="/g)].length,66);
+for(const k of matchKeys.filter(k=>k!=='rise'))assert.ok(matched.includes(w[k][1].replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")));
+const filtered=vm.runInContext('matchedTable(D.researcher_charts,researchModels(D.researcher_charts)[0],"Raman","source")',context);
+assert.equal([...filtered.matchAll(/data-matched-view="/g)].length,1);
+assert.equal([...filtered.matchAll(/data-match-key="/g)].length,6);
+assert.match(html,/@media\(max-width:840px\)\{[\s\S]*?\.matched-comparison \{border:0;max-width:100%;overflow:visible;min-width:0\}/);
+assert.match(html,/@media\(max-width:600px\)\{\s*#author-summary-table \.matched-comparison \.comparison-table tr \{grid-template-columns:minmax\(0,1fr\)\}/);
+
 assert.match(html,/@media\(max-width:700px\)[\s\S]*?\.status-summary \{overflow:visible;border:0\}/);
 console.log("PASS: 17 evidence-view totals × 19 statuses; 323 matrix-to-summary reconciliations and commonality scope checks.");
 

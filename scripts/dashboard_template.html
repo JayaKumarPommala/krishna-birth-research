@@ -151,6 +151,37 @@
  #author-summary-table .common-coverage {padding:.7rem}
 }
 
+#comp-matched {scroll-margin-top:5rem}
+#author-summary-table .matched-controls {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin:1rem 0}
+#author-summary-table .matched-controls label {display:grid;gap:.3rem;font-weight:650;min-width:0}
+#author-summary-table .matched-controls select {width:100%;min-width:0;max-width:100%}
+#author-summary-table .matched-comparison {overflow:visible;min-width:0}
+#author-summary-table .matched-comparison .comparison-table {min-width:0;table-layout:fixed}
+#author-summary-table .matched-comparison .comparison-table th:first-child {width:34%}
+#author-summary-table .matched-comparison .matched-group th {width:auto;background:#dbe8e3;color:#173a3d;font-size:17px;font-weight:650;padding:.75rem}
+#author-summary-table .matched-comparison .matched-empty td {background:#f3f4ee}
+#author-summary-table .matched-comparison .matched-outcome {display:block;margin:.3rem 0}
+#author-summary-table .matched-comparison .match-case-fail td:last-child,#author-summary-table .matched-comparison .match-both-fail td:last-child {background:#fbe1dc}
+#author-summary-table .matched-comparison .match-model-fail td:last-child {background:#fff0d2}
+#author-summary-table .matched-comparison .match-both-pass td:last-child {background:#e1eee5}
+#author-summary-table .matched-comparison .matched-mobile-label {display:none}
+#author-summary-table .matched-comparison .matched-number {font-weight:650;font-variant-numeric:tabular-nums;font-size:17px}
+@media(max-width:840px){
+ #author-summary-table .matched-controls {grid-template-columns:minmax(0,1fr)}
+ #author-summary-table .matched-comparison {border:0;max-width:100%;overflow:visible;min-width:0}
+ #author-summary-table .matched-comparison .comparison-table {display:block;width:100%;min-width:0;max-width:100%;background:transparent}
+ #author-summary-table .matched-comparison .comparison-table thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ #author-summary-table .matched-comparison .comparison-table tbody {display:block;width:100%;min-width:0}
+ #author-summary-table .matched-comparison .comparison-table tr {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;min-width:0;max-width:100%;margin:0 0 .65rem;border:1px solid #c7d5cd;border-radius:7px;background:#fffefa;overflow:visible}
+ #author-summary-table .matched-comparison .comparison-table th[scope="rowgroup"],#author-summary-table .matched-comparison .comparison-table th[scope="row"] {display:block;grid-column:1/-1;width:auto;min-width:0;max-width:100%;position:static;border:0;border-bottom:1px solid #c7d5cd;padding:.7rem;overflow-wrap:anywhere}
+ #author-summary-table .matched-comparison .comparison-table td {display:block;width:auto;min-width:0;max-width:100%;border:0;border-bottom:1px solid #d5dcd6;padding:.65rem;overflow-wrap:anywhere;white-space:normal}
+ #author-summary-table .matched-comparison .comparison-table tr td:last-child {grid-column:1/-1}
+ #author-summary-table .matched-comparison .matched-mobile-label {display:block;color:#173a3d;font-weight:750;font-size:15px;margin-bottom:.35rem}
+}
+@media(max-width:600px){
+ #author-summary-table .matched-comparison .comparison-table tr {grid-template-columns:minmax(0,1fr)}
+}
+
 </style>
 </head>
 <body>
@@ -519,10 +550,97 @@ function commonCoverageBlock(views,coverage){
  const nativeFail=list(k=>c[k].native.Fail===g.native.length);
  return '<div class="common-coverage" id="constraint-common-coverage" data-universal-pass="'+universal+'"><h6>Which constraints are common?</h6><p><strong>Universal pass across all '+views.length+' evidence views:</strong> '+list(k=>c[k].all.Pass===views.length)+' ('+universal+'/'+keys.length+'). Every view must be Pass; missing or partial evidence cannot count as agreement.</p><p><strong>All '+g.source.length+' published researcher views pass:</strong> '+sourceAll+'. <strong>All scored published sources pass (at least two):</strong> '+sourceScored+'. This is limited coverage, not a universal pass.</p><p><strong>All '+g.native.length+' native J/G date branches pass:</strong> '+nativePass+'. <strong>Shared failures:</strong> '+nativeFail+'.</p><p><strong>Common to all '+g.model.length+' of our model configurations:</strong> '+modelPass+'. <strong>Fails in every model:</strong> '+list(k=>c[k].model.Fail===g.model.length)+'. <strong>Partial in every model:</strong> '+list(k=>c[k].model.Partial===g.model.length)+'.</p><p><strong>Not evaluable in every view:</strong> '+list(k=>c[k].all['Not evaluable']===views.length)+'. These are shared gaps, not tests passed. Highlights are attached to the corresponding textual rows below.</p></div>';
 }
+// Strict pairwise comparisons: independent, binary-evaluable shared constraints.
+// The composite 'joint' scan/snapshot row is excluded from the matched set to
+// avoid comparing different diagnostic windows or counting component gates twice.
+function researchModels(d){
+ const models=[{key:'Ref',name:'Our undated common trajectory',birth:'Relative phase family · no date',native:d.common_native,row:D.births.find(x=>x.person==='Krishna'),isRef:true}];
+ for(const key of ['3227','4533']){
+  const row=D.dated_constraints.find(x=>String(x.year_BCE)===key);
+  models.push({key,name:'Our conditional '+key+' BCE',birth:row.reference_Julian_date+' (Julian) · at moonrise',native:d.dated_references[key],row,isRef:false});
+ }
+ return models;
+}
+const matchedKeys=()=>[...D.researcher_charts.gate_definitions.map(g=>g[0]),'weekday','rise','karana'];
+const binaryEvaluable=c=>c.status==='Pass'||c.status==='Fail';
+const finiteNumber=v=>v!==null&&v!==undefined&&v!==''&&Number.isFinite(Number(v));
+function intervalMiss(v,lo,hi){
+ return v>=lo&&v<hi?0:Math.min(Math.abs(commonDelta(v,lo)),Math.abs(commonDelta(v,hi)));
+}
+function matchedDeviation(m,k,mc,rc,a,b){
+ const domain=gateLookup(k);
+ if(domain&&finiteNumber(mc.angle)&&finiteNumber(rc.angle)){
+  return {unit:'deg',delta:commonDelta(rc.angle,mc.angle),modelMiss:intervalMiss(mc.angle,domain[4],domain[5]),caseMiss:intervalMiss(rc.angle,domain[4],domain[5]),text:'Shortest signed case − model angle; gate boundary distances are unsigned. Upper bounds are exclusive.'};
+ }
+ if(domain&&!b&&finiteNumber(mc.angle)){
+  const body={solar:'Sun','rohiṇī':'Moon',lagna:'Lagna'}[k],r=body&&a.common.find(x=>x.body===body);
+  if(r&&finiteNumber(r.source_sign)){
+   const lo=r.source_sign*30,hi=lo+30;
+   return {unit:'sign',delta:null,minimum:intervalMiss(mc.angle,lo,hi),text:'Minimum separation from reported sign; exact source longitude and signed degree deviation are unavailable.'};
+  }
+ }
+ if(k==='weekday'&&b){
+  const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const i=days.indexOf(m.isRef?'Wednesday':m.row.weekday_before_sunrise),j=days.indexOf(b.text_gates.weekday);
+  if(i>=0&&j>=0)return {unit:'weekday',delta:(j-i+10)%7-3,text:'Shortest cyclic weekday displacement, case − model (days modulo 7), not an elapsed birth-date interval. Budhe interpretation is conditional.'};
+ }
+ if(k==='rise'&&b&&!m.isRef&&finiteNumber(m.row.moonrise_minus_midnight_min)&&finiteNumber(b.text_gates.moonrise_limb_min)){
+  const rm=Number(m.row.moonrise_minus_midnight_min),rr=Number(b.text_gates.moonrise_limb_min);
+  return {unit:'min',delta:rr-rm,modelMiss:Math.max(0,Math.abs(rm)-48),caseMiss:Math.max(0,Math.abs(rr)-48),text:'Upper-limb rise offsets relative to apparent midnight; signed case − model difference and time outside ±48 min.'};
+ }
+ if(k==='karana')return {unit:'category',delta:null,text:(mc.value===rc.value?'Same karaṇa classification.':'Different karaṇa classifications: '+mc.value+' → '+rc.value+'.')+' Conditional Bava gate; no longitude residual is assigned to a category.'};
+ return {unit:'category',delta:null,text:'Categorical test only; no exact numeric residual available.'};
+}
+function matchedGroups(d,m,author='all',basis='all'){
+ const groups=[];
+ for(const a of d.authors.filter(a=>author==='all'||author===a.key)){
+  const variants=[{id:'source',label:'Published / reported',branch:null},...a.branches.map(b=>({id:b.calendar==='Julian'?'J':'G',label:'Native '+b.calendar+' date · apparent midnight',branch:b}))];
+  for(const v of variants.filter(v=>basis==='all'||v.id===basis)){
+   const rows=[];
+   for(const k of matchedKeys()){
+    const mc=modelCheck(m,k),rc=v.branch?nativeCheck(v.branch,k):sourceCheck(a,k);
+    if(!binaryEvaluable(mc)||!binaryEvaluable(rc))continue;
+    if(k==='rise'&&(!v.branch||m.isRef||!finiteNumber(m.row.moonrise_minus_midnight_min)||!finiteNumber(v.branch.text_gates.moonrise_limb_min)))continue;
+    const outcome=mc.status==='Pass'?(rc.status==='Pass'?'both-pass':'case-fail'):(rc.status==='Pass'?'model-fail':'both-fail');
+    rows.push({k,mc,rc,outcome,deviation:matchedDeviation(m,k,mc,rc,a,v.branch)});
+   }
+   groups.push({key:a.key+'-'+v.id,author:a.name,birth:a.birth,basis:v.label,rows});
+  }
+ }
+ return groups;
+}
+function matchDeviationMarkup(v){
+ const signed=(n,unit,digits=3)=>(n>0?'+':'')+num(n,digits)+' '+unit;
+ let html='';
+ if(v.unit==='deg')html=deltaBadge(v.delta,'Δ model ')+'<div class="matrix-note">Gate miss: model '+num(v.modelMiss,3)+'° · case '+num(v.caseMiss,3)+'°</div>';
+ else if(v.unit==='sign')html='<span class="delta unknown">Exact Δ unavailable</span><div class="matrix-note">Minimum sign separation '+num(v.minimum,3)+'°</div>';
+ else if(v.unit==='min')html='<span class="matched-number">Δ '+esc(signed(v.delta,'min'))+'</span><div class="matrix-note">Outside window: model '+num(v.modelMiss,3)+' min · case '+num(v.caseMiss,3)+' min</div>';
+ else if(v.unit==='weekday')html='<span class="matched-number">Δ '+esc(signed(v.delta,'day(s)',0))+'</span>';
+ else html='<span class="delta unknown">Categorical only</span>';
+ return html+'<div class="matrix-note">'+esc(v.text)+'</div>';
+}
+function matchedTable(d,m,author='all',basis='all'){
+ const groups=matchedGroups(d,m,author,basis),labels=['Textual constraint / Sanskrit reference','Selected model','Researcher / native case','Deviation and status difference'];
+ const outcomeText={'both-pass':'Both pass','case-fail':'Researcher / native case fails; model passes','model-fail':'Model fails; researcher / native case passes','both-fail':'Both fail'};
+ const mobileLabel=l=>'<span class="matched-mobile-label" aria-hidden="true">'+esc(l)+'</span>';
+ const body=groups.map(g=>{
+  const rows=g.rows,n=rows.length,mp=rows.filter(r=>r.mc.status==='Pass').length,rp=rows.filter(r=>r.rc.status==='Pass').length;
+  const counts=Object.fromEntries(Object.keys(outcomeText).map(k=>[k,rows.filter(r=>r.outcome===k).length]));
+  const heading='<tr role="row" class="matched-group"><th role="rowheader" scope="rowgroup" colspan="4"><strong>'+esc(g.author)+' · '+esc(g.basis)+'</strong><div class="comparison-note">'+esc(g.birth)+' · '+n+' common evaluable / 19 total</div>'+(n?'<div class="comparison-note">Model '+mp+'P / '+(n-mp)+'F · Case '+rp+'P / '+(n-rp)+'F · Both pass '+counts['both-pass']+' · Case only fails '+counts['case-fail']+' · Model only fails '+counts['model-fail']+' · Both fail '+counts['both-fail']+'</div>':'')+'</th></tr>';
+  const entries=rows.map(r=>{
+   const w=d.witnesses[r.k],v=r.deviation,domain=gateLookup(r.k);
+   return '<tr role="row" class="match-'+r.outcome+'" data-match-key="'+esc(r.k)+'" data-match-unit="'+esc(v.unit)+'"'+(v.delta!==null?' data-match-delta="'+esc(v.delta)+'"':'')+' data-model-status="'+esc(r.mc.status)+'" data-case-status="'+esc(r.rc.status)+'"><th role="rowheader" scope="row">'+witnessLabel(r.k)+(domain?'<div class="matrix-note">['+num(domain[4],3)+'°, '+num(domain[5],3)+'°)</div>':'')+'<div class="matrix-note">'+esc(w[2])+'</div></th><td role="cell">'+mobileLabel('Selected model')+checkBlock(m.name,{...r.mc,angle:null,key:null,...(r.k==='rise'?{note:'Archived upper-limb rise from the native dated-candidate root; limit ±48 min.'}:{})})+'</td><td role="cell">'+mobileLabel('Researcher / native case')+checkBlock(g.basis,{...r.rc,angle:null,key:null})+'</td><td role="cell">'+mobileLabel(labels[3])+'<span class="matched-outcome"><strong>'+esc(outcomeText[r.outcome])+'</strong></span>'+matchDeviationMarkup(v)+'</td></tr>';
+  }).join("");
+  return '<tbody role="rowgroup" data-matched-view="'+esc(g.key)+'" data-common-count="'+n+'">'+heading+(n?entries:'<tr class="matched-empty" role="row"><td role="cell" colspan="4">'+esc('No common evaluable constraint for this evidence basis. Missing or partial evidence is excluded, not counted as a failure.')+'</td></tr>')+'</tbody>';
+ }).join("");
+ return '<div class="comparison-table-wrap matched-comparison"><table class="comparison-table" role="table" aria-label="Pairwise common-evaluable textual constraint comparison"><thead role="rowgroup"><tr role="row">'+labels.map(l=>'<th scope="col" role="columnheader">'+esc(l)+'</th>').join("")+'</tr></thead>'+body+'</table></div>'+(groups.length?'':'<p>No published or date-branch evidence for the selected filter.</p>');
+}
+function matchedSection(d,models){
+ return '<section aria-labelledby="comp-matched"><h5 id="comp-matched">Matched comparison — common evaluable constraints only</h5><p>Compare each researcher against our undated reference (default) or either dated model. The denominator is the pairwise intersection of complete Pass/Fail tests, not all 19 rows. A single global intersection across all six published researcher views is empty because several have no independently scorable natal values; the matched sets therefore cannot be used as a common-denominator ranking. Include the five angular gates, weekday, Bava karaṇa and, when both upper-limb offsets are available, moonrise. Exclude Partial and Not evaluable, and the dependent joint gate: a snapshot and a 97-sample scan are not equivalent. Other textual chronology and month checks lack a shared complete evaluation. Neither J/G nor a sign-only reported chart is an independent numerical source measurement.</p><p><strong>Deviation direction:</strong> case − selected model. Angular residuals are shortest signed differences; boundary misses are unsigned distances to an allowed interval. A reported sign has no exact longitude; only the minimum separation is shown. Time offsets are in minutes relative to apparent midnight; weekday differences are cyclic, not elapsed ages. Angular thresholds and conditional Garga checks do not determine historical validity. Model values at moonrise and author-date angles at apparent midnight are distinct stored evaluation times.</p><div class="matched-controls"><label>Our model<select id="matched-model">'+models.map(m=>'<option value="'+esc(m.key)+'">'+esc(m.name)+'</option>').join("")+'</select></label><label>Researcher<select id="matched-author"><option value="all">All researchers</option>'+d.authors.map(a=>'<option value="'+esc(a.key)+'">'+esc(a.name)+'</option>').join("")+'</select></label><label>Evidence basis<select id="matched-basis"><option value="all">Published and native date branches</option><option value="source">Published only</option><option value="J">Native Julian</option><option value="G">Native Gregorian</option></select></label></div><div id="matched-output" aria-live="polite">'+matchedTable(d,models[0])+'</div></section>';
+}
 function consolidatedComparison(d){
  let refs=d.common_native,bodies=Object.keys(refs);
- let models=[{key:'Ref',name:'Our undated common trajectory',birth:'Relative phase family · no date',native:refs,row:D.births.find(x=>x.person==="Krishna"),isRef:true}];
- for(let yr of ['3227','4533']){let row=D.dated_constraints.find(x=>String(x.year_BCE)===yr);models.push({key:yr,name:'Our conditional '+yr+' BCE',birth:row.reference_Julian_date+' (Julian) · at moonrise',native:d.dated_references[yr],row,isRef:false})}
+ let models=researchModels(d);
  const links=(key,name,birth)=>'<a class="comparison-author" href="#comp-'+esc(key)+'">'+esc(name)+'</a><div class="comparison-note">'+esc(birth)+'</div>';
  const views=constraintStatusViews(d,models),coverage=commonConstraintCoverage(views);
  const matrixHeaders=['Graha / textual constraint','Our common Ref<br><span class="matrix-note">absolute native longitude</span>',...d.authors.map(a=>links(a.key,a.name,a.birth)),...models.filter(m=>!m.isRef).map(m=>links(m.key,m.name,m.birth)),'Exact Sanskrit references / constraint'];
@@ -565,7 +683,7 @@ function consolidatedComparison(d){
  let details=d.authors.map(a=>'<section class="compare-person" id="comp-'+esc(a.key)+'"><h5>'+esc(a.name+' — '+a.birth)+'</h5><p>'+esc(a.note)+' <a href="'+esc(a.url)+'">Source report</a>.</p><h6>All nine grahas and lagna</h6>'+authorPlanetTable(a)+'<h6>Author’s claims and relevant Sanskrit references</h6>'+authorClaims(a)+'<h6>Independent textual constraint audit</h6>'+gateTable(a)+'</section>').join("");
  details+=models.map(m=>'<section class="compare-person" id="comp-'+esc(m.key)+'"><h5>'+esc(m.name)+'</h5><p>'+esc(m.birth)+'</p>'+modelPlanetTable(m.native,refs)+modelGateTable(m.native,m.row,m.isRef)+'</section>').join("");
  return '<div class="comparison-report"><p>Ref = undated native Kṛṣṇa trajectory; Src = published/reported source; J/G = native forward calculations at the author’s proposed Julian/Gregorian date label, local apparent midnight. All numerical Δ Ref values are shortest signed longitude differences <strong>case − Ref</strong>. Source degree errors are not inferred from sign-only charts. J/G are our evaluations, not authors’ own computed positions.</p><h5>Researcher overview</h5>'+comparisonTable(["Researcher / chronology","Available evidence and comparison coverage"],summaryRows,"comparison-overview")+
- '<h5 id="comp-degrees">Consolidated planetary deviation matrix — degrees and textual constraint results</h5><h5 id="comp-status">Textual constraint totals — all researchers and our model</h5><p>Each row counts the same 19 textual/derived checks exactly once. Six published views, eight native Julian/Gregorian date branches and three model configurations are kept separate; no native branch is invented for Rao or Rajaram. J and G are alternative calendar assumptions, not additional independent researchers. The counts include the joint angular test and conditional rules, so they overlap and are not a weighted historical ranking.</p>'+statusTotalsTable(views,links)+commonCoverageBlock(views,coverage)+'<p class="deviation-legend"><span class="delta small">Green · |Δ| &lt; 1°</span> <span class="delta mid">Amber · 1° ≤ |Δ| &lt; 10°</span> <span class="delta large">Red · |Δ| ≥ 10°</span> <span class="delta unknown">Grey · N/A</span></p><p><strong>Colour usage:</strong> green = small angular difference, amber = moderate difference, red = large difference, grey = unavailable or not evaluable. These thresholds indicate angular differences, not historical validity. Sign-only cells use green “Sign matches” or red “Sign differs” categorically; a boundary miss is unsigned and is not a longitude residual. Separate textual statuses: Pass = test met; Fail = test not met; Partial = only a subset or archived proxy is available, not full verification; Not evaluable = no sufficiently specified data or computation. A conditional Garga test is not a narrative-core rejection.</p><div class="deviation-legend">'+statusFlag('Pass')+statusFlag('Fail')+statusFlag('Partial')+statusFlag('Not evaluable')+'</div><p><strong>Reading the table:</strong> first column = graha abbreviation and full name; Ref = our undated absolute longitude; researcher columns show published degrees (where available), then native calculated J/G degrees and Δ Ref. Positive Δ means case is east of Ref along the shortest arc; negative means west. Display rounds to three decimals only; calculations retain stored precision. Trailing zeroes do not imply greater precision in a published source. The 19 dedicated textual constraint rows include exact references, status and numerical evidence for each case. Use the row selector to focus on textual constraints or planetary degrees, and the case selector to compare just one researcher or dated hypothesis with our reference. On phones/tablets each row becomes a vertical comparison with the verse reference and researcher labels first, without horizontal scrolling. Larger screens retain the side-by-side matrix with local scrolling. Source claims alone never become numerical passes.</p>'+chartReading()+
+ '<h5 id="comp-degrees">Consolidated planetary deviation matrix — degrees and textual constraint results</h5><h5 id="comp-status">Textual constraint totals — all researchers and our model</h5><p>Each row counts the same 19 textual/derived checks exactly once. Six published views, eight native Julian/Gregorian date branches and three model configurations are kept separate; no native branch is invented for Rao or Rajaram. J and G are alternative calendar assumptions, not additional independent researchers. The counts include the joint angular test and conditional rules, so they overlap and are not a weighted historical ranking.</p>'+statusTotalsTable(views,links)+commonCoverageBlock(views,coverage)+matchedSection(d,models)+'<p class="deviation-legend"><span class="delta small">Green · |Δ| &lt; 1°</span> <span class="delta mid">Amber · 1° ≤ |Δ| &lt; 10°</span> <span class="delta large">Red · |Δ| ≥ 10°</span> <span class="delta unknown">Grey · N/A</span></p><p><strong>Colour usage:</strong> green = small angular difference, amber = moderate difference, red = large difference, grey = unavailable or not evaluable. These thresholds indicate angular differences, not historical validity. Sign-only cells use green “Sign matches” or red “Sign differs” categorically; a boundary miss is unsigned and is not a longitude residual. Separate textual statuses: Pass = test met; Fail = test not met; Partial = only a subset or archived proxy is available, not full verification; Not evaluable = no sufficiently specified data or computation. A conditional Garga test is not a narrative-core rejection.</p><div class="deviation-legend">'+statusFlag('Pass')+statusFlag('Fail')+statusFlag('Partial')+statusFlag('Not evaluable')+'</div><p><strong>Reading the table:</strong> first column = graha abbreviation and full name; Ref = our undated absolute longitude; researcher columns show published degrees (where available), then native calculated J/G degrees and Δ Ref. Positive Δ means case is east of Ref along the shortest arc; negative means west. Display rounds to three decimals only; calculations retain stored precision. Trailing zeroes do not imply greater precision in a published source. The 19 dedicated textual constraint rows include exact references, status and numerical evidence for each case. Use the row selector to focus on textual constraints or planetary degrees, and the case selector to compare just one researcher or dated hypothesis with our reference. On phones/tablets each row becomes a vertical comparison with the verse reference and researcher labels first, without horizontal scrolling. Larger screens retain the side-by-side matrix with local scrolling. Source claims alone never become numerical passes.</p>'+chartReading()+
  '<div class="matrix-controls"><label for="matrix-scope">Show comparison rows</label><select id="matrix-scope"><option value="all">All 29 rows — planetary values and textual constraints</option><option value="evidence">19 textual constraints and statuses</option><option value="planet">10 planetary and lagna rows</option></select><label for="matrix-case">Compare cases</label><select id="matrix-case"><option value="all">All researchers and model cases</option>'+matrixLabels.slice(2,-1).map((label,i)=>'<option value="'+(i+2)+'">'+esc(label)+'</option>').join("")+'</select></div>'+responsiveMatrix(matrixHeaders,matrixLabels,matrixRows)+'<p><a href="engine/derived/researcher_consolidated_full.csv">Complete consolidated CSV</a> · <a href="engine/derived/researcher_chart_comparison.csv">Per-body CSV</a> · <a href="research/Complete_Sanskrit_Research_Corpus.md">Full root-text corpus</a> · <a href="research/Sanskrit_Verse_Corpus.md">Selected root text and apparatus</a></p><p><strong>Evidence tiers:</strong> narrative; A = apparatus; G = Garga horoscopic witness; R = ritual; D = derived method. These exact references identify independent comparisons, not proof that each author cited every verse. Where no date or longitude is available the result is explicitly unscored.</p>'+details+'</div>';
 }
 function renderResearchCharts(){
@@ -589,6 +707,10 @@ function renderResearchCharts(){
 }
 $("author-summary-table").addEventListener("change",e=>{
  const root=$("author-summary-table"),mode=e.target.value;
+ if(['matched-model','matched-author','matched-basis'].includes(e.target.id)){
+  const d=D.researcher_charts,models=researchModels(d),m=models.find(x=>x.key===$("matched-model").value)||models[0];
+  $("matched-output").innerHTML=matchedTable(d,m,$("matched-author").value||'all',$("matched-basis").value||'all');
+ }
  if(e.target.id==="matrix-scope"){for(const row of root.querySelectorAll("[data-matrix-kind]"))row.classList.toggle("matrix-filtered",mode!=="all"&&row.dataset.matrixKind!==mode);}
  if(e.target.id==="matrix-case"){const wrapper=root.querySelector(".comparison-matrix");wrapper.classList.toggle("matrix-focused",mode!=="all");for(const el of wrapper.querySelectorAll("[data-matrix-column]")){const i=Number(el.dataset.matrixColumn);el.classList.toggle("matrix-filtered",mode!=="all"&&i>=2&&i<=9&&i!==Number(mode));}}
 });

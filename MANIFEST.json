@@ -7,8 +7,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9114,
-      "sha256": "0e255cbddb3649f3cb23742de0ca8dac52d092b992b0a10021772ca3e4a2727c"
+      "bytes": 9443,
+      "sha256": "f99805f482d01777237d4c9d301ec77dc60a4b590f8be4a80ebe6f9f5d712f8a"
     },
     {
       "path": "archive/optimization/ENGINE_OPTIMIZATION_REPORT.md",
@@ -332,8 +332,8 @@
     },
     {
       "path": "research/Comparative_Chronology.md",
-      "bytes": 29970,
-      "sha256": "0177f66f03948eb5fa9387e9583f34a568c824b86c82f0e8e82813eda01bcd0b"
+      "bytes": 31153,
+      "sha256": "9af45c64dd63bb826ac2272c5796415c2c58f7c0368c38578c85cd53df568e69"
     },
     {
       "path": "research/Complete_Sanskrit_Research_Corpus.md",
@@ -392,8 +392,8 @@
     },
     {
       "path": "scripts/dashboard_template.html",
-      "bytes": 104464,
-      "sha256": "5990c1cc88b91306cde92408ae421b85f882ac2d890ab3e58bca1aa99197b0dd"
+      "bytes": 118253,
+      "sha256": "53c96db9f2c0262f28584780841c413da7c2ec13035b7bd82498b54c5ea154a5"
     },
     {
       "path": "scripts/expand_sanskrit_corpus.py",
@@ -417,8 +417,8 @@
     },
     {
       "path": "scripts/test_dashboard.cjs",
-      "bytes": 17091,
-      "sha256": "c23661a48876de61e9757ee33946b109ac5d2cbc98c61508cf89fb7967e4220c"
+      "bytes": 23010,
+      "sha256": "9bb931743519d2d92c311984cc90184700397a3434baf20cb3c2c08a52ac3ed5"
     },
     {
       "path": "scripts/test_researcher_comparison.py",
