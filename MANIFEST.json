@@ -7,8 +7,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9443,
-      "sha256": "f99805f482d01777237d4c9d301ec77dc60a4b590f8be4a80ebe6f9f5d712f8a"
+      "bytes": 10189,
+      "sha256": "e836e519279ae5621c720065a880693bb147a8bc77046f73aa2e89f334c539ff"
     },
     {
       "path": "archive/optimization/ENGINE_OPTIMIZATION_REPORT.md",
@@ -64,6 +64,11 @@
       "path": "engine/angular_seeds_table.npy",
       "bytes": 8203664,
       "sha256": "f8379e0dc04f5f52ec25ad559ad965d2cec9001995ca3eae9ab80404e6116ebf"
+    },
+    {
+      "path": "engine/appendix_exaltation_audit.py",
+      "bytes": 17539,
+      "sha256": "2d98da18c7e1aa5372480806c93a4725d2f01d03316b0a72c1044dd5fdb08d6e"
     },
     {
       "path": "engine/archive_parts/constraint_rerun_witnesses.jsonl.gz.part-00",
@@ -184,6 +189,41 @@
       "path": "engine/derived/angular_residuals.csv",
       "bytes": 1312,
       "sha256": "e55e7e2055bbff851a337cca339c22a9018b620860c088220d5e57879f093bf2"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/B_interval_cells.csv",
+      "bytes": 13941,
+      "sha256": "4c4acd433e6a64354d25f729456a06170ec1388790ade4c18f8e801f1d5940d0"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/audit.log",
+      "bytes": 2963,
+      "sha256": "c1b8fc6b2b893256bbe30a5d3ef781c0ca50734759a84bed257f62b7bbf67b31"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/exact_offset_native_checks.csv",
+      "bytes": 9063,
+      "sha256": "fa101dfa9ca1e0b232ad512736533d06025797980951f12a204af2512fea3dd5"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/families.csv",
+      "bytes": 7379,
+      "sha256": "b15311459460222574924862cb10634616db5ca057bc9b0ed04c8e3e4df44273"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/lagadha_exact_offsets.csv",
+      "bytes": 387,
+      "sha256": "5fab529d4653550cb35705e1b309c386616eb2e4ee19a8fafa769d42e3aa7dca"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/lagadha_month_count_checks.csv",
+      "bytes": 889,
+      "sha256": "1bb1ca04ea0d8d926101542b3859fe04d97d88f24d6600a592131bd713fa5eca"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/results.json",
+      "bytes": 30562,
+      "sha256": "5c2c4f660fc321ba6f7c44cfe1d72f4eca0871ff86305000ccd6c4ed4c49cfa3"
     },
     {
       "path": "engine/derived/comparison_summary.json",
@@ -319,6 +359,11 @@
       "path": "engine/vj.py",
       "bytes": 3977,
       "sha256": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7"
+    },
+    {
+      "path": "research/Appendix_I_and_Five_Exaltation_Audit.md",
+      "bytes": 9169,
+      "sha256": "edca3cefd16a8032442dabc0c463e19c38d18f0b1885603608afcbd79be7e017"
     },
     {
       "path": "research/Bhagavata_10_1_33_lexical_candidates.csv",
