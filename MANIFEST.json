@@ -7,8 +7,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8038,
-      "sha256": "a0a45c5a70687bf9440e377131a6cfc853e2302b15cefccd3ee4ded624b5919f"
+      "bytes": 8239,
+      "sha256": "46871d7fb4ad0ca80f92a195ec70d4f73ced26b096f2bd60503692c5143f05e8"
     },
     {
       "path": "archive/optimization/ENGINE_OPTIMIZATION_REPORT.md",
@@ -237,13 +237,13 @@
     },
     {
       "path": "engine/derived/researcher_chart_comparison.csv",
-      "bytes": 13433,
-      "sha256": "090c28e9a1b6ba6b38fa8d30d8d16f524177f996f72cc8742440e56ce6e5bc3d"
+      "bytes": 13901,
+      "sha256": "4ad8353a7fcc2301907d5f0026512b41a4bd1d151c8d933495862edb6aeb9109"
     },
     {
       "path": "engine/derived/researcher_chart_comparison.json",
-      "bytes": 165702,
-      "sha256": "8148888e8de2bd65fcd750c8d0d27a238bcd369b1ce0e0c2bf15e8d862ad2004"
+      "bytes": 180095,
+      "sha256": "4bb9ffa48125a0e017c870276b95839de7ab5dd2f312b625fea8f48777a9e094"
     },
     {
       "path": "engine/derived/researcher_comparison_summary.csv",
@@ -252,8 +252,8 @@
     },
     {
       "path": "engine/derived/researcher_consolidated_full.csv",
-      "bytes": 25647,
-      "sha256": "86eb423d02752c648f15f45f2f9fb2f79293070a40eb4c351ad0905a4b6fa827"
+      "bytes": 84342,
+      "sha256": "841f30cb4cdb73ca892f3bcdba5af1d741d40415884b50711245dc2147c9bffb"
     },
     {
       "path": "engine/derived/researcher_date_diagnostics.csv",
@@ -327,13 +327,13 @@
     },
     {
       "path": "research/Birth_Text_Constraint_Register.md",
-      "bytes": 28234,
-      "sha256": "ee3c1bdc6b395a2ee282024e719ec781878d6e362183a351ac76cc5f3adca8f2"
+      "bytes": 28371,
+      "sha256": "c20f347e7aec196dc91af2d7482a8b185f350ec879cfbd823be734bee2c3f7cc"
     },
     {
       "path": "research/Comparative_Chronology.md",
-      "bytes": 27084,
-      "sha256": "fc442ad2f1f3c603276e3a83c75a49c581ad6e414942e5d2e9b429cd0a65e4ff"
+      "bytes": 27706,
+      "sha256": "744161e2efd9545829cba75c38ddb42417947141a4edcee0bb9d69dd7773306e"
     },
     {
       "path": "research/Complete_Sanskrit_Research_Corpus.md",
@@ -362,8 +362,8 @@
     },
     {
       "path": "research/Sanskrit_Verse_Corpus.md",
-      "bytes": 45312,
-      "sha256": "bc665a8ff695bfe2ad39918a8b445a41cc65b0677884f0213c9b36e7e9df2d93"
+      "bytes": 45562,
+      "sha256": "45aa603fbbf7a4657348639baaa90ad3ef2cda86bf336d5803ad36b6e902d29c"
     },
     {
       "path": "research/Selected_Sanskrit_Verses.md",
@@ -387,13 +387,13 @@
     },
     {
       "path": "scripts/compare_researcher_charts.py",
-      "bytes": 15660,
-      "sha256": "c1ea90af4b8d2443861a4885745501117e357b5c094090dbcb5b7264cc8d6b60"
+      "bytes": 16017,
+      "sha256": "676a229594f5adc69595c5c9b9adf2313c6b5366f54cb2b2107bae5852c6335a"
     },
     {
       "path": "scripts/dashboard_template.html",
-      "bytes": 69636,
-      "sha256": "8308d2eb96581889851153f5ecfa2d984788deabc69106019db70b6226c686bc"
+      "bytes": 76648,
+      "sha256": "7e3e9b97c2d3a3c71042db1428269d4c9d585a36fd4a32cafa56805cc423cde8"
     },
     {
       "path": "scripts/expand_sanskrit_corpus.py",
@@ -406,14 +406,24 @@
       "sha256": "a05ab2563087bf89c6f6c2876ab0c4666577a50301a0b982989deecc5ecc1858"
     },
     {
+      "path": "scripts/researcher_witnesses.py",
+      "bytes": 7095,
+      "sha256": "52d16f1b36d1a08aeb51b9752c570e8d464b8330923aeffd9b37d154461406e8"
+    },
+    {
       "path": "scripts/restore_archives.py",
       "bytes": 1613,
       "sha256": "0b8310796bedfd5bfa9cdfe58d01eb83f296018832d7754ecc5587ed7da892ef"
     },
     {
       "path": "scripts/test_dashboard.cjs",
-      "bytes": 6756,
-      "sha256": "316f856e584bc63846217d5a1461a4434416f180e38e0f8b6dd40f0b25eb1fff"
+      "bytes": 7371,
+      "sha256": "67377f37c7dac650680c8fe87a83131abfa650514830c77c4a4c990cb9c8df43"
+    },
+    {
+      "path": "scripts/test_researcher_comparison.py",
+      "bytes": 3054,
+      "sha256": "53625bd48d550f8f87a99c3dc35cc95ccef52281f468b63667a5cb210f12f869"
     }
   ]
 }

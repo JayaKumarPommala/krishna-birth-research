@@ -59,7 +59,7 @@
 | K09 | Viṣṇu 5.2.4 (C); Brahma 182.4 | Graha group moves properly across sky; favorable seasons. | Qualitative, cannot assign specific Jupiter/Saturn/etc. signs. |
 | K10 | Agni Purāṇa ch.183 (R); ch.12.5–7 (C) | Ritual Bhādrapada eighth with Rohiṇī and midnight; 12.6 narrative dark Aṣṭamī in Nabhas at midnight. | Separate the newly authenticated narrative witness from vrata. [Root 183](https://library.livingbliss.org/puranas/agni/183) |
 | K11 | Garga 1.11.23–24 (G) | Bhādra, *budhe*, dark eighth, Dhātṛ mansion, Harṣaṇa, Vṛṣabha at horizon, middle of night, Moon rising. | Conditional λMoon Rohiṇī, Harṣaṇa sum [173°20′,186°40′), Taurus horizon, Wednesday if vāra reading, timing window. No Jupiter or Saturn degrees. [Root](https://www.wisdomlib.org/hinduism/book/garga-samhita-english/d/doc1123000.html) |
-| K12 | Garga 4.5.18–21 (G/U) | Yājñavalkya prediction: repeated Bhādra/dark eighth/Dhātṛ/Harṣaṇa/Taurus/midnight/rising Moon; 100 + 15 years in preceding wording. Wisdomlib actually prints *vave*, not unambiguous *bave*. | Do not treat Bava as a certain karaṇa reading. If authenticated as Bava, it conflicts with the usual fixed karaṇa sequence on dark eighth. The 115 wording/attachment to reign or Dvāpara remainder must be interpreted before any age conversion; not a 125-year assumption. [Root](https://www.wisdomlib.org/hinduism/book/garga-samhita-english/d/doc1124744.html) |
+| K12 | Garga 4.5.18–21 (G/U) | Yājñavalkya prediction: repeated Bhādra/dark eighth/Dhātṛ/Harṣaṇa/Taurus/midnight/rising Moon; 100 + 15 years in preceding wording. Wisdomlib prints *vave*; Yugala 4.5.20 prints *bave* (see the complete ledger). | Do not treat Bava as a certain karaṇa reading. If the Yugala *bave* is interpreted as Bava, it conflicts with the usual fixed karaṇa sequence on dark eighth. The 115 wording/attachment to reign or Dvāpara remainder must be interpreted before any age conversion; not a 125-year assumption. [Root](https://www.wisdomlib.org/hinduism/book/garga-samhita-english/d/doc1124744.html) |
 | K13 | Ādi App. I 67.61–62 (A) | K is three months older than Arjuna, B three months older than K. | Separate literal-offset branch, not compatible with retained V371. |
 | K14 | HV/Viṣṇu/Bhāgavata narrative (C) | Birth in Mathurā of Devakī/Vasudeva, transfer to Vraja. | Mathurā horizon model; actual ancient birth coordinates/time reference not numerical observations. |
 
@@ -136,7 +136,7 @@ Three named-month schemes: amānta (bright then dark); pūrṇimānta (dark then
 
 B bright Ṣaṣṭhī T∈[5,6); K dark Aṣṭamī T∈[22,23). Thus 16 < ΔT < 18 mod cycle; mean centres 17 tithis = 16.72580645 d, with extra k lunations. Both Wednesday births under sunrise-to-sunrise: count actual sunrise crossings, not integer truncation of elapsed time. Same-lunation 16–18 tithis at the stipulated midday/midnight timing cannot bridge 14 or 21 crossings. 371 crossings is one feasible annual-gap branch, not mandated by text. In the idealized B noon/K midnight scenario Δdays=371.5 with k=12, allowed interval (369.93548387,371.90322581). Other gaps are possible if year/month/cadence restrictions loosen. Neither V371 nor exact 3 māsa may be silently substituted for the other.
 
-Bava check: if variant authentic, normal movable sequence begins with Bava on [6°,12°); at [264°,270°) Bālava; [270°,276°) Kaulava. Thus incompatibility applies only if *vave/bave* is established as Bava. It is not an independent astronomical rejection from the currently verified *vave* text.
+Bava check: in the Yugala *bave* reading, if interpreted as the karaṇa, normal movable sequence begins with Bava on [6°,12°); at [264°,270°) Bālava; [270°,276°) Kaulava. Thus incompatibility applies only when *bave* is interpreted as Bava. Wisdomlib has *vave*; preserve both readings. It is not a hard cross-witness astronomical rejection.
 
 ## 5. Mathematical clock and planetary rules
 
@@ -165,7 +165,7 @@ Bansal (Outlook, 4 Sep 2004) and Gyananand (Times of India, 8 Sep 2004) use 3102
 
 1. Pure Yādava narrative = core Bhāgavata, HV CE, VP/Brahma; conditional birth-star identification; no named individual graha sign.
 2. HV apparatus = optional star 597; separate Abhijit 598, not forced.
-3. Garga = named month, yoga, lagna, vāra/planet reading, mid-day window; keep edition variants separately. Five exaltations don't establish an exact configuration. Exclude unauthenticated Bava.
+3. Garga = named month, yoga, lagna, vāra/planet reading, mid-day window; keep edition variants separately. Five exaltations don't establish an exact configuration. Keep the conflicting Bava reading as a conditional variant, not a hard gate.
 4. Pāṇḍava CE = Y and birth order; Bhīma=Duryodhana day, Arjuna's Virāṭa natal statement, twins order. Apparatus natal data separate.
 5. Appendix age offsets = literal month branch; V371 explicitly conflicts, not a replacement. Shared ages are intervals.
 6. Yādava–Pāṇḍava order is proposed joint hypothesis, not a directly fixed seven-person relative chronology.

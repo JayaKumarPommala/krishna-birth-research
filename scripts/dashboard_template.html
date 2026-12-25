@@ -16,9 +16,57 @@
 .north{display:block;width:100%;max-width:440px;margin:.6rem auto;background:#fffaf0;border-radius:3px;overflow:visible}.north svg{display:block;width:100%;height:auto}.north .line{stroke:#96662b;stroke-width:1.5;fill:none}.north .number{font-size:14px;fill:#964321;font-weight:700}.north .planet{font-size:15px;fill:#233141;font-weight:650}.north .house{font-size:10px;fill:#795836}.north .lagna-fill{fill:#f8e4ad;stroke:none}.chart-format{padding:.85rem 1rem;background:var(--paper);border:1px solid var(--line);border-radius:8px;margin-bottom:1rem;display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}.chart-format label{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}.chart-format select{min-width:180px}.chart-key{font-size:.82rem;color:var(--muted);line-height:1.6}.naks-strip{display:grid;grid-template-columns:repeat(27,minmax(0,1fr));height:12px;width:100%;border-radius:2px;overflow:hidden;margin:.55rem 0 .3rem;border:1px solid #bfcac1}.naks-strip span{background:#dfe9df;border-right:1px solid white}.naks-strip .active{background:#a65c28}.naks-label{font-size:.82rem;font-weight:600;color:var(--ink)}.verse-filtered[hidden]{display:none!important}.doc .sanskrit-lines{overflow-wrap:break-word;word-break:normal;white-space:pre-wrap;line-height:1.8}.source-nav{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}.source-nav button{font-size:.83rem}.verse-corpus h4,.verse-corpus h5{scroll-margin-top:5rem}
 @media(max-width:600px){.north{max-width:100%}.chart-format{display:block}.chart-format select{width:100%}.north .number{font-size:15px}.north .planet{font-size:15px}.chart-key{font-size:.83rem}.doc .sanskrit-lines{font-size:1rem;line-height:1.75}}
 .research-chart-block{border-block:1px solid #d8c8a5;margin:1rem 0 1.5rem;padding-block:1rem}.research-chart-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:.9rem;align-items:start}.research-chart-grid>article{min-width:0;padding:.7rem;background:#fffaf3;border:1px solid #e4d9bc;border-radius:6px}.research-chart-grid h5{margin:0 0 .5rem}.research-chart-grid .north,.research-chart-grid .south{margin:.5rem auto}.research-chart-block details{margin-top:.7rem}.research-chart-block summary{cursor:pointer;font-weight:600}.research-chart-block .chart-key{margin:.3rem 0}.research-chart-block .unknown-chart{display:grid;place-items:center;text-align:center;min-height:145px;background:#f5efe3;border:1px dashed #b6a78c;padding:.8rem;color:#6c6255}.research-chart-block .south .graha-long{display:none}.research-chart-block .south .graha-short{display:inline}.research-chart-block .south .graha-deg{font-size:.68rem}.research-chart-block .south .sign-title{font-size:.7rem}.research-chart-block .south{max-width:440px}.author-summary{margin-top:1rem}@media(max-width:600px){.research-chart-grid{grid-template-columns:1fr}.research-chart-grid>article{padding:.5rem}.research-chart-block .south .graha-deg{font-size:.75rem}} 
-.blank-chart .blank-house{font-size:14px;font-weight:650;fill:#806d59}.blank-source-card .blank-chart{background:#fffaf0}.blank-source-card .south .center strong{font-size:.85rem}.blank-chart .sign{background:#fffaf0}.consolidated-full table{table-layout:fixed;min-width:0;width:100%;font-size:.84rem}.consolidated-full th:first-child{width:15%}.consolidated-full th:nth-child(2){width:15%}.consolidated-full th:nth-child(3){width:35%}.consolidated-full th:nth-child(4){width:35%}.consolidated-full td{vertical-align:top;white-space:normal;overflow-wrap:break-word}.consolidated-grahas,.consolidated-claims{display:grid;gap:.4rem}.compact-graha,.compact-gate{display:flex;flex-direction:column;gap:.13rem;background:#fcfaf3;border:1px solid #e6ddca;border-radius:5px;padding:.45rem .5rem;line-height:1.42;min-width:0}.compact-graha>strong,.compact-gate>strong{font-size:.92em;color:#704727}.compact-graha span,.compact-gate span{overflow-wrap:anywhere}.compact-graha b,.compact-gate b{font-weight:650;color:#315963}.compact-gate small{font-size:.76rem;line-height:1.3}.claim-list{margin:0;font-size:.85rem}.claim-list dt{font-weight:650;color:#704727}.claim-list dd{margin:0 0 .45rem}.consolidated-claims h6{font-size:.88rem;margin:.6rem 0 .2rem}.consolidated-full th{white-space:normal}.consolidated-full p{overflow-wrap:anywhere}
+.blank-chart .blank-house{font-size:14px;font-weight:650;fill:#806d59}.blank-source-card .blank-chart{background:#fffaf0}.blank-source-card .south .center strong{font-size:.85rem}.blank-chart .sign{background:#fffaf0}
 @media(max-width:600px){.verse-corpus .sanskrit-lines,.doc .sanskrit-lines{max-width:100%;min-width:0;white-space:pre-wrap;word-break:normal;overflow-wrap:break-word;hyphens:none;line-height:1.8}.research-chart-grid .north svg{overflow:hidden}.research-chart-grid .south .graha-deg{white-space:normal}}
-@media(max-width:840px){.consolidated-full .table-wrap{overflow:visible;max-width:100%;border:0}.consolidated-full table,.consolidated-full tbody,.consolidated-full tr,.consolidated-full td{display:block;min-width:0;width:100%;font-size:.94rem}.consolidated-full thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.consolidated-full tr{margin:.75rem 0;border:1px solid var(--line);border-radius:8px;overflow:hidden}.consolidated-full td{padding:.55rem .65rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.consolidated-full td:before{content:attr(data-label);display:block;font-weight:700;font-size:.78rem;color:var(--muted);margin-bottom:.35rem}.consolidated-full td:last-child{border-bottom:0}.compact-graha,.compact-gate{padding:.5rem;line-height:1.55}.claim-list{font-size:.94rem}}
+
+
+/* Consolidated comparison: true tables, not one cramped four-column wall of nested cards. */
+#author-summary-table .comparison-report {font-size:17px;line-height:1.6;min-width:0}
+#author-summary-table p {font-size:1em;line-height:1.6}
+#author-summary-table h5 {font-size:1.25rem;margin:1.6rem 0 .65rem;color:#193942}
+#author-summary-table h6 {font-size:1.1rem;margin:1.1rem 0 .6rem;color:#315963}
+#author-summary-table .comparison-table-wrap {max-width:100%;width:100%;margin:.65rem 0 1.2rem;overflow:auto;border:1px solid #d5dcd6;border-radius:8px}
+#author-summary-table .comparison-table {display:table;table-layout:fixed;border-collapse:collapse;font-size:16px;line-height:1.5;width:100%;min-width:0;background:#fffefa}
+#author-summary-table .comparison-table thead {display:table-header-group;position:static;width:auto;height:auto;overflow:visible;clip-path:none}
+#author-summary-table .comparison-table tbody {display:table-row-group;width:auto}
+#author-summary-table .comparison-table tr {display:table-row;width:auto;margin:0;border:0;border-radius:0;overflow:visible}
+#author-summary-table .comparison-table th,#author-summary-table .comparison-table td {display:table-cell;width:auto;min-width:0;font-size:16px;line-height:1.5;padding:.65rem .75rem;vertical-align:top;border:1px solid #d5dcd6;white-space:normal;overflow-wrap:anywhere;position:static}
+#author-summary-table .comparison-table td:before {content:none;display:none}
+#author-summary-table .comparison-table thead th {background:#dbe8e3;font-size:16px;font-weight:700;color:#173a3d}
+#author-summary-table .comparison-table tbody th {background:#f3f4ee;color:#1d3b43;text-align:left;font-weight:650}
+#author-summary-table .comparison-table tbody tr:nth-child(even) td {background:#f7f9f5}
+#author-summary-table .comparison-table tbody th:first-child,#author-summary-table .comparison-table thead th:first-child {width:32%}
+#author-summary-table .planet-detail-table th:first-child,#author-summary-table .model-detail-table th:first-child {width:24%}
+#author-summary-table .comparison-matrix .comparison-table {min-width:1740px}
+#author-summary-table .comparison-matrix th:first-child {width:235px;position:sticky;left:0;z-index:1}
+#author-summary-table .comparison-matrix th:not(:first-child) {width:150px}
+#author-summary-table .matrix-line {margin:0 0 .55rem}
+#author-summary-table .delta {display:inline-block;max-width:100%;border-radius:4px;padding:.16rem .42rem;font-weight:700;line-height:1.4;font-size:1em;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#author-summary-table .delta.small {background:#e1eee5;color:#215a39}
+#author-summary-table .delta.mid {background:#fff0d2;color:#79510b}
+#author-summary-table .delta.large {background:#fbe1dc;color:#8d3027}
+#author-summary-table .delta.unknown {background:#eef0f0;color:#596467;font-weight:600}
+#author-summary-table .deviation-legend {display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}
+#author-summary-table .deviation-legend>span:not(.delta) {margin-right:.75rem}
+#author-summary-table .gate-result {display:inline-block;border-radius:4px;padding:.14rem .4rem;font-weight:700}
+#author-summary-table .gate-result.yes {background:#e1eee5;color:#215a39}
+#author-summary-table .gate-result.no {background:#fbe1dc;color:#8d3027}
+#author-summary-table .comparison-note,#author-summary-table .ref-degree {font-size:.94em;line-height:1.45;color:#425c66;font-weight:400}
+#author-summary-table .witness-ref {font-size:15px;line-height:1.5;font-weight:400;color:#235e61;margin:.35rem 0}
+#author-summary-table .witness-sense {font-size:16px;line-height:1.5;margin:.45rem 0 0;color:#43565c}
+#author-summary-table .branch-line {margin:.32rem 0 .55rem;border-bottom:1px solid #d8ded8;padding-bottom:.4rem}
+#author-summary-table .branch-line:last-child {border:0;padding-bottom:0}
+#author-summary-table .compare-person {scroll-margin-top:5rem;border-top:2px solid #d1dcd5;margin-top:1.5rem;padding-top:.5rem}
+@media(max-width:840px){
+ #author-summary-table .comparison-matrix {display:none}
+ #author-summary-table .comparison-report {font-size:16px}
+ #author-summary-table .comparison-table th,#author-summary-table .comparison-table td {padding:.55rem .4rem;font-size:16px}
+ #author-summary-table .comparison-table thead th {font-size:15px}
+ #author-summary-table .comparison-table tbody th:first-child,#author-summary-table .comparison-table thead th:first-child {width:39%}
+ #author-summary-table .planet-detail-table th:first-child,#author-summary-table .model-detail-table th:first-child {width:26%}
+ #author-summary-table .planet-detail-table .comparison-note,#author-summary-table .model-detail-table .comparison-note {font-size:15px}
+ #author-summary-table .witness-ref {font-size:15px;overflow-wrap:anywhere}
+}
 </style>
 </head>
 <body>
@@ -73,7 +121,8 @@ function bars(items,suffix="°"){let max=Math.max(1,...items.map(x=>Math.abs(x[1
 function timeline(values){const max=Math.max(1,...values.filter(x=>x[1]!=null).map(x=>+x[1]));return '<div class="risechart">'+values.map(([name,d])=>'<div class="rise-row"><strong>'+esc(name)+'</strong><div class="rise-track">'+(d==null?'':'<span class="rise-dot" style="left:'+100*d/max+'%"></span>')+'</div><span class="num">'+(d==null?'Deferred':num(d,2)+' d')+'</span></div>').join("")+'</div>'}
 function openTab(id){if(!$(id)||!$(id).classList.contains("panel"))id="overview";document.querySelectorAll(".panel").forEach(s=>s.hidden=s.id!==id);document.querySelectorAll("#nav button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===id)));if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);window.scrollTo({top:0,behavior:"instant"})}
 $("nav").addEventListener("click",e=>{const b=e.target.closest("button[data-tab]");if(b)openTab(b.dataset.tab)});
-window.addEventListener("hashchange",()=>openTab(location.hash.slice(1)));
+function routeHash(){let id=location.hash.slice(1)||"overview";if(id.startsWith("comp-")&&$(id)){openTab("researchers");history.replaceState(null,"","#"+id);$(id).scrollIntoView({block:"start"});}else openTab(id)}
+window.addEventListener("hashchange",routeHash);
 $("metrics").innerHTML=stat(fmt(D.run.independent_seeds),"Deterministic phase samples")+stat(fmt(D.run.witness_count),"Archived witness representatives")+stat("17","Distinct nominal-year phase seeds")+stat(fmt(D.verification.verified_group_count),"Groups verified · zero failed");
 $("overview-timeline").innerHTML=timeline(order.map(k=>[names[k],D.births.find(x=>x.person===k)?.relative_day??null]));
 $("constraint-table").innerHTML=t(["Birth","Source layer","Active gate","Status"],D.constraints.map(r=>[names[r.subject]||r.subject,r.source_layer,r.active_model_gate,r.status]));
@@ -182,40 +231,91 @@ function sourceResidual(row,prefix=""){
 function sourcePosText(r){
  return r.source_lon!==null?angularText(r.source_lon):r.source_sign!==null?signText(r.source_sign)+" ("+r.source_status+")":"Not published"
 }
-function consolidatedGrahas(a){
- return '<div class="consolidated-grahas">'+a.common.map((r,i)=>{
-  const c=angularText(r.common_lon);
-  const sunrel=r.common_solar_relative_residual_deg===null?"":" · solar-relative Δ "+deltaFmt(r.common_solar_relative_residual_deg);
-  const dates=a.branches.map(b=>{const n=b.rows[i];return '<span><b>'+esc(b.calendar==="Julian"?"J":"G")+'</b> '+esc(angularText(n.native_lon)+" · "+sourceResidual(n)+" · Δ common "+deltaFmt(n.native_minus_common_deg)+(n.solar_relative_residual_deg===null?"":" · solar-relative Δ "+deltaFmt(n.solar_relative_residual_deg)))+'</span>'}).join("");
-  return '<div class="compact-graha" data-graha="'+esc(r.body)+'"><strong>'+esc(r.body)+'</strong><span><b>Source</b> '+esc(sourcePosText(r))+'</span><span><b>Ref</b> '+esc(c+" · "+sourceResidual(r,"common_")+sunrel)+'</span>'+dates+'</div>'
- }).join("")+'</div>'
+function comparisonTable(headers, rows, cls=""){
+ return '<div class="comparison-table-wrap '+cls+'"><table class="comparison-table"><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((v,i)=>i===0?'<th scope="row">'+v+'</th>':'<td>'+v+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>'
 }
-const claimLabels={season_month:"Season / month",rohiṇī:"Nakṣatra",ashtami:"Tithi",time:"Clock / lagna",chronology:"Relative chronology / Kali",other:"Other evidence and gaps"};
-function textGateCell(a){
- const claims='<dl class="claim-list">'+Object.entries(a.claims).map(([k,v])=>'<dt>'+esc(claimLabels[k]||k)+'</dt><dd>'+esc(v)+'</dd>').join("")+'</dl>';
- const gates=D.researcher_charts.gate_definitions.map(([key,label,witness,col,lo,hi],i)=>{
-  const p=a.source_chart_gate_values[key],reported=p===null||p===undefined?"":'<span><b>Source arithmetic:</b> '+esc(num(p,3)+"° · "+(p>=lo&&p<hi?"passes":"misses"))+'</span>';
-  const date=a.branches.map(b=>{let g=b.text_gates.angular[i];return '<span><b>'+esc(b.calendar==="Julian"?"J":"G")+'</b> '+esc(num(g.native_deg,3)+"° "+g.native_classification+" · "+(g.native_pass?"passes":"misses")+"; miss "+num(g.midnight_miss_deg,3)+"°; best ±48 min "+num(g.best_individual_miss_deg,3)+"°")+'</span>'}).join("");
-  return '<div class="compact-gate"><strong>'+esc(label)+'</strong><small>'+esc(witness+" · ["+num(lo,3)+"°, "+num(hi,3)+"°)")+'</small>'+reported+(date||'<span>Native at date: not evaluable.</span>')+'</div>'
- }).join("");
- const gRows=[
-  ["Budhavāra (Wednesday)","Garga 1.11.23–24; optional, not necessarily an author claim",b=>b.text_gates.weekday+" · "+(b.text_gates.wednesday?"passes":"misses")],
-  ["Midnight / moonrise","Harivaṃśa apparatus + Garga; ±48 min upper-limb test",b=>"geocentric "+num(b.text_gates.moonrise_geo_min,1)+" min; centre "+num(b.text_gates.moonrise_center_min,1)+" min; limb "+num(b.text_gates.moonrise_limb_min,1)+" min · "+(b.text_gates.limb_within_muhurta?"within":"outside")+" ±48 min"],
-  ["Karaṇa","Derived from 6° half-tithi; alleged Bava variant is not a hard gate",b=>b.text_gates.karana+" at midnight"],
-  ["Five angular gates together","97 one-minute samples, not a continuous mathematical proof",b=>b.text_gates.joint_hits+"/97 samples"]
- ].map(([label,witness,fn])=>'<div class="compact-gate"><strong>'+esc(label)+'</strong><small>'+esc(witness)+'</small>'+(a.branches.length?a.branches.map(b=>'<span><b>'+esc(b.calendar==="Julian"?"J":"G")+'</b> '+esc(fn(b))+'</span>').join(""):'<span>Native at date: not evaluable.</span>')+'</div>').join("");
- return '<div class="consolidated-claims"><h6>Author’s reported criteria</h6>'+claims+'<h6>Independent textual gates</h6>'+gates+gRows+'<div class="compact-gate"><strong>Named lunar month</strong><span>Śrāvaṇa/Nabhas or Bhādrapada: calendar convention unresolved; Siṃha is only a solar proxy.</span></div><div class="compact-gate"><strong>Linked narrative constraints</strong><span>Abhijit readings, favourable grahas, Appendix I three-month offsets, Balarāma’s natal markers, age sequence, 125 autumns and departure/Kali onset are separate evidence tiers; cannot be established by a lone dated Kṛṣṇa chart. Twins unsolved.</span></div></div>'
+const commonDelta=(v,c)=>(v-c+540)%360-180;
+function deltaBadge(v,label=""){
+ if(v===null||v===undefined||!Number.isFinite(v))return '<span class="delta unknown">N/A</span>';
+ let mag=Math.abs(v),level=mag<1?"small":mag<10?"mid":"large";
+ return '<span class="delta '+level+'">'+esc(label+deltaFmt(v))+'</span>'
 }
-function modelGrahas(native,common){
- return '<div class="consolidated-grahas">'+Object.entries(native).map(([body,v])=>{let delta=(v-common[body]+540)%360-180;return '<div class="compact-graha" data-graha="'+esc(body)+'"><strong>'+esc(body)+'</strong><span>'+esc(angularText(v))+'</span><span>'+esc("Δ common "+deltaFmt(delta))+'</span></div>'}).join("")+'</div>'
+function signBadge(r){
+ if(r.common_sign_match===null)return '<span class="delta unknown">N/A</span>';
+ if(r.common_sign_match)return '<span class="delta small">Sign matches</span>';
+ return '<span class="delta large">Sign differs · '+esc(num(r.common_sign_boundary_miss_deg,3))+'° boundary miss</span>'
 }
-function modelGateCell(native,row,isRef){
- const phase=row.elongation_deg;
- const values=[["Siṃha solar proxy",native.Sun,120,150],["Rohiṇī",native.Moon,40,160/3],["Kṛṣṇa Aṣṭamī",Number(phase),264,276],["Harṣaṇa",Number(row.yoga_deg),520/3,560/3],["Vṛṣabha lagna",native.Lagna,30,60]];
- return '<div class="consolidated-claims">'+values.map(([label,v,lo,hi])=>'<div class="compact-gate"><strong>'+esc(label)+'</strong><span>'+esc(num(v,3)+"° · "+(v>=lo&&v<hi?"passes":"misses"))+'</span></div>').join("")+
- '<div class="compact-gate"><strong>Moon / phase / yoga</strong><span>'+esc((isRef?row.SS_Moon_nakshatra:row.moon_nakshatra)+" pāda "+(isRef?row.SS_Moon_pada:row.moon_pada)+" · "+row.paksha+" "+row.tithi+" · "+row.yoga)+'</span></div>'+
- '<div class="compact-gate"><strong>Weekday / time</strong><span>'+esc(isRef?"Archived Wednesday branch; apparent hour "+num(row.local_apparent_hours,4)+" (−9.321 min from midnight).":row.weekday_before_sunrise+" · moonrise "+num(row.moonrise_minus_midnight_min,3)+" min from midnight")+'</span></div>'+
- '<div class="compact-gate"><strong>Linked chronology</strong><span>'+esc(isRef?"371-sunrise conditional branch; mutually incompatible exact Appendix I offsets remain isolated. No historical year or 125-year prior.":"This forward date has no independently established common birth trajectory or departure date; sampled phase-family comparison only.")+'</span></div></div>'
+function resultFlag(pass){return '<span class="gate-result '+(pass?'yes':'no')+'">'+(pass?'Pass':'Miss')+'</span>'}
+const unavailable='<span class="delta unknown">Not evaluable</span>';
+function sourceDeltaBadge(r){return r.source_lon!==null?deltaBadge(r.source_minus_common_deg):signBadge(r)}
+function exactRefs(k){let w=D.researcher_charts.witnesses[k];return w?'<div class="witness-ref">'+esc(w[1])+'</div>':""}
+function witnessLabel(k){let w=D.researcher_charts.witnesses[k];return '<strong>'+esc(w[0])+'</strong>'+exactRefs(k)}
+function gateRow(k,value){let w=D.researcher_charts.witnesses[k];return [witnessLabel(k),value+'<p class="witness-sense">'+esc(w[2])+'</p>']}
+const claimLabels={season_month:"Season / month", "rohiṇī":"Nakṣatra",ashtami:"Tithi",time:"Clock / lagna",chronology:"Relative chronology / Kali",other:"Other evidence and gaps"};
+function authorClaims(a){
+ const keys=D.researcher_charts.claim_witness_keys;
+ return comparisonTable(["Author’s reported criterion<br><small>Independent Sanskrit cross-reference</small>","Reported evidence / gaps"],Object.entries(a.claims).map(([k,v])=>[esc(claimLabels[k]||k)+keys[k].map(exactRefs).join("")+(k==='other'&&a.key==='Raman'?exactRefs('matsya'):""),esc(v)]),"claim-table")
+}
+function sourceToRef(r){
+ return (r.source_lon!==null?deltaBadge(r.source_minus_common_deg):signBadge(r))+
+  (r.source_lon!==null?'<div class="comparison-note">'+(r.common_sign_match?'Same sign':'Different sign')+(r.common_solar_relative_residual_deg===null?'':' · Solar-relative source − Ref '+esc(deltaFmt(-r.common_solar_relative_residual_deg)))+'</div>':"")
+}
+function authorPlanetTable(a){
+ return comparisonTable(["Graha / Ref","Published source / Δ Ref","Native at date / Δ Ref"],a.common.map((r,i)=>{
+  let src='<div>'+esc(sourcePosText(r))+'</div>'+sourceToRef(r);
+  let native=a.branches.length?a.branches.map(b=>{let n=b.rows[i];return '<div class="branch-line"><strong>'+esc(b.calendar==="Julian"?"J":"G")+'</strong> '+esc(angularText(n.native_lon))+'<br>'+deltaBadge(n.native_minus_common_deg,'Δ Ref ')+
+    '<div class="comparison-note">'+(n.signed_residual!==null?'Native − source '+esc(deltaFmt(n.signed_residual))+(n.sign_match?' · same sign':' · different sign')+(n.solar_relative_residual_deg===null?'':' · solar-relative '+esc(deltaFmt(n.solar_relative_residual_deg))):n.sign_match===null?'Source Δ unavailable':n.sign_match?'Source sign matches':'Source sign differs · '+esc(num(n.sign_boundary_miss_deg,3))+'° boundary miss')+'</div></div>'}).join(""):unavailable;
+  return ['<strong>'+esc(r.body)+'</strong><div class="comparison-note">'+esc(angularText(r.common_lon))+'</div>',src,native]
+ }),"planet-detail-table")
+}
+function gateTable(a){
+ const angular=D.researcher_charts.gate_definitions.map(([key,label,witness,col,lo,hi],i)=>{
+  let p=a.source_chart_gate_values[key];
+  let result='<div class="gate-domain">['+esc(num(lo,3))+'°, '+esc(num(hi,3))+'°)</div>';
+  result+=p===null||p===undefined?'<div>Source angular result: '+unavailable+'</div>':'<div><strong>Source:</strong> '+esc(num(p,3)+'°')+' '+resultFlag(p>=lo&&p<hi)+'</div>';
+  result+=a.branches.length?a.branches.map(b=>{let g=b.text_gates.angular[i];return '<div class="branch-line"><strong>'+esc(b.calendar==="Julian"?"J":"G")+'</strong> '+esc(num(g.native_deg,3)+'° '+g.native_classification)+' '+resultFlag(g.native_pass)+'<div class="comparison-note">Miss '+esc(num(g.midnight_miss_deg,3))+'° · best individual ±48 min '+esc(num(g.best_individual_miss_deg,3))+'°</div></div>'}).join(""):'<div>Dated native: '+unavailable+'</div>';
+  return gateRow(key,result)
+ });
+ const other=[
+ ["weekday",b=>esc(b.text_gates.weekday)+' '+resultFlag(b.text_gates.wednesday)],
+ ["rise",b=>'Geocentric '+esc(num(b.text_gates.moonrise_geo_min,1))+' min; centre '+esc(num(b.text_gates.moonrise_center_min,1))+' min; upper limb '+esc(num(b.text_gates.moonrise_limb_min,1))+' min '+(b.text_gates.limb_within_muhurta===null?unavailable:resultFlag(b.text_gates.limb_within_muhurta))],
+ ["karana",b=>esc(b.text_gates.karana)+' · conditional Bava '+resultFlag(b.text_gates.karana==="Bava")],
+ ["joint",b=>esc(b.text_gates.joint_hits+'/97 samples')]
+ ].map(([k,fn])=>gateRow(k,a.branches.length?a.branches.map(b=>'<div class="branch-line"><strong>'+esc(b.calendar==="Julian"?"J":"G")+'</strong> '+fn(b)+'</div>').join(""):unavailable));
+ return comparisonTable(["Textual constraint / exact Sanskrit references","Independent result and interpretation"],[...angular,...other,...['month','abhijit','grahas','balarama','offsets','ages','duration','kali','saptarshi','linked_events'].map(k=>gateRow(k,'<strong>Not established by a single natal chart.</strong>'))],"evidence-table")
+}
+function modelPlanetTable(native,common){
+ return comparisonTable(["Graha / Ref","Native longitude","Δ Ref"],Object.keys(common).map(body=>[esc(body)+'<div class="comparison-note">'+esc(angularText(common[body]))+'</div>',esc(angularText(native[body])),deltaBadge(commonDelta(native[body],common[body]))]),"model-detail-table")
+}
+function modelGateTable(native,row,isRef){
+ const values=[native.Sun,native.Moon,Number(row.elongation_deg),Number(row.yoga_deg),native.Lagna];
+ const angular=D.researcher_charts.gate_definitions.map(([k,label,w,col,lo,hi],i)=>gateRow(k,esc(num(values[i],3))+'° '+resultFlag(values[i]>=lo&&values[i]<hi)));
+ let offset=isRef?(Number(row.local_apparent_hours)-24)*60:Number(row.moonrise_minus_midnight_min);
+ return comparisonTable(["Textual constraint / exact Sanskrit references","Model result and interpretation"],[...angular,
+  gateRow('weekday',isRef?'Archived Wednesday branch':esc(row.weekday_before_sunrise)+' '+resultFlag(row.weekday_before_sunrise==='Wednesday')),
+  gateRow('rise',esc((isRef?'Archived local apparent time offset ':'Archived moonrise offset ')+num(offset,3)+' min')+' '+(isRef?'(not a new rise calculation)':resultFlag(Math.abs(offset)<=48))),
+  gateRow('karana',esc(karanaForAngle(Number(row.elongation_deg)))+' · conditional Bava '+resultFlag(karanaForAngle(Number(row.elongation_deg))==='Bava')),
+  gateRow('joint','Not the author-date 97-sample midnight diagnostic.'),
+  gateRow('month',isRef?'Archived relative phase; named month remains convention-dependent.':esc(row.months||'No month branch recorded')),
+  ...['abhijit','grahas','balarama','offsets','ages','duration','kali','saptarshi','linked_events'].map(k=>gateRow(k,k==='offsets'&&isRef?'371-sunrise branch is incompatible with exact three-month B→K; retained separately.':'Not established by this natal chart.'))
+ ],"evidence-table")
+}
+function karanaForAngle(v){let k=Math.floor(((v%360)+360)%360/6);return k===0?'Kiṃstughna':k>=57?['Śakuni','Catuṣpada','Nāga'][k-57]:['Bava','Bālava','Kaulava','Taitila','Gara','Vaṇija','Viṣṭi'][(k-1)%7]}
+function consolidatedComparison(d){
+ let refs=d.common_native,bodies=Object.keys(refs);
+ let models=[{key:'Ref',name:'Our undated common trajectory',birth:'Relative phase family · no date',native:refs,row:D.births.find(x=>x.person==="Krishna"),isRef:true}];
+ for(let yr of ['3227','4533']){let row=D.dated_constraints.find(x=>String(x.year_BCE)===yr);models.push({key:yr,name:'Our conditional '+yr+' BCE',birth:row.reference_Julian_date+' (Julian) · at moonrise',native:d.dated_references[yr],row,isRef:false})}
+ const matrixHeaders=['Researcher / case',...bodies.map(b=>esc(b)+'<div class="ref-degree">'+esc(num(refs[b],3))+'° Ref</div>')];
+ const links=(key,name,birth)=>'<a class="comparison-author" href="#comp-'+esc(key)+'">'+esc(name)+'</a><div class="comparison-note">'+esc(birth)+'</div>';
+ let matrixRows=d.authors.map(a=>[links(a.key,a.name,a.birth),...a.common.map((r,i)=>'<div class="matrix-line"><strong>Src</strong> '+sourceDeltaBadge(r)+'</div>'+a.branches.map(b=>'<div class="matrix-line"><strong>'+esc(b.calendar==="Julian"?"J":"G")+'</strong> '+deltaBadge(b.rows[i].native_minus_common_deg)+'</div>').join(""))]);
+ matrixRows.push(...models.map(m=>[links(m.key,m.name,m.birth),...bodies.map(b=>deltaBadge(commonDelta(m.native[b],refs[b]))) ]));
+ let summaryRows=d.authors.map((a,i)=>{let x=d.summary[i];return [links(a.key,a.name,a.birth)+'<div class="comparison-note">Departure: '+esc(a.departure)+'</div>',esc(x.source_coverage)+'<div>'+esc(x.date_comparison)+'</div><div>'+esc(x.common_sign_agreement)+'</div>']});
+ summaryRows.push(...models.map(m=>[links(m.key,m.name,m.birth),m.isRef?'10 native values; common reference only.':'10 computed positions; no independently established chronology.']));
+ let details=d.authors.map(a=>'<section class="compare-person" id="comp-'+esc(a.key)+'"><h5>'+esc(a.name+' — '+a.birth)+'</h5><p>'+esc(a.note)+' <a href="'+esc(a.url)+'">Source report</a>.</p><h6>All nine grahas and lagna</h6>'+authorPlanetTable(a)+'<h6>Author’s claims and relevant Sanskrit references</h6>'+authorClaims(a)+'<h6>Independent textual constraint audit</h6>'+gateTable(a)+'</section>').join("");
+ details+=models.map(m=>'<section class="compare-person" id="comp-'+esc(m.key)+'"><h5>'+esc(m.name)+'</h5><p>'+esc(m.birth)+'</p>'+modelPlanetTable(m.native,refs)+modelGateTable(m.native,m.row,m.isRef)+'</section>').join("");
+ return '<div class="comparison-report"><p>Ref = undated native Kṛṣṇa trajectory; Src = published/reported source; J/G = native forward calculations at the author’s proposed Julian/Gregorian date label, local apparent midnight. All numerical Δ Ref values are shortest signed longitude differences <strong>case − Ref</strong>. Source degree errors are not inferred from sign-only charts. J/G are our evaluations, not authors’ own computed positions.</p><h5>Researcher overview</h5>'+comparisonTable(["Researcher / chronology","Available evidence and comparison coverage"],summaryRows,"comparison-overview")+
+ '<h5>Consolidated planetary deviation matrix</h5><p class="deviation-legend">'+deltaBadge(0)+' <span>under 1°</span> '+deltaBadge(5)+' <span>1°–under 10°</span> '+deltaBadge(15)+' <span>10° or more</span> <span class="delta unknown">N/A</span> <span>unavailable</span></p><p>Colours indicate size of difference, not historical validity or fit gates. Sign-only cells give matches or unsigned distance to the reported sign boundary. On phones, the same data appear in the full-width tables below, without sideways scrolling.</p>'+
+ comparisonTable(matrixHeaders,matrixRows,"comparison-matrix")+'<p><a href="engine/derived/researcher_consolidated_full.csv">Complete consolidated CSV</a> · <a href="engine/derived/researcher_chart_comparison.csv">Per-body CSV</a> · <a href="research/Complete_Sanskrit_Research_Corpus.md">Full root-text corpus</a> · <a href="research/Sanskrit_Verse_Corpus.md">Selected root text and apparatus</a></p><p><strong>Evidence tiers:</strong> narrative; A = apparatus; G = Garga horoscopic witness; R = ritual; D = derived method. These exact references identify independent comparisons, not proof that each author cited every verse. Where no date or longitude is available the result is explicitly unscored.</p>'+details+'</div>';
 }
 function renderResearchCharts(){
  const d=D.researcher_charts, cal=$("research-calendar").value||"Julian", sign=s=>s===null||s===undefined?"—":signNames[s];
@@ -234,18 +334,7 @@ function renderResearchCharts(){
   if(a.key==="Rajaram")details+='<p>3227 BCE is 27 year-labels earlier than the older edge of the cited 3200–3000 BCE period; 4533 BCE is 1333 earlier. Those date labels are separate conditional natal examples, not ages or death dates; Rajaram’s broader life-period estimate does not supply a birth test.</p>';
   $("author-chart-"+a.key).innerHTML=details;
  }
- const summary=d.authors.map((a,i)=>{
-  const x=d.summary[i];
-  return [esc(x.author)+"<p class='caption'>"+esc(x.birth)+"<br>Departure: "+esc(x.departure)+"</p>",'<p>'+esc(x.source_coverage)+'</p><p>'+esc(x.date_comparison)+'</p><p>'+esc(x.common_sign_agreement)+'</p>',consolidatedGrahas(a),textGateCell(a)]
- });
- let refrow=D.births.find(x=>x.person==="Krishna");
- summary.push(["<strong>Our undated common trajectory</strong><p class='caption'>Relative phase family; departure unfixed</p>","10 native positions; reference, not independent benchmark",modelGrahas(d.common_native,d.common_native),modelGateCell(d.common_native,refrow,true)]);
- for(const yr of ["3227","4533"]){
-  const date=D.dated_constraints.find(x=>String(x.year_BCE)===yr),rms=D.dated_rms.find(x=>String(x.year_BCE)===yr),chart=d.dated_references[yr];
-  summary.push(["<strong>Our conditional "+yr+" BCE</strong><p class='caption'>"+esc(date.reference_Julian_date)+" (Julian) · departure unfixed</p>","10 native positions at moonrise; closest 17-seed RMS "+num(rms.closest_nominal_RMS_deg,3)+"°; common-reference RMS "+num(rms.reference_RMS_deg,3)+"°",modelGrahas(chart,d.common_native),modelGateCell(chart,date,false)]);
- }
- $("author-summary-table").innerHTML='<p class="caption">J = Julian date label, G = Gregorian date label, Ref = same undated common trajectory for all authors. Signed Δ = shortest circular native minus source/reference. For sign-only sources, the boundary miss is an unsigned minimum distance, not a measured degree residual. No published chart means Δ source is not scorable; dated native Δ common remains available. Published source arithmetic is separated from the independent text gates. For our dated model rows the archived charts are at moonrise, not the author-date midnight diagnostics.</p><div class="consolidated-full">'+table(["Researcher / chronology","Coverage / aggregate result","All nine grahas + lagna: positions and deviations","Textual criteria, numeric gates and unresolved constraints"],summary)+'</div><p><a href="engine/derived/researcher_consolidated_full.csv">Download complete consolidated table (CSV)</a> · <a href="engine/derived/researcher_chart_comparison.csv">All per-body rows (CSV)</a> · <a href="engine/derived/researcher_comparison_summary.csv">Compact researcher summary (CSV)</a> · <a href="engine/derived/researcher_chart_comparison.json">Chart data JSON</a></p>';
-
+ $("author-summary-table").innerHTML=consolidatedComparison(d);
 }
 $("research-chart-format").onchange=renderResearchCharts;$("research-calendar").onchange=renderResearchCharts;renderResearchCharts();
 jumpNav("verse-nav","verse-doc",s=>/^\d+\./.test(s));jumpNav("researcher-nav","researcher-doc",s=>/^[1-9]\./.test(s));
@@ -277,6 +366,6 @@ $("preview-prev").onclick=()=>{if(preview&&preview.page>0){preview.page--;render
 $("preview-next").onclick=()=>{if(preview&&(preview.page+1)*preview.size<preview.items.length){preview.page++;renderPreview()}};
 $("preview-close").onclick=()=>{previewRequest++;preview=null;$("file-preview").hidden=true};
 $("file-search").oninput=fileInventory;$("file-filter").onchange=fileInventory;fileInventory();
-openTab(location.hash.slice(1)||"overview");
+routeHash();
 </script>
 </body></html>

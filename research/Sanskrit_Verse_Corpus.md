@@ -606,7 +606,7 @@ Bhādra, budhe (locative; Wednesday branch), Dhātṛ mansion, Harṣaṇa, Taur
 > bhaviṣyati hariḥ sākṣād / araṇyām adhvare 'gni-vat
 > śrīvatsāṅko ghana-śyāmo / vana-māly-ati-sundaraḥ
 
-vave is the actual Wisdomlib transcription; it does not establish Bava karaṇa. The Sanskrit budhe is not the same as Monday (the site translation conflicts with its own root). 115 years concerns the prediction wording and cannot be converted into an exact lifespan without resolving syntax.
+vave is the actual Wisdomlib transcription; the independently checked [Yugala 4.5.20](https://book.yugala.org/garga-samhita/4/5) reads bave. These are edition/transcription variants; the latter, if interpreted as Bava karaṇa, conflicts with the dark-eighth half-tithi sequence (SS 2.67–69). No universal hard gate is admitted. The Sanskrit budhe is not the same as Monday (the site translation conflicts with its own root). 115 years concerns the prediction wording and cannot be converted into an exact lifespan without resolving syntax.
 
 
 ## 8. Vedāṅga Jyotiṣa — Lagadha’s time model (D)

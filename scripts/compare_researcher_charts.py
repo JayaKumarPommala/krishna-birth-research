@@ -3,6 +3,7 @@
 Null denotes unpublished. No model fitting or epoch adjustment."""
 from pathlib import Path
 import json,csv,math
+from researcher_witnesses import WITNESSES, CLAIM_KEYS
 ROOT=Path(__file__).resolve().parents[1]
 D=ROOT/'engine/derived'
 def read(p):
@@ -99,6 +100,7 @@ def cmp(src,native=None):
             'solar_relative_residual_deg':arc((v-native['Sun'])%360,(p-src_sun)%360) if v is not None and p is not None and src_sun is not None else None,
             'common_lon':c,'common_sign':int(c//30),
             'common_residual':arc(c,p) if p is not None else None,
+            'source_minus_common_deg':arc(p,c) if p is not None else None,
             'common_sign_match':int(c//30)==si if si is not None else None,
             'common_sign_boundary_miss_deg':boundary_dist(c,si),
             'common_solar_relative_residual_deg':arc((c-reference['Sun'])%360,(p-src_sun)%360) if p is not None and src_sun is not None else None,
@@ -171,11 +173,14 @@ for key,name,birth,departure,src,note,url in authors:
                 row[k+'_'+field]=b['text_gates']['angular'][i][field] if b else None
         for field in ('weekday','wednesday','moonrise_geo_min','moonrise_center_min','moonrise_limb_min','limb_within_muhurta','karana','joint_hits'):
             row[field]=b['text_gates'][field] if b else None
+        for wk,(label,refs,interpretation) in WITNESSES.items():
+            row['witness_'+wk+'_refs']=refs
+            row['witness_'+wk+'_interpretation']=interpretation
         row['lunar_month']='Not independently verified; solar proxy only'
         row['linked_chronology']='Not established by a single natal chart'
         consolidated.append(row)
 out={'authors':records,'signs':signs,'common_native':reference,'summary':summary,
-     'gate_definitions':gate_defs,'dated_references':{y:{r['body']:float(r['longitude_deg']) for r in dated if r['seed']==y} for y in ('3227','4533')}}
+     'gate_definitions':gate_defs,'witnesses':WITNESSES,'claim_witness_keys':CLAIM_KEYS,'dated_references':{y:{r['body']:float(r['longitude_deg']) for r in dated if r['seed']==y} for y in ('3227','4533')}}
 (D/'researcher_chart_comparison.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 with (D/'researcher_chart_comparison.csv').open('w',encoding='utf-8',newline='') as f:
     w=csv.DictWriter(f,fieldnames=list(flat[0]));w.writeheader();w.writerows(flat)
