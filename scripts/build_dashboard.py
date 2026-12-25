@@ -54,6 +54,14 @@ def render_md(source):
             while i<len(lines) and lines[i].startswith("|"):
                 body.append("<tr>"+"".join('<td data-label="'+html.escape(labels[j] if j<len(labels) else "Value",quote=True)+'">'+x+"</td>" for j,x in enumerate(cells(lines[i])))+"</tr>");i+=1
             out.append('<div class="table-wrap"><table><thead><tr>'+"".join("<th>"+x+"</th>" for x in heads)+"</tr></thead><tbody>"+"".join(body)+"</tbody></table></div>");continue
+        if a.startswith("> "):
+            block=[]
+            while i<len(lines) and lines[i].startswith("> "):
+                block.append(inline(lines[i][2:]))
+                i+=1
+            lang="sa" if any(re.search(r"[\u0900-\u097f]", x) for x in block) else "sa-Latn"
+            out.append('<blockquote class="sanskrit-lines" lang="'+lang+'">'+"\n".join(block)+"</blockquote>")
+            continue
         h=re.match(r"^(#{1,6}) (.*)",a)
         if h:
             n=min(6,len(h[1])+2);out.append(f"<h{n}>"+inline(h[2])+f"</h{n}>");i+=1;continue
@@ -75,6 +83,9 @@ for f in sorted(ROOT.rglob("*")):
     files.append({"path":rel,"bytes":f.stat().st_size,"sha256":hashlib.sha256(f.read_bytes()).hexdigest()})
 (ROOT/"MANIFEST.json").write_text(json.dumps({"files":files},indent=2)+"\n")
 data={
+    "twins":rows("engine/derived/illustrative_twin_alignments.csv"),
+    "twin_births":rows("engine/derived/illustrative_twin_summaries.csv"),
+    "researcher_dates":rows("engine/derived/researcher_date_diagnostics.csv"),
     "births":rows("engine/derived/reference_birth_timing_and_lunar_details.csv"),
     "reference":rows("engine/derived/reference_birth_chart_alignments.csv"),
     "nominal":rows("engine/derived/all_nominal_seed_alignments.csv"),
@@ -100,6 +111,9 @@ payload=json.dumps(data,ensure_ascii=False,separators=(",",":"),allow_nan=False)
 template=text("scripts/dashboard_template.html")
 for key,path in [
  ("REGISTER","research/Birth_Text_Constraint_Register.md"),
+ ("VERSES","research/Selected_Sanskrit_Verses.md"),
+ ("RESEARCHERS","research/Comparative_Chronology.md"),
+ ("TWINS","research/Twin_Chart_Sensitivity.md"),
  ("AUDIT","research/Planetary_Residual_Audit.md"),
  ("ENGINE","engine/README.md"),
  ("RERUN","engine/CONSTRAINT_RERUN_README.md"),

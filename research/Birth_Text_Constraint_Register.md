@@ -171,3 +171,5 @@ Bansal (Outlook, 4 Sep 2004) and Gyananand (Times of India, 8 Sep 2004) use 3102
 6. Yādava–Pāṇḍava order is proposed joint hypothesis, not a directly fixed seven-person relative chronology.
 7. Raman/Fagan comparison = read-only diagnostic; never inject as historical birth dates or alter SS constants. No uniqueness proven. Earlier 3227 and 4533 BCE are distinct conditional reference candidates; neither established by text.
 8. Twins remain deferred. All missing numeric positions remain UNKNOWN rather than inferred from a preferred year.
+
+**Gallery extension:** the numerical twin examples are not a new textual result. See [Nakula and Sahadeva — conditional chart extension](research/Twin_Chart_Sensitivity.md). Exact natal intervals remain unresolved.

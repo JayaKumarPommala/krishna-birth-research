@@ -51,3 +51,7 @@ The full constraint search (`cd engine && python constraint_rerun.py`) is option
 - Nakṣatra assignments are equal-sector memberships, not measured single-star conjunctions. Computed values should not be taken as authenticated birth charts.
 
 Last consolidated: 25 December 2026.
+
+## Expanded research dashboard
+
+The Birth charts gallery shows all seven individuals: five preserved archived charts and two explicitly illustrative twin age-slice forward evaluations. These twin examples are not solved natal charts. The same illustrative extension is available for all 17 nominal seeds. Reproduce with `python scripts/extend_birth_gallery.py` after restoring the native witness archive. The Other researchers section compares Raman, Rao, Fagan, Bansal, Gyananand and Rajaram, with four separate native date diagnostics on assumed proleptic Julian labels. See `research/Comparative_Chronology.md`, `research/Twin_Chart_Sensitivity.md` and `research/Selected_Sanskrit_Verses.md`. The mobile file reader previews CSV, JSON, Markdown and other text files with paginated content; binary archives remain downloadable. The five-person witness, archived charts, engine constants and prior numerical residuals are untouched.
