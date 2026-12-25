@@ -42,6 +42,47 @@ assert.equal(count("author-summary-table",/class="compare-person"/g),9);
 assert.equal(count("author-summary-table",/class="comparison-table"/g),26);
 assert.equal(Object.keys(D.researcher_charts.witnesses).length,21);
 assert.match(get("author-summary-table").innerHTML,/Consolidated planetary deviation matrix/);
+const matrix=get("author-summary-table").innerHTML.match(/class="comparison-table-wrap comparison-matrix"[\s\S]*?<\/table>/)[0];
+const matrixRows=[...matrix.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map(m=>m[1]);
+assert.equal(matrixRows.length,13); // heading + ten grahas/lagna + two Sun–Moon angles
+assert.equal([...matrixRows[0].matchAll(/<th scope="col">/g)].length,11);
+const cells=row=>[...row.matchAll(/<td>([\s\S]*?)<\/td>/g)].map(m=>m[1]);
+const checkVal=(cell,v)=>assert.ok(cell.includes(v.toFixed(3)+"°"),v+" not found in cell");
+for(const [i,b] of Object.keys(D.researcher_charts.common_native).entries()){
+ const row=matrixRows[i+1],c=cells(row);
+ assert.equal(c.length,10);
+ checkVal(c[0],D.researcher_charts.common_native[b]);
+ for(const [j,a] of D.researcher_charts.authors.entries()){
+  const pos=a.common.find(r=>r.body===b),cell=c[j+1];
+  if(pos.source_lon!==null){checkVal(cell,pos.source_lon);checkVal(cell,pos.source_minus_common_deg);}
+  else if(pos.source_sign===null)assert.match(cell,/Not published/);
+  else assert.ok(cell.includes(D.researcher_charts.signs[pos.source_sign]));
+  for(const branch of a.branches){
+   const v=branch.rows.find(r=>r.body===b);
+   checkVal(cell,v.native_lon);checkVal(cell,v.native_minus_common_deg);
+  }
+ }
+ for(const [j,y] of ["3227","4533"].entries())checkVal(c[7+j],D.researcher_charts.dated_references[y][b]);
+ assert.match(c[9],/Bhāgavata|Viṣṇu|Garga/);
+}
+for(const [i,k] of ["ashtami","yoga"].entries()){
+ const row=matrixRows[11+i],c=cells(row);assert.equal(c.length,10);
+ for(const [j,a] of D.researcher_charts.authors.entries()){
+  const v=a.source_chart_gate_values[k];if(v!==null)checkVal(c[j+1],v);
+  for(const br of a.branches)checkVal(c[j+1],br.text_gates.angular[2+i].native_deg);
+ }
+ assert.match(c[9],/Garga/);
+}
+assert.match(matrix,/tabindex="0"/);
+assert.match(get("author-summary-table").innerHTML,/Green · \|Δ\|/);
+assert.match(get("author-summary-table").innerHTML,/not historical validity/);
+for(const id of ["birth-chart-key","research-chart-key"]){
+ assert.match(get(id).innerHTML,/How to read the Vedic charts/);
+ assert.match(get(id).innerHTML,/Sūrya · Sun/);
+ assert.match(get(id).innerHTML,/Rāhu · Ascending lunar node/);
+ assert.match(get(id).innerHTML,/absolute nirayaṇa longitude/);
+}
+
 assert.match(get("author-summary-table").innerHTML,/delta large/);
 assert.match(get("author-summary-table").innerHTML,/Δ Ref/);
 assert.match(get("author-summary-table").innerHTML,/Moonrise|moonrise/);
