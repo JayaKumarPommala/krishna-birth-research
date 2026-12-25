@@ -7,8 +7,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10189,
-      "sha256": "e836e519279ae5621c720065a880693bb147a8bc77046f73aa2e89f334c539ff"
+      "bytes": 10858,
+      "sha256": "9e5380b41320d9db59e2d9a66968da3aff60287f1b0ce1d7239c04ef0f554c92"
     },
     {
       "path": "archive/optimization/ENGINE_OPTIMIZATION_REPORT.md",
@@ -251,6 +251,51 @@
       "sha256": "56cab96ed85305c448604c22d448f9c921266dc1729d7b04516357bc18d80829"
     },
     {
+      "path": "engine/derived/grammar_linked_trajectory/Varanavata_sensitivity.csv",
+      "bytes": 868,
+      "sha256": "ccb77331d7e6970f33bfdcc1b4ed64b1586c7bfdd11c4eb904d4c5d353095956"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/audit.log",
+      "bytes": 1848,
+      "sha256": "5b08bc812cd300c67f66c9d7525db9deb8a484ddfe8875603227e215592fef64"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/bounded_48min_cells.json",
+      "bytes": 75991,
+      "sha256": "ce756b25cc8e47654dd6c0c82e4f7c0f4af1f6032aa6bc25936022c84882bba6"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/exact_joint_boundary_cells.json",
+      "bytes": 35230,
+      "sha256": "79525747373ad447496d063e423c48f06bf778115017ecf6d92eec15cc2cfacf"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/families.csv",
+      "bytes": 2777,
+      "sha256": "7ad0590b83b6c87a5933396575fa615f97c6b2f12d8dc71f4591821ae153c0e3"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/later_event_sensitivity.csv",
+      "bytes": 501,
+      "sha256": "332488215da9ab93e884070e40034aa96bb4b20e8de46914018146cede0edb4b"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/later_event_witnesses.json",
+      "bytes": 21062,
+      "sha256": "2dc0b3192bc72899b72e9dadb8427bb9867392a9cd952f38ebed1f6942666b4c"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/results.json",
+      "bytes": 22243,
+      "sha256": "a43e24c86e49cefc8e101251298c59afc694b5352f99170edba031204b2a7bcb"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/tight_birthday_sensitivity.csv",
+      "bytes": 51,
+      "sha256": "8ea1439026ee508cbbfa59a15088391fe81eb2055dc07e6e501765ff0269a0e6"
+    },
+    {
       "path": "engine/derived/illustrative_twin_alignments.csv",
       "bytes": 76339,
       "sha256": "c9f8cd2892f83439f7dedfa2cbf53c797d371a48fd6972fb0b136e3662d098b7"
@@ -309,6 +354,11 @@
       "path": "engine/family_vector.py",
       "bytes": 9226,
       "sha256": "15246022bbdf3e25b9e7d50d9043838a09752720cff2b25614eb140b36562cc1"
+    },
+    {
+      "path": "engine/grammar_linked_trajectory.py",
+      "bytes": 20832,
+      "sha256": "1e7c7e23aefc67dff0a58fa317d6f88f3e2b6f722767e2e5e337013cea43940e"
     },
     {
       "path": "engine/native_model.py",
@@ -389,6 +439,11 @@
       "path": "research/Complete_Sanskrit_Verse_Ledger.csv",
       "bytes": 628249,
       "sha256": "49ffeaaa170889f67d2cf2971ab1f52004185ef2ea5584beff7cd3ff2310ca3e"
+    },
+    {
+      "path": "research/Grammar_Linked_Common_Trajectory.md",
+      "bytes": 13177,
+      "sha256": "cca2af4b053e76853fc897f7c55ea6dd03b8b6f2d7ddf675cd0fa7a53c75b769"
     },
     {
       "path": "research/Planetary_Residual_Audit.md",

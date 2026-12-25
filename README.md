@@ -79,3 +79,8 @@ The Birth charts gallery shows all seven individuals: five preserved archived ch
 ## Appendix I and five-exaltation audit
 
 [Full 17-family audit](research/Appendix_I_and_Five_Exaltation_Audit.md): exhaustive replay of the retained 17 IDs (2,570 witnesses), exact three-month and month-count conflicts, 11 node-inclusive conditional fits (A=5, B=2, C=0, D=4), zero classical-five fits and zero combined fits. The original native kernel and archived date diagnostics are unchanged. Reproduce with `(cd engine && python appendix_exaltation_audit.py)`. [Results](engine/derived/appendix_exaltation_audit/results.json) and [family register](engine/derived/appendix_exaltation_audit/families.csv).
+
+
+## Grammar-linked co-birth trajectory audit
+
+[Original Sanskrit and 11-family audit](research/Grammar_Linked_Common_Trajectory.md): link Viṣṇu 5.1.78 / HV 48.11–13 to dark Navamī within the same night. Five family IDs survive same-night; family 5 alone passes both elapsed-muhūrta bounds, none passes fixed central midnight interval. Three Yudhiṣṭhira noons at the optional exact Arjuna Phalgunī boundary; two remain in conditional native-only late-star branch. All prior contradictions and native constants preserved. [Results](engine/derived/grammar_linked_trajectory/results.json). Reproduce with `(cd engine && python grammar_linked_trajectory.py)`.
