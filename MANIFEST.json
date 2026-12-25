@@ -7,8 +7,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10858,
-      "sha256": "9e5380b41320d9db59e2d9a66968da3aff60287f1b0ce1d7239c04ef0f554c92"
+      "bytes": 11676,
+      "sha256": "1de8f7343ace64cefc26d0a439387022feb3347d260db782e8c42f28ce075987"
     },
     {
       "path": "archive/optimization/ENGINE_OPTIMIZATION_REPORT.md",
@@ -306,6 +306,81 @@
       "sha256": "3a08447f3c5e23a992653e3530eb39e4f53680b6c8c6782da4edb4ebe05327a8"
     },
     {
+      "path": "engine/derived/location_linked_trajectory/archive_manifest.json",
+      "bytes": 161,
+      "sha256": "9874853635ce318ab51f2165b0c02cdc0252470c2c27b8993d5924c003767f9e"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/audit.log",
+      "bytes": 1728,
+      "sha256": "861efcf2208541c7bc887714a5d9416ad25743e560fcba57e5134f0c39ff3509"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/departure_results.json",
+      "bytes": 606,
+      "sha256": "ba059334393041adc090891ab5da59bc2945a80018c4abe1d2d24e1b94d5d1fb"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/departure_sensitivity.csv",
+      "bytes": 1122,
+      "sha256": "92a1726eae75711d810ccb7583bd2acebe9457a0d0b281e907ef75505b23de86"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/grid.csv",
+      "bytes": 6143,
+      "sha256": "cb728785bc10d4ac138b30dd408caa81584655e5b40d32581e7df9163a53586a"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/regression.json",
+      "bytes": 2869,
+      "sha256": "33f5d9189d9c608b18ecc61292bbccf26e734111ad418748d5b12ac4fdf1f8e2"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/results.json",
+      "bytes": 71385,
+      "sha256": "8e9c08a9065798af90443d5b9dd9916fa7b45da32cad0947a835cca0b48f2f0b"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part00",
+      "bytes": 48000,
+      "sha256": "d04389d1d5420b7cfc845e84c1623195f810416717bbbe58edfecf9d11cea5d5"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part01",
+      "bytes": 48000,
+      "sha256": "d2705c679fe483902ee52c25dd102be0d5f7169b6d1c2111e868aabc1b82a110"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part02",
+      "bytes": 48000,
+      "sha256": "87136abfb503122ca98ec59d28c85db0d6211c943dbeee532804a814a88f1552"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part03",
+      "bytes": 48000,
+      "sha256": "539d276d7f0bc023d3cf1be175255d75601b3ec9e37f4c415e12e14ff71a9887"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part04",
+      "bytes": 48000,
+      "sha256": "772b33389023094fb12bea76c243671c15033e4393cd123610927f0b58193b72"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part05",
+      "bytes": 48000,
+      "sha256": "b22a7cea1a84fcc606b30d10da7290ede7bf01bd72563c97c6146e76385f22c8"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part06",
+      "bytes": 48000,
+      "sha256": "b3b36c3ef4b5b5cb3213a80d863ef8aaba93fd486e8d6020686d1e2bdfd1752a"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part07",
+      "bytes": 22732,
+      "sha256": "ebebf83477ed0f7dfb723770af83338fc614a2ea958afc7f12d0991a292395f9"
+    },
+    {
       "path": "engine/derived/nakshatra_sectors.csv",
       "bytes": 1716,
       "sha256": "fb2f548b93c32601d259329b21ebf43a27097b63aba97675c548db410981cef5"
@@ -359,6 +434,16 @@
       "path": "engine/grammar_linked_trajectory.py",
       "bytes": 20832,
       "sha256": "1e7c7e23aefc67dff0a58fa317d6f88f3e2b6f722767e2e5e337013cea43940e"
+    },
+    {
+      "path": "engine/location_departure_audit.py",
+      "bytes": 4939,
+      "sha256": "8af9bc7fe4b860dedc1bb543e1cd750c92d69e517ffd17eab28697b0e1f074e3"
+    },
+    {
+      "path": "engine/location_linked_trajectory.py",
+      "bytes": 16319,
+      "sha256": "b9707cfba24a7199dc94760de5317cbb5dcd77bb231ac7b21209f183d300f276"
     },
     {
       "path": "engine/native_model.py",
@@ -444,6 +529,11 @@
       "path": "research/Grammar_Linked_Common_Trajectory.md",
       "bytes": 13177,
       "sha256": "cca2af4b053e76853fc897f7c55ea6dd03b8b6f2d7ddf675cd0fa7a53c75b769"
+    },
+    {
+      "path": "research/Location_Linked_Common_Trajectory.md",
+      "bytes": 11219,
+      "sha256": "2908a11db72013606ecb9924bbbf8a17189781eb8d6ed02a2c3d6ce80fcb4aec"
     },
     {
       "path": "research/Planetary_Residual_Audit.md",

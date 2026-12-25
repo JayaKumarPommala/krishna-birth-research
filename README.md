@@ -84,3 +84,7 @@ The Birth charts gallery shows all seven individuals: five preserved archived ch
 ## Grammar-linked co-birth trajectory audit
 
 [Original Sanskrit and 11-family audit](research/Grammar_Linked_Common_Trajectory.md): link Viṣṇu 5.1.78 / HV 48.11–13 to dark Navamī within the same night. Five family IDs survive same-night; family 5 alone passes both elapsed-muhūrta bounds, none passes fixed central midnight interval. Three Yudhiṣṭhira noons at the optional exact Arjuna Phalgunī boundary; two remain in conditional native-only late-star branch. All prior contradictions and native constants preserved. [Results](engine/derived/grammar_linked_trajectory/results.json). Reproduce with `(cd engine && python grammar_linked_trajectory.py)`.
+
+## Location-linked birth and later-event audit
+
+[Complete geographic and Sanskrit grammar audit](research/Location_Linked_Common_Trajectory.md): recomputed Mathurā/Vraja/Himalayan/Hastināpura horizons across 24 geographic sensitivity cases. Both preferred branches survive the conditional local morning reception and seventeenth-day gates; neither survives a stricter daylight or sunrise-eighth Vāraṇāvata departure gate. No unique trajectory, no epoch and no constant calibration. [Grid](engine/derived/location_linked_trajectory/grid.csv), [departure sensitivity](engine/derived/location_linked_trajectory/departure_sensitivity.csv), [results](engine/derived/location_linked_trajectory/results.json). Reproduce with `(cd engine && python location_linked_trajectory.py && python location_departure_audit.py)`.
