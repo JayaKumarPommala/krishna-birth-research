@@ -120,3 +120,7 @@ The Birth charts gallery shows all seven individuals: five preserved archived ch
 ## Karṇa–Kuntī marriage and Vidura age: extended interval audit
 
 [Original Sanskrit and interval extension](research/Karna_Vidura_Interval_Extension.md): Ādi Appendix I 61.48–49 (thirty nights after Mādrī wedding), Devaprabha 1.549 (nine months gestation) and 1.591 (season cycle), Bhāgavata/MB late chronology inconsistency. 12,288 DBM extensions; all 192 prior cells survive individually feasible constraints with identical projected bounds. No unique branch. [Results](engine/derived/karna_vidura_intervals/results.json). Generate full logs and cells via `(cd engine && python karna_vidura_intervals.py)`; no epoch or constants adjusted.
+
+## Karṇa — weapons exhibition
+
+[Textual and numerical audit](research/Karna_Weapons_Exhibition_Audit.md): CE 1.125.30 Sāvitra/Hasta simile, CE 1.127.18 literal sunset, Appendix I 80.1–2 one-year marker. All 96 B2/B3 pairs have identical projections except Y. Both survive literal constraints. Optional joint Hasta fails both; nearest gap 0.678561611 days. [Results](engine/derived/karna_exhibition_audit/results.json). Generate per-cell CSV and log via `(cd engine && python karna_exhibition_audit.py)`. No constants changed, no epoch, no commentary for computation.
