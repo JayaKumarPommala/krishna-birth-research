@@ -112,3 +112,7 @@ The Birth charts gallery shows all seven individuals: five preserved archived ch
 ## Jaina natal witness chronology
 
 [Original-text comparison and retained-branch assessment](research/Yudhisthira_Jaina_Natal_Witness_Audit.md): Jinasena, Guṇabhadra, Hemacandra, Amaracandra, Devaprabhasūri and Śubhacandra. Tuesday is explicit only in the consulted Devaprabhasūri natal passage; earlier witnesses omit rather than contradict it. Śrāvaṇa dark eighth at Kṛṣṇa's birth is not differential. No new hard gate; existing engine results preserved, both branches remain conditional. [Precise register](research/Precise_Astronomical_Reading_Register.md).
+
+## Karṇa and Vidura: independent conception, age and divine-association audit
+
+[Original Sanskrit source register and chronology](research/Karna_Vidura_Chronology_Audit.md): explicit Karṇa-before-Y order, conditional late-waxing dawn conception (MB CE 3.290.4, 3.292.1), separate Bhāgavata immediate-birth witness, Vidura's 100-year cursed condition and postwar 16-year marker. Both B2 and B3 pass joint native SS/Lagadha dawn feasibility in all 192 retained cells. Neither age gap is uniquely pinned. [Results](engine/derived/karna_vidura_audit/results.json) · [Cell traces](engine/derived/karna_vidura_audit/cells.csv) · [Log](engine/derived/karna_vidura_audit/audit.log). Run `(cd engine && python karna_vidura_audit.py)`. No epoch, no commentary computation, no constant calibration.
