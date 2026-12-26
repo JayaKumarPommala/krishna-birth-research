@@ -108,3 +108,7 @@ The Birth charts gallery shows all seven individuals: five preserved archived ch
 ## Independent natal weekday and royal ceremony audit
 
 [Original Sanskrit, royal-rite audit and 11-family Tuesday replay](research/Yudhisthira_Royal_Rite_Weekday_Audit.md): Pāṇḍavacarita 2.26–27 (later Jaina literary witness) explicitly names Tuesday, Jyeṣṭhā, Vṛścika and unspecified exalted planets. All 192 retained cells are Monday (B2) or Sunday (B3); branch 1 reopens at birth-only level, but no complete Tuesday solution was found in the representative eleven-family replay, even without the late star gate. Royal rites consulted do not independently identify the birthday. [Results](engine/derived/yudhisthira_royal_rite_weekday_audit/results.json). Run `(cd engine && python yudhisthira_royal_rite_weekday_audit.py)`. Preserve conditional tiers; no constants, year, or core baseline changed.
+
+## Jaina natal witness chronology
+
+[Original-text comparison and retained-branch assessment](research/Yudhisthira_Jaina_Natal_Witness_Audit.md): Jinasena, Guṇabhadra, Hemacandra, Amaracandra, Devaprabhasūri and Śubhacandra. Tuesday is explicit only in the consulted Devaprabhasūri natal passage; earlier witnesses omit rather than contradict it. Śrāvaṇa dark eighth at Kṛṣṇa's birth is not differential. No new hard gate; existing engine results preserved, both branches remain conditional. [Precise register](research/Precise_Astronomical_Reading_Register.md).
