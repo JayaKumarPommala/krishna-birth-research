@@ -7,8 +7,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 15000,
-      "sha256": "f87121f04981897c9e8dbe5e718c2f9b0289ed0e48feef80b1ec87f7042491cc"
+      "bytes": 15817,
+      "sha256": "a98383022809103b105bbff1da0371c21e65e29a236f1e6f5e904c9e0d46a717"
     },
     {
       "path": "archive/optimization/ENGINE_OPTIMIZATION_REPORT.md",
@@ -461,6 +461,31 @@
       "sha256": "5ba41fef82fb2ee6e78e02994e301bdef7ea987721f23f9629297130a8fc7359"
     },
     {
+      "path": "engine/derived/yudhisthira_royal_rite_weekday_audit/Tuesday_exactA_cells.csv",
+      "bytes": 1647,
+      "sha256": "b5a4f61bef616fb10e2c7211eccc44598041d7e7b3dce07b70d7fa08f52e2e11"
+    },
+    {
+      "path": "engine/derived/yudhisthira_royal_rite_weekday_audit/audit.log",
+      "bytes": 5505,
+      "sha256": "0e31ff445d5dc347ddd3a2c60077c187fc517fc2c88354ca1a22a5c13eab547c"
+    },
+    {
+      "path": "engine/derived/yudhisthira_royal_rite_weekday_audit/reopened_families.csv",
+      "bytes": 916,
+      "sha256": "96b5f7bcb81f96e56f4c707f6a919ba19a14a577209e62445c732de55bb75108"
+    },
+    {
+      "path": "engine/derived/yudhisthira_royal_rite_weekday_audit/results.json",
+      "bytes": 11452,
+      "sha256": "38ad4d4ee5b9e8eba37da30e9f14a54806f99f6734ff75250bb53aa10e5dd4d7"
+    },
+    {
+      "path": "engine/derived/yudhisthira_royal_rite_weekday_audit/retained_cells.csv",
+      "bytes": 75215,
+      "sha256": "c198e486f2d65c7cb63f15521fe8ba9d9dcb5a1591c1247d8c70aaf188b5c537"
+    },
+    {
       "path": "engine/derived/yudhisthira_tithi_audit/audit.log",
       "bytes": 882,
       "sha256": "90fd00ca772ed5ebf1f7054c648f56389cc7eccd5b018b6a7c6f57aee67b3a3f"
@@ -576,6 +601,11 @@
       "sha256": "b5c8920d9a9e34c4a72414ad2da8d7b7cd0795f6350faa0124a3d317c54e6c90"
     },
     {
+      "path": "engine/yudhisthira_royal_rite_weekday_audit.py",
+      "bytes": 6813,
+      "sha256": "31ede3bc9c9b437f3279e6aee8efce56469225a310f5538dfabe975645a3ae97"
+    },
+    {
       "path": "engine/yudhisthira_tithi_audit.py",
       "bytes": 9508,
       "sha256": "f5f6989d82cffc667b92a3e88c5243df5a3106a2c739636a669c9e4c39c015cb"
@@ -632,13 +662,13 @@
     },
     {
       "path": "research/Precise_Astronomical_Reading_Register.csv",
-      "bytes": 194676,
-      "sha256": "6454b50afe0c811668a1ff154947b638263fb1098aab3ab343f1e9d6dea7a349"
+      "bytes": 198189,
+      "sha256": "806d74010ba3735d025dd5ea39d82b8a478c46feed1928753edc726b7c582d7c"
     },
     {
       "path": "research/Precise_Astronomical_Reading_Register.md",
-      "bytes": 101336,
-      "sha256": "a8f7fe722ea23bfaef36b7a3e5a71fd31e9abf2a9dc699d0c7567f16f28dbb82"
+      "bytes": 105601,
+      "sha256": "20055f935cbb2f8f4550c351b1059e6a3cb0d93d9b1df04fc551c0ba9a4a0e12"
     },
     {
       "path": "research/Sanskrit_Coverage_Ledger.csv",
@@ -681,6 +711,11 @@
       "sha256": "2825a2943de652f68fc592ef5bed876e35023f941dff733c3f3c5869e323f993"
     },
     {
+      "path": "research/Yudhisthira_Royal_Rite_Weekday_Audit.md",
+      "bytes": 7812,
+      "sha256": "6d4c4dc85164ff3054f7e5e8c9e8568e8590b20a6c1d2bb303e654d1baf80e9c"
+    },
+    {
       "path": "research/Yudhisthira_Varanavata_Age_Audit.md",
       "bytes": 10836,
       "sha256": "715a9caf66e3257044e037adba9f891edc6052874f64c860735bcfe3b6be2307"
@@ -697,8 +732,8 @@
     },
     {
       "path": "scripts/build_precise_astro_register.py",
-      "bytes": 30516,
-      "sha256": "b306d4536ee064652321fca9efaec9bf832ed5598cbede5b959058797ee7ff85"
+      "bytes": 33651,
+      "sha256": "e5537ad272749119e8723b6b8881fca5bcfce5aeabe49b15a74c400e376ed97f"
     },
     {
       "path": "scripts/compare_researcher_charts.py",

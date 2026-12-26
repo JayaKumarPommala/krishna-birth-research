@@ -155,6 +155,22 @@ yvar('Devī Bhāgavata 6.25.50','dṛṣṭā mayaikacakrāyāṃ pāṇḍavā 
 yvar('Mudgala 3.41.15–16','tato bahau gate kāle ... dagdhuṃ tenaikadā lākṣāgṛhe saṃsthāpitāḥ kila','Much time had elapsed; lac-house episode.','Locative absolute is qualitative, cannot set precise time.','https://vishvasa.github.io/purANam/mudgala-purANam/3_mahodara-charitam/41_yudhiShThirakRShNasamAgamaH/')
 yvar('BhP 1.8.24','viṣān mahāgneḥ ... vana-vāsa-kṛcchrataḥ','Retrospective hardships including great fire.','No calibrated elapsed age.','https://vedabase.io/en/library/sb/1/8/24/')
 
+# Y13 independent natal weekday and royal-rite controls.
+def yrite(ref,txt,reading,role,url,layer):
+    add('Y13 independent natal weekday · '+ref,ref,layer,txt,reading,role,url)
+sabh='https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm'
+yrite('Sabhā CE 2.30.43','tatas te tu yathākālaṃ kuntīputraṃ yudhiṣṭhiram / dīkṣayāṃ cakrire viprā rājasūyāya bhārata','Initiation at appropriate time.','No natal date.',sabh,'CE')
+yrite('Sabhā apparatus 2.30.43d *0337_01–02','jyeṣṭhāmūle amāvasyāṃ mahājanasamāvṛtaḥ / rauravājinasaṃvīto navanītāktadehavān','New-moon ritual reading; compound jyeṣṭhāmūle requires interpretation.','Not a natal link.',sabh,'apparatus')
+yrite('Śānti CE 12.40.15','abhyaṣiñcat patiṃ pṛthvyāḥ kuntīputraṃ yudhiṣṭhiram','Consecration.','No natal month, tithi, mansion or age.','https://ambuda.org/texts/mahabharatam/12.40','CE')
+yrite('Aśvamedha apparatus IV at 14.96.15d 2129–31','ārdrāyāṃ janmanakṣatre viṣuve śravaṇe tathā','Generic observance list.','Not Y personal natal mansion.','https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_14_u.htm','apparatus')
+yrite('Bhāgavata 10.74.16','rājasūyena vidhivat','Ritual performance according to rule.','No natal link.','https://vedabase.io/en/library/sb/10/74/16/','Purāṇic root')
+yrite('Bhāgavata 10.74.51','rājasūyāvabhṛthyena snāto rājā yudhiṣṭhiraḥ','Concluding bath.','No natal link.','https://vedabase.io/en/library/sb/10/74/51/','Purāṇic root')
+pc='https://jainqq.org/explore/023200/66'
+yrite('Pāṇḍavacarita 2.26','अथ ज्येष्ठायुते चन्द्रे वारे मङ्गलनामनि । वृश्चिकाख्ये शुभे राशावुच्चस्थेषु ग्रहेष्वपि ॥','Jyeṣṭhā Moon; explicit Tuesday; Vṛścika; plural exalted grahas without identities.','Conditional later Jaina natal weekday; no explicit lagna or exact exaltation.',pc,'later Jaina root')
+yrite('Pāṇḍavacarita 2.27','अजायत सुतस्तस्या मुहूर्ते तत्र कुत्रचित् । आक्रान्तचतुराशान्ता जायन्ते यत्र चक्रिणः ॥','Birth at an unspecified auspicious muhūrta.','No exact muhūrta, tithi or birth month.',pc,'later Jaina root')
+yrite('Pāṇḍavacarita 2.35,37','स्वयमेव पुरे पौरैरुत्सवो निर्मितस्तदा । ... युधिष्ठिर इति श्लाघ्यमन्वर्थं नाम निर्ममे','Birth celebration then naming.','Identifies person; not recurring birthday.',pc,'later Jaina root')
+yrite('Pāṇḍavacarita 5.492–493','पार्थिवस्तीर्थपाथोभिरभ्यषिञ्चत् तपःसुतम्','Royal consecration.','No birth date link.','https://www.jainqq.org/booktext/Pandav_Charitra_Mahakavyam/023200','later Jaina root')
+
 with (R/'Precise_Astronomical_Reading_Register.csv').open('w',newline='',encoding='utf-8') as f:
     w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
 with (R/'Precise_Astronomical_Reading_Register.md').open('w',encoding='utf-8') as f:

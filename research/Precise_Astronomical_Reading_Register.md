@@ -1670,4 +1670,104 @@ Root Sanskrit by source segment; editorial notes and computational gates are sep
 
 - **BhP 1.8.24** — viṣān mahāgneḥ ... vana-vāsa-kṛcchrataḥ
 
-Total records: 623.
+## Y13 independent natal weekday · Sabhā CE 2.30.43
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm)
+
+**Reading:** Initiation at appropriate time.
+
+**Solver:** No natal date.
+
+- **Sabhā CE 2.30.43** — tatas te tu yathākālaṃ kuntīputraṃ yudhiṣṭhiram / dīkṣayāṃ cakrire viprā rājasūyāya bhārata
+
+## Y13 independent natal weekday · Sabhā apparatus 2.30.43d *0337_01–02
+
+**Layer:** apparatus · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm)
+
+**Reading:** New-moon ritual reading; compound jyeṣṭhāmūle requires interpretation.
+
+**Solver:** Not a natal link.
+
+- **Sabhā apparatus 2.30.43d *0337_01–02** — jyeṣṭhāmūle amāvasyāṃ mahājanasamāvṛtaḥ / rauravājinasaṃvīto navanītāktadehavān
+
+## Y13 independent natal weekday · Śānti CE 12.40.15
+
+**Layer:** CE · [Original witness](https://ambuda.org/texts/mahabharatam/12.40)
+
+**Reading:** Consecration.
+
+**Solver:** No natal month, tithi, mansion or age.
+
+- **Śānti CE 12.40.15** — abhyaṣiñcat patiṃ pṛthvyāḥ kuntīputraṃ yudhiṣṭhiram
+
+## Y13 independent natal weekday · Aśvamedha apparatus IV at 14.96.15d 2129–31
+
+**Layer:** apparatus · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_14_u.htm)
+
+**Reading:** Generic observance list.
+
+**Solver:** Not Y personal natal mansion.
+
+- **Aśvamedha apparatus IV at 14.96.15d 2129–31** — ārdrāyāṃ janmanakṣatre viṣuve śravaṇe tathā
+
+## Y13 independent natal weekday · Bhāgavata 10.74.16
+
+**Layer:** Purāṇic root · [Original witness](https://vedabase.io/en/library/sb/10/74/16/)
+
+**Reading:** Ritual performance according to rule.
+
+**Solver:** No natal link.
+
+- **Bhāgavata 10.74.16** — rājasūyena vidhivat
+
+## Y13 independent natal weekday · Bhāgavata 10.74.51
+
+**Layer:** Purāṇic root · [Original witness](https://vedabase.io/en/library/sb/10/74/51/)
+
+**Reading:** Concluding bath.
+
+**Solver:** No natal link.
+
+- **Bhāgavata 10.74.51** — rājasūyāvabhṛthyena snāto rājā yudhiṣṭhiraḥ
+
+## Y13 independent natal weekday · Pāṇḍavacarita 2.26
+
+**Layer:** later Jaina root · [Original witness](https://jainqq.org/explore/023200/66)
+
+**Reading:** Jyeṣṭhā Moon; explicit Tuesday; Vṛścika; plural exalted grahas without identities.
+
+**Solver:** Conditional later Jaina natal weekday; no explicit lagna or exact exaltation.
+
+- **Pāṇḍavacarita 2.26** — अथ ज्येष्ठायुते चन्द्रे वारे मङ्गलनामनि । वृश्चिकाख्ये शुभे राशावुच्चस्थेषु ग्रहेष्वपि ॥
+
+## Y13 independent natal weekday · Pāṇḍavacarita 2.27
+
+**Layer:** later Jaina root · [Original witness](https://jainqq.org/explore/023200/66)
+
+**Reading:** Birth at an unspecified auspicious muhūrta.
+
+**Solver:** No exact muhūrta, tithi or birth month.
+
+- **Pāṇḍavacarita 2.27** — अजायत सुतस्तस्या मुहूर्ते तत्र कुत्रचित् । आक्रान्तचतुराशान्ता जायन्ते यत्र चक्रिणः ॥
+
+## Y13 independent natal weekday · Pāṇḍavacarita 2.35,37
+
+**Layer:** later Jaina root · [Original witness](https://jainqq.org/explore/023200/66)
+
+**Reading:** Birth celebration then naming.
+
+**Solver:** Identifies person; not recurring birthday.
+
+- **Pāṇḍavacarita 2.35,37** — स्वयमेव पुरे पौरैरुत्सवो निर्मितस्तदा । ... युधिष्ठिर इति श्लाघ्यमन्वर्थं नाम निर्ममे
+
+## Y13 independent natal weekday · Pāṇḍavacarita 5.492–493
+
+**Layer:** later Jaina root · [Original witness](https://www.jainqq.org/booktext/Pandav_Charitra_Mahakavyam/023200)
+
+**Reading:** Royal consecration.
+
+**Solver:** No birth date link.
+
+- **Pāṇḍavacarita 5.492–493** — पार्थिवस्तीर्थपाथोभिरभ्यषिञ्चत् तपःसुतम्
+
+Total records: 633.
