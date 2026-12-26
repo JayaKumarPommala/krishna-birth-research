@@ -116,3 +116,7 @@ The Birth charts gallery shows all seven individuals: five preserved archived ch
 ## Karṇa and Vidura: independent conception, age and divine-association audit
 
 [Original Sanskrit source register and chronology](research/Karna_Vidura_Chronology_Audit.md): explicit Karṇa-before-Y order, conditional late-waxing dawn conception (MB CE 3.290.4, 3.292.1), separate Bhāgavata immediate-birth witness, Vidura's 100-year cursed condition and postwar 16-year marker. Both B2 and B3 pass joint native SS/Lagadha dawn feasibility in all 192 retained cells. Neither age gap is uniquely pinned. [Results](engine/derived/karna_vidura_audit/results.json) · [Cell traces](engine/derived/karna_vidura_audit/cells.csv) · [Log](engine/derived/karna_vidura_audit/audit.log). Run `(cd engine && python karna_vidura_audit.py)`. No epoch, no commentary computation, no constant calibration.
+
+## Karṇa–Kuntī marriage and Vidura age: extended interval audit
+
+[Original Sanskrit and interval extension](research/Karna_Vidura_Interval_Extension.md): Ādi Appendix I 61.48–49 (thirty nights after Mādrī wedding), Devaprabha 1.549 (nine months gestation) and 1.591 (season cycle), Bhāgavata/MB late chronology inconsistency. 12,288 DBM extensions; all 192 prior cells survive individually feasible constraints with identical projected bounds. No unique branch. [Results](engine/derived/karna_vidura_intervals/results.json). Generate full logs and cells via `(cd engine && python karna_vidura_intervals.py)`; no epoch or constants adjusted.
