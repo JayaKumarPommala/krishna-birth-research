@@ -143,6 +143,18 @@ ymonth('Devī Bhāgavata 2.7.15','aṣṭādaśaiva varṣāṇi sthitvā tatrai
 ymonth('Agni 15.1','yudhiṣṭhire tu rājyasthe āśramādāśramāntaram / dhṛtarāṣṭro vanamagād gāndhārī ca pṛthā dvija','Forest transition while Y ruled.','No independent elapsed age.','https://indike.org/pramana/in.purana.agni.15')
 ymonth('Bṛhatsaṃhitā 13.3a,4a','āsan maghāsu munayaḥ śāsati pṛthvīṃ yudhiṣṭhire nṛpatau / ekaikasminn ṛkṣe śataṃ śataṃ te caranti varṣāṇām','Saptarṣi Maghā during reign; 100 years per mansion in tradition.','No Y natal month or age; era offset excluded.','https://sanskritvidya.com/library/brhatsamhita/5','astronomical root')
 
+# Y12 original departure-duration variants and independent narrative checks.
+def yvar(ref,txt,reading,role,url,layer='Purāṇic root'):
+    add('Y12 Vāraṇāvata age · '+ref,ref,layer,txt,reading,role,url)
+yvar('Kumbhakonam-type Ādi 1.134.5','tatra trayodaśābdāni dhārtarāṣṭraiḥ sahoṣitāḥ / ṣaṇmāsāñjātuṣagṛhānmuktā jāto ghaṭotkacaḥ','Parallel to App I 67.51–52, no ca before six months.','Test 13y and 13y+6m separately; neither exact interval passes either branch.','https://book.yugala.org/mahabharata/1/134/4','vulgate')
+yvar('Ādi CE 1.129.7','te vayaṃ pāṇḍavaṃ jyeṣṭhaṃ taruṇaṃ vṛddhaśīlinam / abhiṣiñcāma sādhv adya satyaṃ karuṇavedinam','Young and mature in conduct; proposal of consecration.','No numeric age or observed coronation date.','https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c129.htm','CE')
+yvar('Ādi CE 1.131.3','ayaṃ samājaḥ sumahān ramaṇīyatamo bhuvi / upasthitaḥ paśupater nagare vāraṇāvate','Festival of Paśupati.','No named Śivarātri, fortnight or tithi; cannot add later ritual prescription.','https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c131.htm','CE')
+yvar('Agni 13.12–13','dagdhāgārādviniṣkrāntā mātṛpṛṣṭāstu pāṇḍavāḥ / tatastu ekacakrāyāṃ brāhmaṇasya niveśane','Escape and subsequent Ekacakrā residence.','Sequence, no quantified age.','https://indike.org/pramana/in.purana.agni.13')
+yvar('Devī Bhāgavata 6.25.47','nivāsaṃ kalpayāmāsa pāṇḍavānāṃ mahātmanām / virodhaśamanāyaiva nagare vāraṇāvate','Residence in Vāraṇāvata to pacify hostility.','No time since reception or natal age.','https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२५')
+yvar('Devī Bhāgavata 6.25.50','dṛṣṭā mayaikacakrāyāṃ pāṇḍavā duḥkhakarśitāḥ','Later sighting at Ekacakrā.','Sequence only.','https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२५')
+yvar('Mudgala 3.41.15–16','tato bahau gate kāle ... dagdhuṃ tenaikadā lākṣāgṛhe saṃsthāpitāḥ kila','Much time had elapsed; lac-house episode.','Locative absolute is qualitative, cannot set precise time.','https://vishvasa.github.io/purANam/mudgala-purANam/3_mahodara-charitam/41_yudhiShThirakRShNasamAgamaH/')
+yvar('BhP 1.8.24','viṣān mahāgneḥ ... vana-vāsa-kṛcchrataḥ','Retrospective hardships including great fire.','No calibrated elapsed age.','https://vedabase.io/en/library/sb/1/8/24/')
+
 with (R/'Precise_Astronomical_Reading_Register.csv').open('w',newline='',encoding='utf-8') as f:
     w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
 with (R/'Precise_Astronomical_Reading_Register.md').open('w',encoding='utf-8') as f:

@@ -7,8 +7,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14278,
-      "sha256": "b489a3ed14ea7743528a979133082827603ae23ce62c9d1689d403bc127527c3"
+      "bytes": 15000,
+      "sha256": "f87121f04981897c9e8dbe5e718c2f9b0289ed0e48feef80b1ec87f7042491cc"
     },
     {
       "path": "archive/optimization/ENGINE_OPTIMIZATION_REPORT.md",
@@ -481,6 +481,21 @@
       "sha256": "953844b59ead13976d686071821b2cc40e3e16bebc2519a6e0b59a3e6d712a74"
     },
     {
+      "path": "engine/derived/yudhisthira_varanavata_age_audit/audit.log",
+      "bytes": 13235,
+      "sha256": "8414050c509529192ec5c1b4fb6499efc793875f090182ba88dfb52f0c021b11"
+    },
+    {
+      "path": "engine/derived/yudhisthira_varanavata_age_audit/cells.csv",
+      "bytes": 291757,
+      "sha256": "f35f10cec1b6c0f7cf2d596c259b44de18a54a28c62a12c2e8a6704b8763ed05"
+    },
+    {
+      "path": "engine/derived/yudhisthira_varanavata_age_audit/results.json",
+      "bytes": 15941,
+      "sha256": "876bb7befee445ec9ad0931375e24cdb75442e1374e33edba66c5873caa040e0"
+    },
+    {
       "path": "engine/family_vector.py",
       "bytes": 9226,
       "sha256": "15246022bbdf3e25b9e7d50d9043838a09752720cff2b25614eb140b36562cc1"
@@ -566,6 +581,11 @@
       "sha256": "f5f6989d82cffc667b92a3e88c5243df5a3106a2c739636a669c9e4c39c015cb"
     },
     {
+      "path": "engine/yudhisthira_varanavata_age_audit.py",
+      "bytes": 6113,
+      "sha256": "37a44fa5b5dcbe5bb9ee1f5245ec131947c7a20c184059211994b060d0b85570"
+    },
+    {
       "path": "research/Appendix_I_and_Five_Exaltation_Audit.md",
       "bytes": 9169,
       "sha256": "edca3cefd16a8032442dabc0c463e19c38d18f0b1885603608afcbd79be7e017"
@@ -612,13 +632,13 @@
     },
     {
       "path": "research/Precise_Astronomical_Reading_Register.csv",
-      "bytes": 191870,
-      "sha256": "cec732a90d9c4c8a050af7d47f483afb74358b1a188c3818ca76b2521fedfc75"
+      "bytes": 194676,
+      "sha256": "6454b50afe0c811668a1ff154947b638263fb1098aab3ab343f1e9d6dea7a349"
     },
     {
       "path": "research/Precise_Astronomical_Reading_Register.md",
-      "bytes": 97930,
-      "sha256": "abb22ea98edb22b7ebeab9ba32954c1258c35a5dcc7f100240bcbcbac5ea56fb"
+      "bytes": 101336,
+      "sha256": "a8f7fe722ea23bfaef36b7a3e5a71fd31e9abf2a9dc699d0c7567f16f28dbb82"
     },
     {
       "path": "research/Sanskrit_Coverage_Ledger.csv",
@@ -661,6 +681,11 @@
       "sha256": "2825a2943de652f68fc592ef5bed876e35023f941dff733c3f3c5869e323f993"
     },
     {
+      "path": "research/Yudhisthira_Varanavata_Age_Audit.md",
+      "bytes": 10836,
+      "sha256": "715a9caf66e3257044e037adba9f891edc6052874f64c860735bcfe3b6be2307"
+    },
+    {
       "path": "scripts/audit_researcher_claims.py",
       "bytes": 3332,
       "sha256": "d8a3edb8bf9038788e147838db6d8ab339ed7ebdc2c271dce3964c9d8126b523"
@@ -672,8 +697,8 @@
     },
     {
       "path": "scripts/build_precise_astro_register.py",
-      "bytes": 27829,
-      "sha256": "99f0d8e8842c25a9e2761746f45c39db794e930f7b494319075c9e2103935828"
+      "bytes": 30516,
+      "sha256": "b306d4536ee064652321fca9efaec9bf832ed5598cbede5b959058797ee7ff85"
     },
     {
       "path": "scripts/compare_researcher_charts.py",

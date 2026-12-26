@@ -1590,4 +1590,84 @@ Root Sanskrit by source segment; editorial notes and computational gates are sep
 
 - **Bṛhatsaṃhitā 13.3a,4a** — āsan maghāsu munayaḥ śāsati pṛthvīṃ yudhiṣṭhire nṛpatau / ekaikasminn ṛkṣe śataṃ śataṃ te caranti varṣāṇām
 
-Total records: 615.
+## Y12 Vāraṇāvata age · Kumbhakonam-type Ādi 1.134.5
+
+**Layer:** vulgate · [Original witness](https://book.yugala.org/mahabharata/1/134/4)
+
+**Reading:** Parallel to App I 67.51–52, no ca before six months.
+
+**Solver:** Test 13y and 13y+6m separately; neither exact interval passes either branch.
+
+- **Kumbhakonam-type Ādi 1.134.5** — tatra trayodaśābdāni dhārtarāṣṭraiḥ sahoṣitāḥ / ṣaṇmāsāñjātuṣagṛhānmuktā jāto ghaṭotkacaḥ
+
+## Y12 Vāraṇāvata age · Ādi CE 1.129.7
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c129.htm)
+
+**Reading:** Young and mature in conduct; proposal of consecration.
+
+**Solver:** No numeric age or observed coronation date.
+
+- **Ādi CE 1.129.7** — te vayaṃ pāṇḍavaṃ jyeṣṭhaṃ taruṇaṃ vṛddhaśīlinam / abhiṣiñcāma sādhv adya satyaṃ karuṇavedinam
+
+## Y12 Vāraṇāvata age · Ādi CE 1.131.3
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c131.htm)
+
+**Reading:** Festival of Paśupati.
+
+**Solver:** No named Śivarātri, fortnight or tithi; cannot add later ritual prescription.
+
+- **Ādi CE 1.131.3** — ayaṃ samājaḥ sumahān ramaṇīyatamo bhuvi / upasthitaḥ paśupater nagare vāraṇāvate
+
+## Y12 Vāraṇāvata age · Agni 13.12–13
+
+**Layer:** Purāṇic root · [Original witness](https://indike.org/pramana/in.purana.agni.13)
+
+**Reading:** Escape and subsequent Ekacakrā residence.
+
+**Solver:** Sequence, no quantified age.
+
+- **Agni 13.12–13** — dagdhāgārādviniṣkrāntā mātṛpṛṣṭāstu pāṇḍavāḥ / tatastu ekacakrāyāṃ brāhmaṇasya niveśane
+
+## Y12 Vāraṇāvata age · Devī Bhāgavata 6.25.47
+
+**Layer:** Purāṇic root · [Original witness](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२५)
+
+**Reading:** Residence in Vāraṇāvata to pacify hostility.
+
+**Solver:** No time since reception or natal age.
+
+- **Devī Bhāgavata 6.25.47** — nivāsaṃ kalpayāmāsa pāṇḍavānāṃ mahātmanām / virodhaśamanāyaiva nagare vāraṇāvate
+
+## Y12 Vāraṇāvata age · Devī Bhāgavata 6.25.50
+
+**Layer:** Purāṇic root · [Original witness](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२५)
+
+**Reading:** Later sighting at Ekacakrā.
+
+**Solver:** Sequence only.
+
+- **Devī Bhāgavata 6.25.50** — dṛṣṭā mayaikacakrāyāṃ pāṇḍavā duḥkhakarśitāḥ
+
+## Y12 Vāraṇāvata age · Mudgala 3.41.15–16
+
+**Layer:** Purāṇic root · [Original witness](https://vishvasa.github.io/purANam/mudgala-purANam/3_mahodara-charitam/41_yudhiShThirakRShNasamAgamaH/)
+
+**Reading:** Much time had elapsed; lac-house episode.
+
+**Solver:** Locative absolute is qualitative, cannot set precise time.
+
+- **Mudgala 3.41.15–16** — tato bahau gate kāle ... dagdhuṃ tenaikadā lākṣāgṛhe saṃsthāpitāḥ kila
+
+## Y12 Vāraṇāvata age · BhP 1.8.24
+
+**Layer:** Purāṇic root · [Original witness](https://vedabase.io/en/library/sb/1/8/24/)
+
+**Reading:** Retrospective hardships including great fire.
+
+**Solver:** No calibrated elapsed age.
+
+- **BhP 1.8.24** — viṣān mahāgneḥ ... vana-vāsa-kṛcchrataḥ
+
+Total records: 623.
