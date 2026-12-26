@@ -1400,4 +1400,194 @@ Root Sanskrit by source segment; editorial notes and computational gates are sep
 
 - **Mahāprasthānika 17.1.1–2** — evaṃ vṛṣṇyandhakakule śrutvā mausalam āhavam / pāṇḍavāḥ kim akurvanta tathā kṛṣṇe divaṃ gate / śrutvaiva kauravo rājā vṛṣṇīnāṃ kadanaṃ mahat / prasthāne matim ādhāya vākyam arjunam abravīt
 
-Total records: 596.
+## Y11 birth month and age · HV 24.23
+
+**Layer:** CE · [Original witness](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.24.23)
+
+**Reading:** Y genealogy.
+
+**Solver:** No month or age.
+
+- **HV 24.23** — yasyāṃ sa dharmavid rājā dharmād jajñe yudhiṣṭhiraḥ
+
+## Y11 birth month and age · BhP 9.22.27
+
+**Layer:** Purāṇic root · [Original witness](https://vedabase.io/en/library/sb/9/22/27-28/)
+
+**Reading:** Three sons headed by Y; parentage.
+
+**Solver:** No month or age.
+
+- **BhP 9.22.27** — jātā dharmānilendrebhyo yudhiṣṭhira-mukhās trayaḥ
+
+## Y11 birth month and age · ViP 4.20.40
+
+**Layer:** Purāṇic root · [Original witness](https://www.sanskritsahitya.org/vishnupuranam/4.20)
+
+**Reading:** Parentage (normalized separation).
+
+**Solver:** No month or age.
+
+- **ViP 4.20.40** — dharmavāyuśakrair yudhiṣṭhirabhīmasenārjunāḥ
+
+## Y11 birth month and age · BrP 14.23
+
+**Layer:** Purāṇic root · [Original witness](https://indike.org/pramana/in.purana.brahma.14)
+
+**Reading:** Genealogy; dharmo vs HV dharmād.
+
+**Solver:** No calendar restriction.
+
+- **BrP 14.23** — yasyāṃ sa dharmavid rājā dharmo jajñe yudhiṣṭhiraḥ
+
+## Y11 birth month and age · Matsya 50.49
+
+**Layer:** Purāṇic root · [Original witness](https://indike.org/pramana/in.purana.matsya.50)
+
+**Reading:** Genealogy.
+
+**Solver:** No calendar restriction.
+
+- **Matsya 50.49** — dharmādyudhiṣṭhiro jajñe mārutācca vṛkodaraḥ
+
+## Y11 birth month and age · Agni 13.9
+
+**Layer:** Purāṇic root · [Original witness](https://indike.org/pramana/in.purana.agni.13)
+
+**Reading:** Śataśṛṅga hermitage corroboration, no coordinates.
+
+**Solver:** Location class only.
+
+- **Agni 13.9** — śataśṛṅgāśramapade ... ṛṣiśāpāttato dharmāt kuntyāṃ pāṇḍoryudhiṣṭhiraḥ
+
+## Y11 birth month and age · Agni 274.48
+
+**Layer:** Purāṇic root · [Original witness](https://indike.org/pramana/in.purana.agni.274)
+
+**Reading:** Genealogy; following 274.49 Rohiṇī is Balarāma’s mother.
+
+**Solver:** No natal mansion/age.
+
+- **Agni 274.48** — dharmādyudhiṣṭhiraḥ pāṇḍorvāyoḥ kuntyāṃ vṛkodaraḥ
+
+## Y11 birth month and age · Devī Bhāgavata 2.6.53
+
+**Layer:** Purāṇic root · [Original witness](https://www.satsangdhara.net/devi/devi02-06.htm)
+
+**Reading:** Y firstborn.
+
+**Solver:** Order only.
+
+- **Devī Bhāgavata 2.6.53** — saṅgamya suṣuve putraṃ prathamaṃ ca yudhiṣṭhiram
+
+## Y11 birth month and age · Devī Bhāgavata 2.6.54
+
+**Layer:** Purāṇic root · [Original witness](https://www.satsangdhara.net/devi/devi02-06.htm)
+
+**Reading:** Distributive year by year.
+
+**Solver:** Nominal year cadence passes both; no exact anniversary.
+
+- **Devī Bhāgavata 2.6.54** — varṣe varṣe trayaḥ putrāḥ kuntyā jātā mahābalāḥ
+
+## Y11 birth month and age · Devī Bhāgavata 2.6.58
+
+**Layer:** Purāṇic root · [Original witness](https://www.satsangdhara.net/devi/devi02-06.htm)
+
+**Reading:** Annual spacing; no calendar month.
+
+**Solver:** Corroboration only.
+
+- **Devī Bhāgavata 2.6.58** — varṣavarṣāntare jātā
+
+## Y11 birth month and age · Devī Bhāgavata 6.25.36
+
+**Layer:** Purāṇic root · [Original witness](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२५)
+
+**Reading:** Genealogical order.
+
+**Solver:** No natal month or age.
+
+- **Devī Bhāgavata 6.25.36** — yudhiṣṭhiro bhīmasenas tathaivārjuna ity api
+
+## Y11 birth month and age · Mudgala 3.41.9
+
+**Layer:** Purāṇic root · [Original witness](https://vishvasa.github.io/purANam/mudgala-purANam/3_mahodara-charitam/41_yudhiShThirakRShNasamAgamaH/)
+
+**Reading:** Birth through Dharma and Kuntī.
+
+**Solver:** No natal month or age.
+
+- **Mudgala 3.41.9** — tataḥ kuntyāṃ samudbhūto dharmād dharmabhṛtāṃ varaḥ / yudhiṣṭhiro mahābhāgo mantrasāmarthyakāraṇāt
+
+## Y11 birth month and age · Āśramavāsika 15.1.6
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b15/b15c001.htm)
+
+**Reading:** Fifteen years conducting affairs with authorization.
+
+**Solver:** Conditional duration from postwar rule; no natal age.
+
+- **Āśramavāsika 15.1.6** — cakrus tenābhyanujñātā varṣāṇi daśa pañca ca
+
+## Y11 birth month and age · Āśramavāsika 15.19.15
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b15/b15c019.htm)
+
+**Reading:** Intended Kārttikī gift.
+
+**Solver:** Planned not independently observed.
+
+- **Āśramavāsika 15.19.15** — manaś cakre mahādāne kārttikyāṃ janamejaya
+
+## Y11 birth month and age · Āśramavāsika 15.20.17
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b15/b15c020.htm)
+
+**Reading:** Ten days of gifts.
+
+**Solver:** No forced ten-day gap from named full moon.
+
+- **Āśramavāsika 15.20.17** — daśāham evaṃ dānāni dattvā
+
+## Y11 birth month and age · Āśramavāsika 15.21.1–2
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b15/b15c021.htm)
+
+**Reading:** Morning Kārttikī ritual before departure.
+
+**Solver:** Conditional late-event full-moon test, no exact Y age.
+
+- **Āśramavāsika 15.21.1–2** — tataḥ prabhāte ... kārttikyāṃ kārayitveṣṭiṃ brāhmaṇair vedapāragaiḥ
+
+## Y11 birth month and age · Devī Bhāgavata 2.7.15
+
+**Layer:** Purāṇic root · [Original witness](https://www.satsangdhara.net/devi/devi02-07.htm)
+
+**Reading:** Eighteen years before request for forest departure.
+
+**Solver:** Not necessarily same endpoints as CE 15 years; no merging.
+
+- **Devī Bhāgavata 2.7.15** — aṣṭādaśaiva varṣāṇi sthitvā tatraiva duḥkhitaḥ / dhṛtarāṣṭro vane yānaṃ prārthayāmāsa dharmajam
+
+## Y11 birth month and age · Agni 15.1
+
+**Layer:** Purāṇic root · [Original witness](https://indike.org/pramana/in.purana.agni.15)
+
+**Reading:** Forest transition while Y ruled.
+
+**Solver:** No independent elapsed age.
+
+- **Agni 15.1** — yudhiṣṭhire tu rājyasthe āśramādāśramāntaram / dhṛtarāṣṭro vanamagād gāndhārī ca pṛthā dvija
+
+## Y11 birth month and age · Bṛhatsaṃhitā 13.3a,4a
+
+**Layer:** astronomical root · [Original witness](https://sanskritvidya.com/library/brhatsamhita/5)
+
+**Reading:** Saptarṣi Maghā during reign; 100 years per mansion in tradition.
+
+**Solver:** No Y natal month or age; era offset excluded.
+
+- **Bṛhatsaṃhitā 13.3a,4a** — āsan maghāsu munayaḥ śāsati pṛthvīṃ yudhiṣṭhire nṛpatau / ekaikasminn ṛkṣe śataṃ śataṃ te caranti varṣāṇām
+
+Total records: 615.

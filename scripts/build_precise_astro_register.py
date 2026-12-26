@@ -118,6 +118,31 @@ ylink('Mausala 16.1.1','ṣaṭtriṃśe tv atha saṃprāpte varṣe kauravanan
 ylink('Mausala 16.1.5','pariveṣāś ca dṛśyante dāruṇāś candrasūryayoḥ / trivarṇāḥ śyāmarūkṣāntās tathā bhasmāruṇaprabhāḥ','Sun/Moon halos; qualitative.','No angular size or precise tithi; not evidence of a particular eclipse.','https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b16/b16c001.htm')
 ylink('Mahāprasthānika 17.1.1–2','evaṃ vṛṣṇyandhakakule śrutvā mausalam āhavam / pāṇḍavāḥ kim akurvanta tathā kṛṣṇe divaṃ gate / śrutvaiva kauravo rājā vṛṣṇīnāṃ kadanaṃ mahat / prasthāne matim ādhāya vākyam arjunam abravīt','Y decides on final departure after hearing of Kṛṣṇa’s passing.','Order K departure before Y final journey; no 125-year exact assumption.','https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b17/b17c001.htm')
 
+
+# Y11 additional accessible root witnesses — no natal month supplied by them.
+def ymonth(ref,txt,meaning,role,url,layer='Purāṇic root'):
+    add('Y11 birth month and age · '+ref,ref,layer,txt,meaning,role,url)
+ymonth('HV 24.23','yasyāṃ sa dharmavid rājā dharmād jajñe yudhiṣṭhiraḥ','Y genealogy.','No month or age.','https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.24.23','CE')
+ymonth('BhP 9.22.27','jātā dharmānilendrebhyo yudhiṣṭhira-mukhās trayaḥ','Three sons headed by Y; parentage.','No month or age.','https://vedabase.io/en/library/sb/9/22/27-28/')
+ymonth('ViP 4.20.40','dharmavāyuśakrair yudhiṣṭhirabhīmasenārjunāḥ','Parentage (normalized separation).','No month or age.','https://www.sanskritsahitya.org/vishnupuranam/4.20')
+ymonth('BrP 14.23','yasyāṃ sa dharmavid rājā dharmo jajñe yudhiṣṭhiraḥ','Genealogy; dharmo vs HV dharmād.','No calendar restriction.','https://indike.org/pramana/in.purana.brahma.14')
+ymonth('Matsya 50.49','dharmādyudhiṣṭhiro jajñe mārutācca vṛkodaraḥ','Genealogy.','No calendar restriction.','https://indike.org/pramana/in.purana.matsya.50')
+ymonth('Agni 13.9','śataśṛṅgāśramapade ... ṛṣiśāpāttato dharmāt kuntyāṃ pāṇḍoryudhiṣṭhiraḥ','Śataśṛṅga hermitage corroboration, no coordinates.','Location class only.','https://indike.org/pramana/in.purana.agni.13')
+ymonth('Agni 274.48','dharmādyudhiṣṭhiraḥ pāṇḍorvāyoḥ kuntyāṃ vṛkodaraḥ','Genealogy; following 274.49 Rohiṇī is Balarāma’s mother.','No natal mansion/age.','https://indike.org/pramana/in.purana.agni.274')
+dby='https://www.satsangdhara.net/devi/devi02-06.htm'
+ymonth('Devī Bhāgavata 2.6.53','saṅgamya suṣuve putraṃ prathamaṃ ca yudhiṣṭhiram','Y firstborn.','Order only.',dby)
+ymonth('Devī Bhāgavata 2.6.54','varṣe varṣe trayaḥ putrāḥ kuntyā jātā mahābalāḥ','Distributive year by year.','Nominal year cadence passes both; no exact anniversary.',dby)
+ymonth('Devī Bhāgavata 2.6.58','varṣavarṣāntare jātā','Annual spacing; no calendar month.','Corroboration only.',dby)
+ymonth('Devī Bhāgavata 6.25.36','yudhiṣṭhiro bhīmasenas tathaivārjuna ity api','Genealogical order.','No natal month or age.','https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२५')
+ymonth('Mudgala 3.41.9','tataḥ kuntyāṃ samudbhūto dharmād dharmabhṛtāṃ varaḥ / yudhiṣṭhiro mahābhāgo mantrasāmarthyakāraṇāt','Birth through Dharma and Kuntī.','No natal month or age.','https://vishvasa.github.io/purANam/mudgala-purANam/3_mahodara-charitam/41_yudhiShThirakRShNasamAgamaH/')
+ymonth('Āśramavāsika 15.1.6','cakrus tenābhyanujñātā varṣāṇi daśa pañca ca','Fifteen years conducting affairs with authorization.','Conditional duration from postwar rule; no natal age.','https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b15/b15c001.htm','CE')
+ymonth('Āśramavāsika 15.19.15','manaś cakre mahādāne kārttikyāṃ janamejaya','Intended Kārttikī gift.','Planned not independently observed.','https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b15/b15c019.htm','CE')
+ymonth('Āśramavāsika 15.20.17','daśāham evaṃ dānāni dattvā','Ten days of gifts.','No forced ten-day gap from named full moon.','https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b15/b15c020.htm','CE')
+ymonth('Āśramavāsika 15.21.1–2','tataḥ prabhāte ... kārttikyāṃ kārayitveṣṭiṃ brāhmaṇair vedapāragaiḥ','Morning Kārttikī ritual before departure.','Conditional late-event full-moon test, no exact Y age.','https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b15/b15c021.htm','CE')
+ymonth('Devī Bhāgavata 2.7.15','aṣṭādaśaiva varṣāṇi sthitvā tatraiva duḥkhitaḥ / dhṛtarāṣṭro vane yānaṃ prārthayāmāsa dharmajam','Eighteen years before request for forest departure.','Not necessarily same endpoints as CE 15 years; no merging.','https://www.satsangdhara.net/devi/devi02-07.htm')
+ymonth('Agni 15.1','yudhiṣṭhire tu rājyasthe āśramādāśramāntaram / dhṛtarāṣṭro vanamagād gāndhārī ca pṛthā dvija','Forest transition while Y ruled.','No independent elapsed age.','https://indike.org/pramana/in.purana.agni.15')
+ymonth('Bṛhatsaṃhitā 13.3a,4a','āsan maghāsu munayaḥ śāsati pṛthvīṃ yudhiṣṭhire nṛpatau / ekaikasminn ṛkṣe śataṃ śataṃ te caranti varṣāṇām','Saptarṣi Maghā during reign; 100 years per mansion in tradition.','No Y natal month or age; era offset excluded.','https://sanskritvidya.com/library/brhatsamhita/5','astronomical root')
+
 with (R/'Precise_Astronomical_Reading_Register.csv').open('w',newline='',encoding='utf-8') as f:
     w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
 with (R/'Precise_Astronomical_Reading_Register.md').open('w',encoding='utf-8') as f:
