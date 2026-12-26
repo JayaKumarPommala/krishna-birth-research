@@ -1770,4 +1770,94 @@ Root Sanskrit by source segment; editorial notes and computational gates are sep
 
 - **Pāṇḍavacarita 5.492–493** — पार्थिवस्तीर्थपाथोभिरभ्यषिञ्चत् तपःसुतम्
 
-Total records: 633.
+## Y14 Jaina witness chronology · Jinasena Harivaṃśapurāṇa 45.37–38
+
+**Layer:** Jaina genealogy · [Original witness](https://jainqq.org/explore/001271/578)
+
+**Reading:** Names the three sons of Kuntī after marriage, and the two sons of Mādrī. Enumeration Y–A–Bh is not an explicit sequence of births.
+
+**Solver:** No natal weekday, month, tithi, nakṣatra or numerical interval.
+
+- **Jinasena Harivaṃśapurāṇa 45.37–38** — ūḍhāyām abhavaṃs trayaḥ
+
+## Y14 Jaina witness chronology · Jinasena Harivaṃśapurāṇa 64.137–138
+
+**Layer:** Jaina genealogy · [Original witness](https://jainqq.org/pagetext/Harivanshpuran/001271/834)
+
+**Reading:** Names Yudhiṣṭhira, Bhīma and Pārtha in a different enumeration order from 45.37.
+
+**Solver:** No astronomical clock or interval; cannot distinguish B2/B3.
+
+- **Jinasena Harivaṃśapurāṇa 64.137–138** — kuntyāṃ yudhiṣṭhiro bhīmaḥ pārthaś cety abhavan sutāḥ
+
+## Y14 Jaina witness chronology · Guṇabhadra Uttarapurāṇa 70.115–116
+
+**Layer:** Jaina genealogy · [Original witness](https://jainqq.org/booktext/Uttara_Purana/002728)
+
+**Reading:** Bhīma and then Pārtha; Sanskrit explicitly makes Nakula elder than Sahadeva. The Hindi rendering differs on the twins; use Sanskrit only.
+
+**Solver:** Ordinal corroboration only, twins still excluded; no fixed natal calendar detail.
+
+- **Guṇabhadra Uttarapurāṇa 70.115–116** — bhīmaseno 'nu pārthaś ca / mādryāṃ ca nakulo jyeṣṭhaḥ sahadevas tato 'nvabhūt
+
+## Y14 Jaina witness chronology · Hemacandra Triṣaṣṭiśalākāpuruṣacaritra 8.6.271–274
+
+**Layer:** Jaina genealogy · [Original witness](https://jainqq.org/explore/009658/280)
+
+**Reading:** Identifies Kuntī's three sons and describes respect in order of seniority.
+
+**Solver:** No weekday, lunar month, tithi or nakṣatra.
+
+- **Hemacandra Triṣaṣṭiśalākāpuruṣacaritra 8.6.271–274** — pāṇḍor yudhiṣṭhirabhīmārjunāḥ kuntyās tu nandanāḥ / anujyeṣṭhaṃ
+
+## Y14 Jaina witness chronology · Devaprabhasūri Pāṇḍavacarita 2.188–189
+
+**Layer:** Later Jaina root · [Original witness](https://jainqq.org/booktext/Pandav_Charitra_Mahakavyam/023200)
+
+**Reading:** Root line gives Śrāvaṇa dark eighth, auspicious/extraordinary lagna and night; not a named lagna, Rohiṇī or exact midnight. Printed note lists variant month readings separately.
+
+**Solver:** Aṣṭamī shared by both retained branches; month convention conditional, no Y discriminator.
+
+- **Devaprabhasūri Pāṇḍavacarita 2.188–189** — śrāvaṇasyāsitāṣṭamyāṃ lagne lokottare niśi
+
+## Y14 Jaina witness chronology · Devaprabhasūri Pāṇḍavacarita 3.40–41
+
+**Layer:** Later Jaina root · [Original witness](https://jainqq.org/explore/023200/105)
+
+**Reading:** Narrative places Bhīma after Duryodhana by three yāmas.
+
+**Solver:** No independently timed Duryodhana birth or Y age; yāma convention unspecified. Do not impose fixed nine-hour difference.
+
+- **Devaprabhasūri Pāṇḍavacarita 3.40–41** — yāmais tribhiḥ paścāt
+
+## Y14 Jaina witness chronology · Devaprabhasūri Pāṇḍavacarita 3.105–107
+
+**Layer:** Later Jaina root · [Original witness](https://jainqq.org/explore/023200/110)
+
+**Reading:** Arjuna birth in an unspecified auspicious muhūrta; nearby Rāhu reference is general and jyeṣṭha refers to an elder.
+
+**Solver:** No natal eclipse, mansion, or numbered muhūrta.
+
+- **Devaprabhasūri Pāṇḍavacarita 3.105–107** — tanayaṃ janayām āsa sā muhūrte manohare
+
+## Y14 Jaina witness chronology · Amaracandra Bālabhārata sarga 4, portal 7.177–179
+
+**Layer:** Jaina literary retelling · [Original witness](https://indike.org/pramana/in.lit.kavya.mahakavya.bharata.balabharata-2.7)
+
+**Reading:** Birth announcement of Yudhiṣṭhira in Śataśṛṅga setting.
+
+**Solver:** Narrative location only; no independently stated birthday.
+
+- **Amaracandra Bālabhārata sarga 4, portal 7.177–179** — dharmo 'yaṃ mūrtimān bhāvī nṛpo nāmnā yudhiṣṭhiraḥ
+
+## Y14 Jaina witness chronology · Śubhacandra Pāṇḍavapurāṇa 8.130–133
+
+**Layer:** Later Jaina root · [Original witness](https://jainqq.org/explore/002721/214)
+
+**Reading:** Gestation passage without named birth month; sunrise and lunar imagery introduced with comparisons. OCR of the month expression unclear.
+
+**Solver:** No literal sunrise, lunar phase, calendar month or weekday gate.
+
+- **Śubhacandra Pāṇḍavapurāṇa 8.130–133** — yathā sūryodgame / sā śarvarīva saumyena sutasomena
+
+Total records: 642.
