@@ -1160,4 +1160,244 @@ Root Sanskrit by source segment; editorial notes and computational gates are sep
 
 - **Bṛhatsaṃhitā 98.2cd** — nandā bhadrā vijayā riktā pūrṇā ca tās trividhāḥ
 
-Total records: 572.
+## Y05–Y10 linked event · Ādi 1.107.9
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c107.htm)
+
+**Reading:** Two-year duration of Gāndhārī’s pregnancy.
+
+**Solver:** Not a natal sky; links via 1.107.10,15,22.
+
+- **Ādi 1.107.9** — saṃvatsaradvayaṃ taṃ tu gāndhārī garbham āhitam / aprajā dhārayām āsa tatas tāṃ duḥkham āviśat
+
+## Y05–Y10 linked event · Ādi 1.107.10
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c107.htm)
+
+**Reading:** Hearing that Kuntī’s son was born.
+
+**Solver:** News later than or contemporaneous with Y birth; no fixed travel duration.
+
+- **Ādi 1.107.10** — śrutvā kuntīsutaṃ jātaṃ bālārkasamatejasam / udarasyātmanaḥ sthairyam upalabhyānvacintayat
+
+## Y05–Y10 linked event · Ādi 1.107.12
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c107.htm)
+
+**Reading:** Two-year pregnancy repeated.
+
+**Solver:** Antecedent for etāvatā is plausible but not numerically restated in 1.107.22.
+
+- **Ādi 1.107.12** — tato jajñe māṃsapeśī lohāṣṭhīleva saṃhatā / dvivarṣasaṃbhṛtāṃ kukṣau tām utsraṣṭuṃ pracakrame
+
+## Y05–Y10 linked event · Ādi 1.107.15
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c107.htm)
+
+**Reading:** Explicit eldest Kuntī son.
+
+**Solver:** Yudhiṣṭhira’s birth precedes subsequent episode; no longitude.
+
+- **Ādi 1.107.15** — jyeṣṭhaṃ kuntīsutaṃ jātaṃ śrutvā ravisamaprabham / duḥkhena parameṇedam udaraṃ pātitaṃ mayā
+
+## Y05–Y10 linked event · Ādi 1.107.22
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c107.htm)
+
+**Reading:** After this much time again; possible reference to previous two-year duration.
+
+**Solver:** Literal two-year recurrence fails both branches even with broad same-day windows. Unspecified duration leaves both.
+
+- **Ādi 1.107.22** — śaśāsa caiva bhagavān kālenaitāvatā punaḥ / vighaṭṭanīyāny etāni kuṇḍānīti sma saubalīm
+
+## Y05–Y10 linked event · Ādi 1.107.22d *1139.1
+
+**Layer:** apparatus · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm)
+
+**Reading:** Additional day-succession wording.
+
+**Solver:** No numerical interval from Y to D; do not confuse successive births with fixed gestation.
+
+- **Ādi 1.107.22d *1139.1** — ahnottarā kumārās te kuṇḍebhyas tu samutthitāḥ
+
+## Y05–Y10 linked event · Ādi 1.107.24
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c107.htm)
+
+**Reading:** Y older by birth than Duryodhana.
+
+**Solver:** Order only.
+
+- **Ādi 1.107.24** — jajñe krameṇa caitena teṣāṃ duryodhano nṛpaḥ / janmatas tu pramāṇena jyeṣṭho rājā yudhiṣṭhiraḥ
+
+## Y05–Y10 linked event · Ādi 1.107.24d *1142.1–2
+
+**Layer:** apparatus · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm)
+
+**Reading:** Same-day Bhīma and Duryodhana birth corroborates CE 1.114.14.
+
+**Solver:** Local-day window, not identical instant.
+
+- **Ādi 1.107.24d *1142.1–2** — yasminn ahani durdharṣo jajñe duryodhanas tadā / tasminn eva mahābāhur jajñe bhīmo ’pi vīryavān
+
+## Y05–Y10 linked event · Ādi 1.107.34
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c107.htm)
+
+**Reading:** All sons born within a month, not Y–D age difference.
+
+**Solver:** Do not turn māsa into a Y–D offset.
+
+- **Ādi 1.107.34** — tataḥ putraśataṃ sarvaṃ dhṛtarāṣṭrasya pārthiva / māsamātreṇa saṃjajñe kanyā caikā śatādhikā
+
+## Y05–Y10 linked event · Kumbhakonam-type Ādi 1.129.41
+
+**Layer:** vulgate · [Original witness](https://book.yugala.org/mahabharata/1/129/41)
+
+**Reading:** Parallel etāvatā punaḥ.
+
+**Solver:** Same ambiguous duration; no extra independent numeric observation.
+
+- **Kumbhakonam-type Ādi 1.129.41** — uvāca caināṃ bhagavānkālenaitāvatā punaḥ / sphuṭamāneṣu kuṇḍeṣu jātāñjānīhi śobhane
+
+## Y05–Y10 linked event · Kumbhakonam-type Ādi 1.133.25
+
+**Layer:** vulgate · [Original witness](https://book.yugala.org/mahabharata/1/133/25)
+
+**Reading:** Births in successive years; simile of five years.
+
+**Solver:** No exact 365/366-day anniversary.
+
+- **Kumbhakonam-type Ādi 1.133.25** — anusaṃvatsaraṃ jātā api te kurusattamāḥ / pāṇḍuputrā vyarājanta pañcasaṃvatsarā iva
+
+## Y05–Y10 linked event · Kumbhakonam-type Ādi 1.134.9–10
+
+**Layer:** vulgate · [Original witness](https://book.yugala.org/mahabharata/1/134/10)
+
+**Reading:** 108-year lifespan and two three-month offsets; parallel to Appendix I 67.60–62.
+
+**Solver:** Conflicts with current V371 literal offsets and literal duration closure; no forced year.
+
+- **Kumbhakonam-type Ādi 1.134.9–10** — rājye parīkṣitaṃ sthāpya diṣṭāṃ gatimavāpnuvan / evaṃ yudhiṣṭhirasyāsīdāyuraṣṭottaraṃ śatam / arjunātkeśavo jyeṣṭhastribhirmāsairmahādyutiḥ / kṛṣṇātsaṃkarṣaṇo jyeṣṭhastribhirmāsairmahābalaḥ
+
+## Y05–Y10 linked event · Ādi 1.134.11
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c134.htm)
+
+**Reading:** Ten nights before the new residence.
+
+**Solver:** Ten-night interval, departure vs arrival not identical.
+
+- **Ādi 1.134.11** — daśarātroṣitānāṃ tu tatra teṣāṃ purocanaḥ / nivedayām āsa gṛhaṃ śivākhyam aśivaṃ tadā
+
+## Y05–Y10 linked event · Ādi 1.135.4 (calendrical excerpt)
+
+**Layer:** CE · [Original witness](https://enjoylearningsanskrit.com/scriptures/mahabharata/book-1/chapter-135/verse-4/)
+
+**Reading:** Dark fortnight fourteenth, night; future-tense warning, not observed date of later event.
+
+**Solver:** Conditional planned-date E ∈ [336°,348°); do not promote to actual-event tithi.
+
+- **Ādi 1.135.4 (calendrical excerpt)** — kṛṣṇapakṣe caturdaśyāṃ rātrau
+
+## Y05–Y10 linked event · Ādi 1.136.1
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c136.htm)
+
+**Reading:** Residence lasting a full year.
+
+**Solver:** Full-year minimum sensitivity; exact origin of year uncertain.
+
+- **Ādi 1.136.1** — tāṃs tu dṛṣṭvā sumanasaḥ parisaṃvatsaroṣitān / viśvastān iva saṃlakṣya harṣaṃ cakre purocanaḥ
+
+## Y05–Y10 linked event · Ādi 1.137.18
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c137.htm)
+
+**Reading:** Stars used for navigation at night, no named star.
+
+**Solver:** Not a precise stellar datum.
+
+- **Ādi 1.137.18** — vijñāya niśi panthānaṃ nakṣatrair dakṣiṇāmukhāḥ / yatamānā vanaṃ rājan gahanaṃ pratipedire
+
+## Y05–Y10 linked event · Aśvamedhika 14.71.4
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b14/b14c071.htm)
+
+**Reading:** Caitra full moon for consecration.
+
+**Solver:** Explicit later tithi/month; no measured age since Y birth.
+
+- **Aśvamedhika 14.71.4** — caitryāṃ hi paurṇamāsyāṃ ca tava dīkṣā bhaviṣyati / saṃbhārāḥ saṃbhriyantāṃ te yajñārthaṃ puruṣarṣabha
+
+## Y05–Y10 linked event · Aśvamedhika 14.72.1
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b14/b14c072.htm)
+
+**Reading:** Consecration at appointed time.
+
+**Solver:** Corroborates sequence; no additional month.
+
+- **Aśvamedhika 14.72.1** — dīkṣākāle tu saṃprāpte tatas te sumahartvijaḥ / vidhivad dīkṣayām āsur aśvamedhāya pārthivam
+
+## Y05–Y10 linked event · Aśvamedhika 14.86.4
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b14/b14c086.htm)
+
+**Reading:** Māgha fortnight Dvādaśī, preferred constellation unnamed.
+
+**Solver:** No Puṣya in root; preceding full moon context 14.86.8 supports bright fortnight reading.
+
+- **Aśvamedhika 14.86.4** — etasminn eva kāle tu dvādaśīṃ māghapākṣikīm / iṣṭaṃ gṛhītvā nakṣatraṃ dharmarājo yudhiṣṭhiraḥ
+
+## Y05–Y10 linked event · Aśvamedhika 14.86.8
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b14/b14c086.htm)
+
+**Reading:** Māgha full moon at hand; month remainder.
+
+**Solver:** Later ritual sequence, no exact age or date of birth.
+
+- **Aśvamedhika 14.86.8** — upasthitaś ca kālo ’yam abhito vartate hayaḥ / māghī ca paurṇamāsīyaṃ māsaḥ śeṣo vṛkodara
+
+## Y05–Y10 linked event · Aśvamedhika 14.88.4
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b14/b14c088.htm)
+
+**Reading:** Both Yādava brothers present at later rite.
+
+**Solver:** Cross-link through shared event, no birth-age bridge.
+
+- **Aśvamedhika 14.88.4** — athābhyagacchad govindo vṛṣṇibhiḥ saha dharmajam / baladevaṃ puraskṛtya sarvaprāṇabhṛtāṃ varaḥ
+
+## Y05–Y10 linked event · Mausala 16.1.1
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b16/b16c001.htm)
+
+**Reading:** Thirty-sixth year arrived (ordinal).
+
+**Solver:** Test ordinal 35–36 completed years separately from Appendix’s literal 36-year reign.
+
+- **Mausala 16.1.1** — ṣaṭtriṃśe tv atha saṃprāpte varṣe kauravanandanaḥ / dadarśa viparītāni nimittāni yudhiṣṭhiraḥ
+
+## Y05–Y10 linked event · Mausala 16.1.5
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b16/b16c001.htm)
+
+**Reading:** Sun/Moon halos; qualitative.
+
+**Solver:** No angular size or precise tithi; not evidence of a particular eclipse.
+
+- **Mausala 16.1.5** — pariveṣāś ca dṛśyante dāruṇāś candrasūryayoḥ / trivarṇāḥ śyāmarūkṣāntās tathā bhasmāruṇaprabhāḥ
+
+## Y05–Y10 linked event · Mahāprasthānika 17.1.1–2
+
+**Layer:** CE · [Original witness](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b17/b17c001.htm)
+
+**Reading:** Y decides on final departure after hearing of Kṛṣṇa’s passing.
+
+**Solver:** Order K departure before Y final journey; no 125-year exact assumption.
+
+- **Mahāprasthānika 17.1.1–2** — evaṃ vṛṣṇyandhakakule śrutvā mausalam āhavam / pāṇḍavāḥ kim akurvanta tathā kṛṣṇe divaṃ gate / śrutvaiva kauravo rājā vṛṣṇīnāṃ kadanaṃ mahat / prasthāne matim ādhāya vākyam arjunam abravīt
+
+Total records: 596.
