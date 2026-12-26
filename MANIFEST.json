@@ -7,8 +7,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 15817,
-      "sha256": "a98383022809103b105bbff1da0371c21e65e29a236f1e6f5e904c9e0d46a717"
+      "bytes": 16395,
+      "sha256": "56ba2c05655245c3085157e46096ffc309154a8d62f7bd2992436f0f0206d6d9"
     },
     {
       "path": "archive/optimization/ENGINE_OPTIMIZATION_REPORT.md",
@@ -662,13 +662,13 @@
     },
     {
       "path": "research/Precise_Astronomical_Reading_Register.csv",
-      "bytes": 198189,
-      "sha256": "806d74010ba3735d025dd5ea39d82b8a478c46feed1928753edc726b7c582d7c"
+      "bytes": 202149,
+      "sha256": "bc88c2447730c90d9d5744bf2d551c323227570c079200a661d7d2c0d650a364"
     },
     {
       "path": "research/Precise_Astronomical_Reading_Register.md",
-      "bytes": 105601,
-      "sha256": "20055f935cbb2f8f4550c351b1059e6a3cb0d93d9b1df04fc551c0ba9a4a0e12"
+      "bytes": 110223,
+      "sha256": "cb27b2004e23c97ad9f6d81fdda8075e749eeb2d2ea4009705f02ce08e03a955"
     },
     {
       "path": "research/Sanskrit_Coverage_Ledger.csv",
@@ -706,6 +706,11 @@
       "sha256": "4c4de51d1f18d265ce87fe65a30acd2ca08007db2e99d1891bc5fcfd01eb3f53"
     },
     {
+      "path": "research/Yudhisthira_Jaina_Natal_Witness_Audit.md",
+      "bytes": 5773,
+      "sha256": "62d698ed124185e5d4c41aa12fd07e7d9ceaea1fa1153a688cacf2efab8dc49b"
+    },
+    {
       "path": "research/Yudhisthira_Linked_Event_Audit.md",
       "bytes": 14733,
       "sha256": "2825a2943de652f68fc592ef5bed876e35023f941dff733c3f3c5869e323f993"
@@ -732,8 +737,8 @@
     },
     {
       "path": "scripts/build_precise_astro_register.py",
-      "bytes": 33651,
-      "sha256": "e5537ad272749119e8723b6b8881fca5bcfce5aeabe49b15a74c400e376ed97f"
+      "bytes": 37822,
+      "sha256": "5ad59b9baa2187184d135c48fd885355e85a43d1d277ed7dccdeab0992254b8d"
     },
     {
       "path": "scripts/compare_researcher_charts.py",
